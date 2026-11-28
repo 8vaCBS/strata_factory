@@ -38,53 +38,217 @@
 
     <!-- Schema.org: entidad, servicios y FAQ (GEO) -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": [
+        "ProfessionalService",
+        "Organization"
+      ],
+      "@id": "https://www.stratafactory.cl/#org",
+      "name": "Strata Factory",
+      "alternateName": "Strata Factory Ingeniería de IA",
+      "url": "https://www.stratafactory.cl/",
+      "logo": "https://www.stratafactory.cl/assets/favicon.png",
+      "image": "https://www.stratafactory.cl/assets/og.jpg",
+      "description": "Firma de ingeniería de workflows y agentes de inteligencia artificial que automatiza tareas manuales (atención por WhatsApp, cobranza, inventario y postventa) y desarrolla sitios web y sistemas simples a medida para empresas de Chile y Latinoamérica.",
+      "email": "contacto@stratafactory.cl",
+      "telephone": "+56981749481",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santiago",
+        "addressRegion": "Región Metropolitana",
+        "addressCountry": "CL"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -33.448889,
+        "longitude": -70.669265
+      },
+      "areaServed": [
         {
-          "@type": ["ProfessionalService", "Organization"],
-          "@id": "https://www.stratafactory.cl/#org",
-          "name": "Strata Factory",
-          "alternateName": "Strata Factory Ingeniería de IA",
-          "url": "https://www.stratafactory.cl/",
-          "logo": "https://www.stratafactory.cl/assets/favicon.png",
-          "image": "https://www.stratafactory.cl/assets/og.jpg",
-          "description": "Firma de ingeniería de workflows y agentes de inteligencia artificial para automatizar procesos operativos (atención por WhatsApp, finanzas administrativas, inventario y postventa) en empresas de Chile y Latinoamérica.",
-          "email": "contacto@stratafactory.cl",
-          "telephone": "+56981749481",
-          "address": { "@type": "PostalAddress", "addressLocality": "Santiago", "addressRegion": "Región Metropolitana", "addressCountry": "CL" },
-          "geo": { "@type": "GeoCoordinates", "latitude": -33.448889, "longitude": -70.669265 },
-          "areaServed": [
-            {"@type":"Country","name":"Chile"},{"@type":"Country","name":"México"},{"@type":"Country","name":"Colombia"},
-            {"@type":"Country","name":"Perú"},{"@type":"Country","name":"Ecuador"},{"@type":"Country","name":"Costa Rica"},{"@type":"Country","name":"Panamá"}
-          ],
-          "knowsAbout": ["Automatización de procesos con IA","Agentes de IA en WhatsApp","Integración de ERP y CRM","Sincronización de inventario multicanal","Postventa inmobiliaria","Agendamiento automatizado en salud"],
-          "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "telephone": "+56981749481", "email": "contacto@stratafactory.cl", "availableLanguage": "es", "areaServed": ["CL","MX","CO","PE","EC","CR","PA"] },
-          "hasOfferCatalog": {
-            "@type": "OfferCatalog",
-            "name": "Capacidades de automatización",
-            "itemListElement": [
-              {"@type":"Offer","itemOffered":{"@type":"Service","name":"Agentes de IA para atención comercial y WhatsApp","url":"https://www.stratafactory.cl/#capacidades"}},
-              {"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización de workflows financieros y administrativos","url":"https://www.stratafactory.cl/#capacidades"}},
-              {"@type":"Offer","itemOffered":{"@type":"Service","name":"Sincronización de inventarios y operaciones","url":"https://www.stratafactory.cl/casos/ecommerce"}},
-              {"@type":"Offer","itemOffered":{"@type":"Service","name":"Trazabilidad y postventa con respaldo documental","url":"https://www.stratafactory.cl/casos/inmobiliaria"}}
-            ]
+          "@type": "Country",
+          "name": "Chile"
+        },
+        {
+          "@type": "Country",
+          "name": "México"
+        },
+        {
+          "@type": "Country",
+          "name": "Colombia"
+        },
+        {
+          "@type": "Country",
+          "name": "Perú"
+        },
+        {
+          "@type": "Country",
+          "name": "Ecuador"
+        },
+        {
+          "@type": "Country",
+          "name": "Costa Rica"
+        },
+        {
+          "@type": "Country",
+          "name": "Panamá"
+        }
+      ],
+      "knowsAbout": [
+        "Automatización de procesos con IA",
+        "Agentes de IA en WhatsApp",
+        "Integración de ERP y CRM",
+        "Sincronización de inventario multicanal",
+        "Postventa inmobiliaria",
+        "Agendamiento automatizado en salud",
+        "Desarrollo web y sistemas a medida"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+56981749481",
+        "email": "contacto@stratafactory.cl",
+        "availableLanguage": "es",
+        "areaServed": [
+          "CL",
+          "MX",
+          "CO",
+          "PE",
+          "EC",
+          "CR",
+          "PA"
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Capacidades de automatización",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Agentes de IA para atención comercial y WhatsApp",
+              "url": "https://www.stratafactory.cl/#capacidades"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automatización de workflows financieros y administrativos",
+              "url": "https://www.stratafactory.cl/#capacidades"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sincronización de inventarios y operaciones",
+              "url": "https://www.stratafactory.cl/casos/ecommerce"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Trazabilidad y postventa con respaldo documental",
+              "url": "https://www.stratafactory.cl/casos/inmobiliaria"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Desarrollo web y sistemas a medida",
+              "url": "https://www.stratafactory.cl/#capacidades"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.stratafactory.cl/#site",
+      "url": "https://www.stratafactory.cl/",
+      "name": "Strata Factory",
+      "inLanguage": "es-CL",
+      "publisher": {
+        "@id": "https://www.stratafactory.cl/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué hace Strata Factory?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Automatizamos tareas manuales y conectamos procesos con agentes de IA, workflows e integraciones (atención por WhatsApp, conciliación administrativa, sincronización de inventario y postventa), y desarrollamos sitios web y sistemas simples a medida, siempre sobre las herramientas que tu empresa ya usa."
           }
         },
-        { "@type": "WebSite", "@id": "https://www.stratafactory.cl/#site", "url": "https://www.stratafactory.cl/", "name": "Strata Factory", "inLanguage": "es-CL", "publisher": {"@id": "https://www.stratafactory.cl/#org"} },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {"@type":"Question","name":"¿Qué hace Strata Factory?","acceptedAnswer":{"@type":"Answer","text":"Strata Factory diseña e implementa agentes de IA y workflows que reemplazan tareas manuales repetitivas (atención por WhatsApp, conciliación administrativa, sincronización de inventario y seguimiento de postventa), integrándose con los sistemas que la empresa ya usa."}},
-            {"@type":"Question","name":"¿Necesito cambiar mi ERP, CRM o software actual?","acceptedAnswer":{"@type":"Answer","text":"No. Las automatizaciones se conectan por API o integraciones a tus plataformas existentes (por ejemplo Shopify, MercadoLibre, operadores logísticos, calendarios o CRM). En el diagnóstico verificamos qué sistemas tienes y cómo se conectan."}},
-            {"@type":"Question","name":"¿Cuánto cuesta automatizar un proceso con IA?","acceptedAnswer":{"@type":"Answer","text":"Depende del alcance, del número de sistemas a integrar y del volumen de operación. El diagnóstico inicial de 30 minutos no tiene costo y termina con una propuesta acotada para el proceso que más tiempo consume."}},
-            {"@type":"Question","name":"¿Cuánto demora una implementación?","acceptedAnswer":{"@type":"Answer","text":"Varía según la complejidad. Trabajamos por etapas (diagnóstico, diseño, integración y despliegue) y el plazo estimado se define por escrito en la propuesta, después de revisar tu operación."}},
-            {"@type":"Question","name":"¿Cómo se mide el ahorro?","acceptedAnswer":{"@type":"Answer","text":"Fijamos una línea base antes de construir (horas, errores, tiempos de respuesta) y medimos contra ella después del despliegue. Puedes estimar tu costo actual con la calculadora de esta página."}},
-            {"@type":"Question","name":"¿Trabajan con empresas fuera de Chile?","acceptedAnswer":{"@type":"Answer","text":"Sí. Atendemos empresas en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá, de forma remota."}}
-          ]
+          "@type": "Question",
+          "name": "¿Cuánto cuesta automatizar un proceso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cada proyecto tiene un precio cerrado, por escrito, antes de empezar. Depende de tres factores: cuántos sistemas hay que conectar, el volumen de operación (mensajes, documentos, pedidos) y si incluye IA conversacional. El diagnóstico de 30 minutos no tiene costo y termina con una propuesta acotada para el proceso que más tiempo consume."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mi equipo tendrá que aprender un software nuevo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Diseñamos la solución para que se use desde donde ya trabajan (WhatsApp, correo, Google Sheets o su ERP). Si se suma un panel, es simple y queda pensado para quien lo opera cada día."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito cambiar mi ERP, CRM o software actual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las automatizaciones se conectan por API o integraciones a tus plataformas existentes (por ejemplo Shopify, MercadoLibre, operadores logísticos, calendarios o CRM). En el diagnóstico verificamos qué sistemas tienes y cómo se conectan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿También hacen sitios web y sistemas a medida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Desarrollamos sitios web, formularios, paneles y sistemas simples a medida, pensados para captar clientes u ordenar la operación, sobre herramientas que tu equipo ya conoce."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto demora una implementación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Varía según la complejidad. Trabajamos por etapas (diagnóstico, propuesta, piloto y medición) y el plazo estimado se define por escrito en la propuesta, después de revisar tu operación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se mide el ahorro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fijamos una línea base antes de construir (horas, errores, tiempos de respuesta) y medimos contra ella después del despliegue. Puedes estimar tu costo actual con la calculadora de esta página."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trabajan con empresas fuera de Chile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Atendemos empresas en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá, de forma remota."
+          }
         }
       ]
     }
+  ]
+}
     </script>
 
     <!-- CSS compilado (Tailwind) y fuente -->
@@ -143,17 +307,17 @@
                 Automatización con IA · Chile &amp; LATAM
             </p>
             <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight mb-5">
-                Recupera horas de tu equipo automatizando <span class="text-brand">WhatsApp, cobranza e inventario</span> con IA
+                Recupera las horas que tu equipo pierde en <span class="text-brand">tareas manuales y repetitivas</span>
             </h1>
             <p class="text-base md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
-                Conectamos agentes de IA a los sistemas que ya usas, sin cambiar tu forma de operar. Empezamos midiendo tu proceso actual, no vendiendo licencias.
+                Automatizamos WhatsApp, cobranza, planillas y sistemas que no se hablan, con IA y herramientas simples que tu equipo usa desde el primer día. Empezamos midiendo tu proceso actual, no vendiendo licencias.
             </p>
 
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-md sm:max-w-none mx-auto">
                 <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20un%20diagn%C3%B3stico%20gratuito%20de%20automatizaci%C3%B3n%20con%20IA." target="_blank" rel="noopener"
                    data-track="form_open" data-loc="hero"
                    class="bg-[#0E7A40] text-white px-7 py-4 rounded-xl font-bold hover:bg-[#0b6234] text-center shadow-lg">
-                    Hablar por WhatsApp
+                    Pedir diagnóstico gratis
                 </a>
                 <a href="#calculadora" data-track="cta_click" data-loc="hero_calc"
                    class="bg-white text-gray-900 border-2 border-gray-300 px-7 py-4 rounded-xl font-semibold hover:border-gray-900 text-center">
@@ -162,8 +326,8 @@
             </div>
 
             <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-gray-700 font-medium">
-                <li>✓ Diagnóstico de 30 min sin costo</li>
-                <li>✓ Se integra a tus sistemas actuales</li>
+                <li>✓ Diagnóstico gratis de 30 min</li>
+                <li>✓ Precio y plazo por escrito antes de empezar</li>
                 <li>✓ Equipo en Santiago, Chile</li>
             </ul>
         </div>
@@ -242,30 +406,33 @@
     <section id="capacidades" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
         <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
             <p class="text-brand font-bold uppercase tracking-wider text-xs">Servicios</p>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Qué automatizamos con IA</h2>
-            <p class="text-gray-600 mt-4 text-base">Módulos de integración adaptados a la operación de tu empresa, no licencias sueltas.</p>
+            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">¿Dónde pierde horas tu equipo hoy?</h2>
+            <p class="text-gray-600 mt-4 text-base">Elige tu caso. Cada solución se conecta a lo que ya usas y queda simple de operar.</p>
         </div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
             <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Agentes de IA para WhatsApp y atención comercial</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Califican prospectos, agendan citas y responden soporte por WhatsApp y correo, conectados a tus bases de datos.</p>
-                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: respuesta inmediata 24/7 y filtrado comercial previo.</p>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Respondes cotizaciones y consultas por WhatsApp a mano</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Un agente de IA responde, califica prospectos y agenda citas por WhatsApp y correo, conectado a tus bases de datos y con traspaso a una persona cuando hace falta.</p>
+                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: Respuesta inmediata 24/7 y a tu equipo solo llegan prospectos calificados.</p>
             </article>
             <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Workflows financieros y administrativos</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Conciliación de datos, informes, seguimiento de cobros y procesamiento de documentación contable sin digitación manual.</p>
-                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: menos errores en planillas y menos horas administrativas.</p>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Cobrar es perseguir facturas y cuadrar planillas</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Conciliación de datos, informes y seguimiento de cobros automáticos, con procesamiento de documentación contable sin digitación manual.</p>
+                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: Menos errores en planillas y menos horas administrativas.</p>
             </article>
             <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Sincronización de inventarios y operaciones</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Integra plataformas de venta, ERP y bodegas con reglas de negocio e IA para anticipar quiebres de stock.</p>
-                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: stock consistente entre canales.</p>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Tu stock y tus ventas no cuadran entre canales</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Integramos plataformas de venta, ERP y bodegas con reglas de negocio e IA para anticipar quiebres de stock.</p>
+                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: Stock consistente entre canales.</p>
             </article>
             <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Trazabilidad, auditoría y postventa</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Recepción de tickets, seguimiento de compromisos contractuales y actas con respaldo documental.</p>
-                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: cada intervención queda registrada y auditable.</p>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Necesitas una web o un sistema simple que tu equipo sí use</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Desarrollamos sitios web y sistemas a medida (formularios, paneles, flujos de aprobación) sobre herramientas simples como Google Workspace, WhatsApp o tu ERP.</p>
+                <p class="text-sm text-emerald-800 font-semibold bg-emerald-50 px-3 py-2 rounded-xl border border-emerald-200">Qué cambia: Datos ordenados desde el primer día y menos software nuevo que aprender.</p>
             </article>
+        </div>
+        <div class="text-center mt-8 md:mt-10">
+            <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20un%20diagn%C3%B3stico%20gratuito%20de%20automatizaci%C3%B3n%20con%20IA." target="_blank" rel="noopener" data-track="form_open" data-loc="servicios" class="inline-block w-full sm:w-auto bg-brand text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-dark">Quiero resolver el mío: diagnóstico gratis</a>
         </div>
     </section>
 
@@ -307,29 +474,29 @@
 
     <section id="metodologia" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
         <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
-            <p class="text-brand font-bold uppercase tracking-wider text-xs">Metodología</p>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Cómo trabajamos, paso a paso</h2>
+            <p class="text-brand font-bold uppercase tracking-wider text-xs">Cómo empezamos</p>
+            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Del diagnóstico al primer proceso automatizado, sin sorpresas</h2>
         </div>
         <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
             <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">01 · Diagnóstico</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Auditoría operativa</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Ubicamos dónde se pierden horas y fijamos la línea base. Sin costo.</p>
+                <p class="text-brand font-extrabold">01 · Diagnóstico gratis</p>
+                <h3 class="text-gray-900 font-bold mt-2 mb-2">Revisamos tu proceso</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">En 30 minutos vemos dónde se pierden horas y qué sistemas usas. Sales con una estimación inicial, aunque no trabajemos juntos.</p>
             </li>
             <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">02 · Arquitectura</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Diseño del workflow</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Mapeamos flujos de datos y cómo el agente interactúa con tus sistemas. Propuesta y plazo por escrito.</p>
+                <p class="text-brand font-extrabold">02 · Propuesta cerrada</p>
+                <h3 class="text-gray-900 font-bold mt-2 mb-2">Precio y plazo por escrito</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Alcance, plazo y precio definidos antes de construir nada. Sin letra chica.</p>
             </li>
             <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">03 · Integración</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Desarrollo y pruebas</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Construimos las conexiones por API y probamos con tus datos reales.</p>
+                <p class="text-brand font-extrabold">03 · Piloto de un proceso</p>
+                <h3 class="text-gray-900 font-bold mt-2 mb-2">Empezamos por lo que más pesa</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Automatizamos primero el proceso que más horas consume y lo probamos con tus datos reales.</p>
             </li>
             <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">04 · Despliegue</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Puesta en marcha y medición</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Lanzamiento guiado y comparación contra la línea base inicial.</p>
+                <p class="text-brand font-extrabold">04 · Medición</p>
+                <h3 class="text-gray-900 font-bold mt-2 mb-2">Resultado contra tu línea base</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Comparamos contra la medición inicial. Si funciona, escalamos al siguiente proceso.</p>
             </li>
         </ol>
     </section>
@@ -343,19 +510,27 @@
             <div class="space-y-3">
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
                     <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Qué hace Strata Factory?</summary>
-                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Diseñamos e implementamos agentes de IA y workflows que reemplazan tareas manuales repetitivas (atención por WhatsApp, conciliación administrativa, sincronización de inventario y seguimiento de postventa), integrándonos con los sistemas que tu empresa ya usa.</p>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Automatizamos tareas manuales y conectamos procesos con agentes de IA, workflows e integraciones (atención por WhatsApp, conciliación administrativa, sincronización de inventario y postventa), y desarrollamos sitios web y sistemas simples a medida, siempre sobre las herramientas que tu empresa ya usa.</p>
+                </details>
+                <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
+                    <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Cuánto cuesta automatizar un proceso?</summary>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Cada proyecto tiene un precio cerrado, por escrito, antes de empezar. Depende de tres factores: cuántos sistemas hay que conectar, el volumen de operación (mensajes, documentos, pedidos) y si incluye IA conversacional. El diagnóstico de 30 minutos no tiene costo y termina con una propuesta acotada para el proceso que más tiempo consume.</p>
+                </details>
+                <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
+                    <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Mi equipo tendrá que aprender un software nuevo?</summary>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">No. Diseñamos la solución para que se use desde donde ya trabajan (WhatsApp, correo, Google Sheets o su ERP). Si se suma un panel, es simple y queda pensado para quien lo opera cada día.</p>
                 </details>
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
                     <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Necesito cambiar mi ERP, CRM o software actual?</summary>
                     <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">No. Las automatizaciones se conectan por API o integraciones a tus plataformas existentes (por ejemplo Shopify, MercadoLibre, operadores logísticos, calendarios o CRM). En el diagnóstico verificamos qué sistemas tienes y cómo se conectan.</p>
                 </details>
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
-                    <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Cuánto cuesta automatizar un proceso con IA?</summary>
-                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Depende del alcance, del número de sistemas a integrar y del volumen de operación. El diagnóstico inicial de 30 minutos no tiene costo y termina con una propuesta acotada para el proceso que más tiempo consume.</p>
+                    <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿También hacen sitios web y sistemas a medida?</summary>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Sí. Desarrollamos sitios web, formularios, paneles y sistemas simples a medida, pensados para captar clientes u ordenar la operación, sobre herramientas que tu equipo ya conoce.</p>
                 </details>
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
                     <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Cuánto demora una implementación?</summary>
-                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Varía según la complejidad. Trabajamos por etapas (diagnóstico, diseño, integración y despliegue) y el plazo estimado se define por escrito en la propuesta, después de revisar tu operación.</p>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mt-3">Varía según la complejidad. Trabajamos por etapas (diagnóstico, propuesta, piloto y medición) y el plazo estimado se define por escrito en la propuesta, después de revisar tu operación.</p>
                 </details>
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
                     <summary class="font-bold cursor-pointer text-base py-2.5 -my-2.5">¿Cómo se mide el ahorro?</summary>
