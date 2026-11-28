@@ -12,10 +12,10 @@
 Diagnóstico sin costo de 30 minutos, línea base medible, diseño del workflow, integración por API y despliegue con medición contra la línea base.
 
 ## Páginas
-- [Inicio](https://stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
-- [IA para postventa inmobiliaria](https://stratafactory.cl/casos/inmobiliaria)
-- [IA para e-commerce y retail](https://stratafactory.cl/casos/ecommerce)
-- [IA para salud, estética y servicios](https://stratafactory.cl/casos/salud)
+- [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
+- [IA para postventa inmobiliaria](https://www.stratafactory.cl/casos/inmobiliaria)
+- [IA para e-commerce y retail](https://www.stratafactory.cl/casos/ecommerce)
+- [IA para salud, estética y servicios](https://www.stratafactory.cl/casos/salud)
 
 ## Contacto
 - Email: contacto@stratafactory.cl

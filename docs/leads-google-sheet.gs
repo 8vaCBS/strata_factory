@@ -7,8 +7,7 @@
  * 3. Implementar > Nueva implementación > tipo "Aplicación web".
  *      Ejecutar como: Yo
  *      Quién tiene acceso: Cualquier persona
- * 4. Copia la URL que termina en /exec y pégala en index.html, en
- *    <form id="leadForm" data-endpoint="AQUÍ">.
+ * 4. Copia la URL que termina en /exec y pégala en assets/app.js, en la constante ENDPOINT.
  * 5. Si cambias este código, debes crear una NUEVA versión de la implementación.
  *
  * Opcional: pon un correo en NOTIFY para recibir aviso por cada lead.
@@ -16,7 +15,8 @@
 var SHEET_NAME = 'Leads';
 var NOTIFY = ''; // ej. 'contacto@stratafactory.cl'
 var HEADERS = ['Fecha', 'Nombre', 'WhatsApp', 'Rubro', 'Email', 'Página de entrada', 'Referrer',
-               'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+               'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content',
+               'Necesidad', 'Detalle', 'Contexto'];
 
 function doPost(e) {
   var lock = LockService.getScriptLock();
@@ -32,11 +32,13 @@ function doPost(e) {
     }
     sh.appendRow([
       new Date(d.fecha || Date.now()), d.nombre, "'" + d.whatsapp, d.rubro, d.email,
-      o.landing, o.referrer, o.utm_source, o.utm_medium, o.utm_campaign, o.utm_term, o.utm_content
+      o.landing, o.referrer, o.utm_source, o.utm_medium, o.utm_campaign, o.utm_term, o.utm_content,
+      d.necesidad, d.detalle, d.contexto
     ]);
     if (NOTIFY) {
       MailApp.sendEmail(NOTIFY, 'Nuevo lead: ' + d.nombre,
-        'Nombre: ' + d.nombre + '\nWhatsApp: ' + d.whatsapp + '\nRubro: ' + d.rubro +
+        'Nombre: ' + d.nombre + '\nWhatsApp: ' + d.whatsapp + '\nNecesita: ' + (d.necesidad || '-') +
+        '\nDetalle: ' + (d.detalle || '-') + '\nRubro: ' + d.rubro +
         '\nEmail: ' + (d.email || '-') + '\nOrigen: ' + (o.utm_source || o.referrer || o.landing || '-'));
     }
     return ContentService.createTextOutput(JSON.stringify({ ok: true })).setMimeType(ContentService.MimeType.JSON);

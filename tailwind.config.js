@@ -1,5 +1,5 @@
 module.exports = {
-  content: ['./index.html', './casos/*.html', './assets/app.js'],
+  content: ['./index.html', './casos/*.html', './privacidad.html', './assets/app.js'],
   theme: {
     extend: {
       fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'] },
