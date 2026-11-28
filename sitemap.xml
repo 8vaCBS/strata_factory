@@ -1,8 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.stratafactory.cl/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.stratafactory.cl/casos/inmobiliaria</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.stratafactory.cl/casos/ecommerce</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://www.stratafactory.cl/casos/salud</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios</loc><lastmod>2026-11-28</lastmod><priority>0.9</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/diagnostico-roi-ia</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/rescate-pilotos-ia</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/integracion-erp-mcp</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/cumplimiento-ia-shadow-ai</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/finops-whatsapp-api</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/operacion-ia-administrada</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/servicios/capacitacion-ia-equipos</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/productos</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/industrias</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/paises</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/financiamiento</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/guias/ley-datos-personales-ia-chile</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/guias/whatsapp-api-costos-2026</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.stratafactory.cl/herramientas/calculadora-whatsapp-api</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/herramientas/calculadora-costo-manual</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/herramientas/test-piloto-ia</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/casos/inmobiliaria</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/casos/ecommerce</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.stratafactory.cl/casos/salud</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.stratafactory.cl/privacidad</loc><lastmod>2026-11-28</lastmod><priority>0.3</priority></url>
 </urlset>

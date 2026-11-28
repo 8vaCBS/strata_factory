@@ -1,22 +1,39 @@
 # Strata Factory
 
-> Firma de ingeniería de workflows y agentes de IA con base en Santiago, Chile. Automatiza procesos operativos de empresas en Chile y LATAM (WhatsApp, finanzas administrativas, inventario, postventa), integrándose con los sistemas que la empresa ya usa. Atiende de forma remota en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.
+> Firma de ingeniería de IA operativa constituida en Chile (Santiago). Mide el retorno real de la IA, rescata pilotos que no llegaron a producción, conecta agentes a ERPs locales y facturación electrónica sin migrar software, y controla el cumplimiento de leyes de datos y los costos de IA y de WhatsApp Business API. Atiende de forma remota a medianas empresas y pymes de Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá. Precio y plazo cerrados por escrito.
 
-## Qué hace
-- Agentes de IA para atención comercial y WhatsApp
-- Workflows financieros y administrativos
-- Sincronización de inventarios y operaciones multicanal
-- Trazabilidad, auditoría y postventa con respaldo documental
+## Servicios
+- [Diagnóstico de ROI, pilotos y brecha regulatoria](https://www.stratafactory.cl/servicios/diagnostico-roi-ia): Medimos el antes, revisamos tus pilotos y tu ERP, y te entregamos un caso de negocio a 90 días. CLP 590.000 a 950.000 + IVA. Plazo: 7 a 10 días hábiles.
+- [Rescate de pilotos de IA](https://www.stratafactory.cl/servicios/rescate-pilotos-ia): Llevamos a producción el chatbot o la automatización que se quedó a medio camino. Desde CLP 2.900.000 + IVA (Sprint Starter, hasta CLP 4.500.000). Plazo: 2 a 4 semanas según el flujo.
+- [IA conectada a tu ERP y facturación electrónica](https://www.stratafactory.cl/servicios/integracion-erp-mcp): Agentes que leen y escriben en tu ERP con permisos mínimos y registro completo, sin migrar software. CLP 6.000.000 a 11.500.000 + IVA (Sprint Core). Plazo: 4 a 6 semanas.
+- [Cumplimiento de IA y control de Shadow AI](https://www.stratafactory.cl/servicios/cumplimiento-ia-shadow-ai): Entorno controlado de IA, filtros de datos personales, flujos de derechos y bitácoras auditables. CLP 6.000.000 a 11.500.000 + IVA (Sprint Core). Plazo: 4 a 6 semanas.
+- [FinOps de WhatsApp API y modelos de IA](https://www.stratafactory.cl/servicios/finops-whatsapp-api): Bajamos tu factura de mensajes de Meta y de modelos de IA sin perder calidad de atención. Desde CLP 2.900.000 + IVA (Sprint Starter, hasta CLP 4.500.000). Plazo: 2 a 3 semanas.
+- [Operación de IA administrada (retainer)](https://www.stratafactory.cl/servicios/operacion-ia-administrada): Monitoreo, parches, alertas de gasto y reporte mensual de costo por resultado. Desde CLP 490.000/mes + IVA. Plazo: Mensual, con contrato mínimo de 6 meses en el plan Esencial.
+- [Capacitación en IA aplicada para equipos](https://www.stratafactory.cl/servicios/capacitacion-ia-equipos): Talleres de 12 a 24 horas con relator en vivo, sobre tus propios procesos y datos. CLP 2.400.000 a 4.200.000 + IVA. Plazo: 2 a 4 semanas.
+- [Productos (Micro-SaaS)](https://www.stratafactory.cl/productos): Strata Postventa, Strata Concilia DTE y Strata WA-FinOps Proxy. Beta asistida en 2027.
+- [Precios de referencia](https://www.stratafactory.cl/servicios#precios): Tabla de precios en CLP + IVA y USD.
 
-## Cómo trabaja
-Diagnóstico sin costo de 30 minutos, línea base medible, diseño del workflow, integración por API y despliegue con medición contra la línea base.
+## Guías y herramientas
+- [La Ley 21.719 y tu IA](https://www.stratafactory.cl/guias/ley-datos-personales-ia-chile): Vigencia desde el 15 de octubre de 2027, cronología del aplazamiento y controles técnicos.
+- [Costos de WhatsApp Business API 2026](https://www.stratafactory.cl/guias/whatsapp-api-costos-2026): Cobro por mensaje de servicio desde el 1 de octubre de 2026, tarifas por país y palancas de ahorro.
+- [Calculadora de WhatsApp API](https://www.stratafactory.cl/herramientas/calculadora-whatsapp-api): Estima el costo anual por país y el ahorro al consolidar mensajes.
+- [Calculadora de tareas manuales](https://www.stratafactory.cl/herramientas/calculadora-costo-manual): Costo mensual de una tarea manual repetitiva.
+- [Test: ¿por qué falló tu piloto de IA?](https://www.stratafactory.cl/herramientas/test-piloto-ia): Recomienda el mejor primer paso.
 
-## Páginas
-- [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
-- [IA para postventa inmobiliaria](https://www.stratafactory.cl/casos/inmobiliaria)
-- [IA para e-commerce y retail](https://www.stratafactory.cl/casos/ecommerce)
-- [IA para salud, estética y servicios](https://www.stratafactory.cl/casos/salud)
+## Industrias, países y financiamiento
+- [Industrias](https://www.stratafactory.cl/industrias): Logística, transporte y comercio exterior; Distribución B2B y mayoristas; Proveedores mineros, construcción e inmobiliarias; Manufactura; Estudios jurídicos y contables; Agroindustria y acuicultura; Salud y clínicas (estética, dental, centros médicos); Finanzas, fintech y cobranza; Comercio, retail y e-commerce
+- [Países](https://www.stratafactory.cl/paises): Chile, Perú, Colombia, México, Ecuador, Costa Rica, Panamá
+- [Financiamiento](https://www.stratafactory.cl/financiamiento): CORFO PATI, franquicia SENCE, ProInnóvate, Fábricas de Productividad, PROCOMER y ANDE.
+
+## Casos
+- [Postventa inmobiliaria](https://www.stratafactory.cl/casos/inmobiliaria): Observaciones por WhatsApp, contratistas con plazo y acta digital.
+- [E-commerce y retail](https://www.stratafactory.cl/casos/ecommerce): Inventario sincronizado y agente de despacho.
+- [Salud, estética y servicios](https://www.stratafactory.cl/casos/salud): Agenda con IA y liquidación automática de honorarios.
+
+## Texto completo
+- [llms-full.txt](https://www.stratafactory.cl/llms-full.txt): contenido completo de servicios, precios, preguntas frecuentes, países y financiamiento.
 
 ## Contacto
 - Email: contacto@stratafactory.cl
 - WhatsApp: +56 9 8174 9481
+- Santiago, Chile
