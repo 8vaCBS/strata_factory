@@ -281,6 +281,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="image" href="/assets/logo.webp" type="image/webp">
+    <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__rv)document.documentElement.classList.add("rv-all")},3500)</script>
+    <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__rv)document.documentElement.classList.add("rv-all")},3500)</script>
+    <script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__rv)document.documentElement.classList.add("rv-all")},3500)</script>
     <link rel="stylesheet" href="/assets/styles.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
 
@@ -301,9 +304,10 @@
             <a href="/" class="flex items-center min-h-[44px]" aria-label="Strata Factory — inicio">
                 <img src="/assets/logo.webp" width="410" height="112" alt="Strata Factory" class="h-10 md:h-14 w-auto" fetchpriority="high">
             </a>
-            <div class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-700">
-                <a href="#por-que" class="hover:text-brand">Por qué confiar</a>
+            <div class="hidden md:flex items-center gap-7 text-sm font-semibold text-gray-700">
                 <a href="#capacidades" class="hover:text-brand">Servicios</a>
+                <a href="#mini-crm" class="hover:text-brand">Mini CRM</a>
+                <a href="#datos" class="hover:text-brand">Datos</a>
                 <a href="#casos" class="hover:text-brand">Casos</a>
                 <a href="#faq" class="hover:text-brand">Preguntas</a>
             </div>
@@ -317,85 +321,282 @@
         </div>
         <div id="mobileMenu" class="hidden md:hidden border-t border-gray-100 bg-white">
             <div class="px-4 pb-2">
-                <a href="#por-que" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Por qué confiar</a>
-                <a href="#calculadora" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Calculadora</a>
                 <a href="#capacidades" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Servicios</a>
+                <a href="#mini-crm" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Mini CRM</a>
+                <a href="#datos" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Datos</a>
                 <a href="#casos" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Casos</a>
+                <a href="#calculadora" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Calculadora</a>
                 <a href="#faq" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Preguntas</a>
             </div>
         </div>
     </nav>
 
     <main id="main">
-    <header class="hero-soft py-12 md:py-24 px-4 md:px-6 relative overflow-hidden border-b border-gray-200">
-        <div class="max-w-4xl mx-auto text-center relative z-10">
-            <p class="eyebrow inline-block px-3 py-1.5 rounded-full bg-white/80 border border-gray-200 text-gray-800 text-xs font-semibold tracking-wide uppercase mb-6">
-                Automatización y sistemas a medida · Chile &amp; LATAM
-            </p>
-            <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold text-gray-900 tracking-tight leading-tight mb-5">
-                Automatizaciones y mini CRM <span class="text-brand">simples que tu equipo sí usa</span>
-            </h1>
-            <p class="text-base md:text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed mb-8">
-                Mini SaaS, sistemas de leads y automatizaciones a medida para dejar de pagar facturas carísimas en plataformas como Salesforce, HubSpot o Power BI. Fáciles de usar para tu equipo y para tus clientes.
-            </p>
-
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-md sm:max-w-none mx-auto">
-                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener"
-                   data-track="form_open" data-loc="hero"
-                   class="bg-wa text-white px-7 py-4 rounded-xl font-bold hover:bg-wa-dark text-center shadow-lg">
-                    Cotizar mi proyecto
-                </a>
-                <a href="#calculadora" data-track="cta_click" data-loc="hero_calc"
-                   class="bg-white text-gray-900 border-2 border-gray-300 px-7 py-4 rounded-xl font-semibold hover:border-gray-900 text-center">
-                    Calcular cuánto me cuesta hoy
-                </a>
+    <header class="hero-soft relative overflow-hidden border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-10 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            <div class="lg:col-span-6 text-center lg:text-left">
+                <p class="eyebrow inline-block px-3 py-1.5 rounded-full bg-white/80 border border-gray-200 text-gray-800 text-xs font-semibold tracking-wide uppercase mb-6">
+                    Automatización y sistemas a medida · Chile &amp; LATAM
+                </p>
+                <h1 class="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-gray-900 tracking-tight leading-[1.05] mb-5">
+                    Automatizaciones y mini CRM <span class="text-brand">simples que tu equipo sí usa</span>
+                </h1>
+                <p class="text-base md:text-xl text-gray-600 max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                    Mini SaaS, sistemas de leads y automatizaciones a medida para dejar de pagar facturas carísimas en plataformas como Salesforce, HubSpot o Power BI. Fáciles de usar para tu equipo y para tus clientes.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 max-w-md sm:max-w-none mx-auto lg:mx-0">
+                    <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="hero" class="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-7 rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-lg shadow-wa/25 transition-colors">Cotizar mi proyecto</a>
+                    <a href="#calculadora" data-track="cta_click" data-loc="hero_calc" class="inline-flex items-center justify-center min-h-[52px] px-7 rounded-xl bg-white text-gray-900 border-2 border-gray-300 font-semibold hover:border-gray-900 transition-colors">Calcular cuánto me cuesta hoy</a>
+                </div>
+                <ul class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-sm text-gray-700 font-medium">
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-wa shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Cotización por escrito y sin compromiso</li>
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-wa shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Respuesta en horario hábil</li>
+                    <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-wa shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Equipo en Santiago, Chile</li>
+                </ul>
             </div>
 
-            <ul class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-gray-700 font-medium">
-                <li>✓ Cotización por escrito y sin compromiso</li>
-                <li>✓ Respuesta en horario hábil</li>
-                <li>✓ Equipo en Santiago, Chile</li>
-            </ul>
+            <!-- Maqueta ilustrativa (decorativa) -->
+            <div class="lg:col-span-6 relative px-2 sm:px-6 pb-10 lg:pb-0" aria-hidden="true">
+                <div class="absolute inset-x-0 top-6 bottom-0 mx-auto max-w-lg bg-gradient-to-tr from-sky-200/50 via-white/0 to-emerald-200/50 blur-3xl rounded-full"></div>
+                <div class="relative mx-auto max-w-xl">
+                    <div class="rounded-2xl bg-white border border-gray-200 shadow-2xl shadow-brand-dark/15 overflow-hidden">
+                        <div class="flex items-center gap-2 px-3 py-2.5 border-b border-gray-200 bg-gray-50">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                            <span class="ml-2 text-[11px] font-semibold text-gray-600">Mini CRM · Leads</span>
+                            <span class="ml-auto text-[9px] font-semibold text-gray-500 bg-white border border-gray-200 rounded-full px-2 py-0.5">Ejemplo ilustrativo</span>
+                        </div>
+                        <div class="grid grid-cols-4 gap-1.5 sm:gap-2 p-2 sm:p-3"><div class="rounded-xl bg-gray-50 border border-gray-200 p-1.5 sm:p-2 space-y-1.5 sm:space-y-2"><p class="flex items-center gap-1 text-[8px] sm:text-[10px] font-bold text-gray-700 uppercase tracking-wide"><span class="w-1.5 h-1.5 rounded-full bg-gray-400"></span>Nuevo</p><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:80%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Chile</span></div><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:65%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">México</span></div><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:72%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Perú</span></div></div><div class="rounded-xl bg-gray-50 border border-gray-200 p-1.5 sm:p-2 space-y-1.5 sm:space-y-2"><p class="flex items-center gap-1 text-[8px] sm:text-[10px] font-bold text-gray-700 uppercase tracking-wide"><span class="w-1.5 h-1.5 rounded-full bg-brand/60"></span>Contactado</p><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:70%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Colombia</span></div><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:85%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Chile</span></div></div><div class="rounded-xl bg-gray-50 border border-gray-200 p-1.5 sm:p-2 space-y-1.5 sm:space-y-2"><p class="flex items-center gap-1 text-[8px] sm:text-[10px] font-bold text-gray-700 uppercase tracking-wide"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span>Cotizado</p><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:75%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Chile</span></div><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:60%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-tint text-brand">Ecuador</span></div></div><div class="rounded-xl bg-gray-50 border border-gray-200 p-1.5 sm:p-2 space-y-1.5 sm:space-y-2"><p class="flex items-center gap-1 text-[8px] sm:text-[10px] font-bold text-gray-700 uppercase tracking-wide"><span class="w-1.5 h-1.5 rounded-full bg-wa"></span>Ganado</p><div class="rounded-lg bg-white border border-gray-200 p-1.5 sm:p-2 shadow-sm space-y-1.5"><div class="h-1.5 rounded bg-gray-300" style="width:82%"></div><div class="h-1.5 rounded bg-gray-200 w-1/2"></div><span class="inline-block text-[8px] sm:text-[9px] leading-none font-bold px-1.5 py-1 rounded-full bg-emerald-100 text-emerald-800">Chile</span></div></div></div>
+                    </div>
+                    <div class="float-slow absolute -top-9 -right-1 sm:-right-5 flex items-center gap-2 bg-white rounded-full shadow-xl border border-gray-200 px-3 py-2 text-[11px] sm:text-xs font-semibold text-gray-800">
+                        <span class="relative flex w-2.5 h-2.5"><span class="absolute inset-0 rounded-full bg-wa opacity-60 ping-slow"></span><span class="relative w-2.5 h-2.5 rounded-full bg-wa"></span></span>Lead nuevo · hace 1 min
+                    </div>
+                    <div class="float-slow-b absolute -bottom-8 -left-1 sm:-left-8 w-56 sm:w-64 rounded-2xl bg-white shadow-xl border border-gray-200 p-3 space-y-2">
+                        <div class="flex items-center gap-2 text-[11px] font-bold text-gray-800"><span class="w-5 h-5 rounded-full bg-wa text-white flex items-center justify-center"><svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>WhatsApp</div>
+                        <p class="text-[11px] leading-snug bg-gray-100 text-gray-800 rounded-xl rounded-tl-sm px-2.5 py-1.5 max-w-[85%]">Hola, quiero cotizar un proyecto</p>
+                        <p class="text-[11px] leading-snug bg-emerald-100 text-emerald-900 rounded-xl rounded-tr-sm px-2.5 py-1.5 ml-auto max-w-[90%]">¡Hola! Cuéntanos qué necesitas y te respondemos en horario hábil.</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </header>
-
-    <!-- RTB: razones para creer -->
+    <section class="py-8 md:py-10 px-4 md:px-6 bg-white border-b border-gray-200" aria-label="Integraciones">
+        <p class="text-center text-xs uppercase tracking-wider text-gray-500 font-semibold mb-4">Nos integramos con lo que ya usas</p>
+        <ul class="flex flex-wrap justify-center gap-2 md:gap-3 max-w-4xl mx-auto">
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">WhatsApp</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">Google Workspace</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">Shopify</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">MercadoLibre</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">Operadores logísticos</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">Calendarios</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">CRM</li>
+            <li class="px-4 py-2 rounded-full bg-gray-50 border border-gray-200 text-sm font-semibold text-gray-700">Tu ERP</li>
+        </ul>
+    </section>
+    <section id="datos" class="py-14 md:py-24 px-4 md:px-6 bg-gradient-to-b from-white to-gray-100 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14 reveal">
+                <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Lo que dicen los datos</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">La mayoría de las empresas aún no logra resultados con IA. Nosotros partimos distinto.</h2>
+                <p class="text-gray-600 mt-4 text-base md:text-lg leading-relaxed">Seis cifras de estudios y proyecciones recientes que explican cómo trabajamos. Son datos de mercado con su fuente, no resultados de Strata Factory.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:0ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="83">83<span class="text-4xl md:text-5xl">%</span></p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">de las empresas de Latinoamérica sigue en etapas tempranas de IA</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Explorando (29%), con pilotos (22%) o en tareas puntuales (32%). Solo 11% la adoptó de forma amplia y apenas 5% reporta resultados significativos. Por eso partimos de un proceso concreto, medido y que tu equipo sí usa.</p>
+                <div class="mt-5 h-2.5 rounded-full bg-tint overflow-hidden" role="img" aria-label="83%"><div class="bar-fill h-2.5 rounded-full bg-gradient-to-r from-brand to-sky-400" style="--w:83%"></div></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">EY, <i>Desafíos y tendencias de las empresas en Latinoamérica 2026</i> · 1.988 directores y ejecutivos</cite></p>
+            </article>
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:80ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="61">61<span class="text-4xl md:text-5xl">%</span></p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">tiene dificultades para convertir su inversión en IA en valor medible</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Sin una línea base, el ahorro es solo una opinión. Medimos horas, errores y tiempos de respuesta antes de construir, y comparamos después.</p>
+                <div class="mt-5 h-2.5 rounded-full bg-tint overflow-hidden" role="img" aria-label="61%"><div class="bar-fill h-2.5 rounded-full bg-gradient-to-r from-brand to-sky-400" style="--w:61%"></div></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">ManageEngine, <i>Digital Transformation in Latin America 2026</i> · 1.000 decisores en Brasil, México, Colombia, Chile y R. Dominicana (promedio regional)</cite></p>
+            </article>
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:160ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="73">73<span class="text-4xl md:text-5xl">%</span></p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">ve en la calidad o disponibilidad de los datos una barrera para la IA</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Contactos en planillas, ventas en WhatsApp personales, sistemas que no se hablan. Además, 79% ya vio resultados de baja calidad que causaron reprocesos o retrasos. Ordenamos lo mínimo necesario antes de automatizar.</p>
+                <div class="mt-5 h-2.5 rounded-full bg-tint overflow-hidden" role="img" aria-label="73%"><div class="bar-fill h-2.5 rounded-full bg-gradient-to-r from-brand to-sky-400" style="--w:73%"></div></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">SAP y Oxford Economics, <i>The Value of AI 2026</i>, citado por SAP Latinoamérica (Tabulado, 26-nov-2026)</cite></p>
+            </article>
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:0ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="3">3<span class="text-4xl md:text-5xl">%</span></p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">se considera completamente preparado para desplegar agentes de IA</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Aunque 64% ya probó casos con agentes. Por eso no entregamos bots sueltos: diseñamos flujos simples, con alcance acotado y una persona que revisa lo importante.</p>
+                <div class="mt-5 h-2.5 rounded-full bg-tint overflow-hidden" role="img" aria-label="3%"><div class="bar-fill h-2.5 rounded-full bg-gradient-to-r from-brand to-sky-400" style="--w:3%"></div></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">SAP y Oxford Economics, <i>The Value of AI 2026</i>, citado por SAP Latinoamérica (Tabulado, 26-nov-2026)</cite></p>
+            </article>
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:80ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="40">+40<span class="text-4xl md:text-5xl">%</span></p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">de los proyectos de IA agéntica podría cancelarse antes de fines de 2027</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Según la proyección, por gobernanza deficiente y valor de negocio mal definido. Nuestra respuesta: empezar chico, medir y escalar solo lo que funciona.</p>
+                <div class="mt-5 h-2.5 rounded-full bg-tint overflow-hidden" role="img" aria-label="40%"><div class="bar-fill h-2.5 rounded-full bg-gradient-to-r from-brand to-sky-400" style="--w:40%"></div></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">Proyección de Gartner, citada por AvanzaMás</cite></p>
+            </article>
+            <article class="reveal card-lift relative flex flex-col bg-white border border-tint-line rounded-3xl p-6 md:p-7 shadow-sm" style="--d:160ms">
+                <span class="absolute inset-x-6 top-0 h-1 rounded-b-full bg-gradient-to-r from-brand via-sky-400 to-wa/70"></span>
+                <p class="stat-num text-6xl md:text-7xl font-extrabold tracking-tight leading-none" data-count="1000">1.000</p>
+                <h3 class="mt-4 text-lg font-bold text-gray-900 leading-snug">mensajes de servicio gratis al mes por número en WhatsApp Business API</h3>
+                <p class="mt-2 text-sm text-gray-600 leading-relaxed">Desde el 1 de octubre de 2026 Meta cobra por mensaje entregado más allá de ese cupo. Las conversaciones cortas y bien diseñadas suelen costar menos que las de un bot que responde en siete burbujas.</p>
+                <div class="mt-5 flex items-center gap-2 text-brand"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11.5h7M8.5 14.5h4"/></svg><span class="text-xs font-bold uppercase tracking-wide">Dato de mercado</span></div>
+                <p class="mt-auto pt-5 text-xs text-gray-500 leading-snug flex gap-1.5"><span class="shrink-0 mt-0.5 w-1.5 h-1.5 rounded-full bg-gray-300"></span><cite class="not-italic">Meta for Developers, <i>Pricing on the WhatsApp Business Platform</i></cite></p>
+            </article>
+            </div>
+            <div class="mt-10 md:mt-12 text-center reveal">
+                <p class="text-gray-700 font-semibold mb-4">¿Te reconoces en alguna? Cuéntanos tu proyecto.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="datos" class="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-7 rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-lg shadow-wa/25 transition-colors">Cotizar mi proyecto</a>
+            </div>
+        </div>
+    </section>
     <section id="por-que" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
+        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14 reveal">
             <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Por qué confiar en nosotros</p>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">No prometemos ahorros: los medimos contigo</h2>
-            <p class="text-gray-600 mt-4 text-base">Cada afirmación de esta página se puede verificar al definir tu proyecto. Así lo hacemos.</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">No prometemos ahorros: los medimos contigo</h2>
+            <p class="text-gray-600 mt-4 text-base md:text-lg">Cada afirmación de esta página se puede verificar al definir tu proyecto. Así lo hacemos.</p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            <article class="bg-white border border-gray-200 p-6 rounded-2xl">
-                <p class="text-brand font-extrabold text-sm">1 · Línea base primero</p>
-                <h3 class="font-bold text-lg mt-2 mb-2">Medimos antes de construir</h3>
+            <article class="reveal card-lift bg-white border border-gray-200 p-6 rounded-2xl" style="--d:0ms">
+                <div class="flex items-center justify-between">
+                    <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+                    <span class="text-5xl font-extrabold text-gray-200 leading-none">01</span>
+                </div>
+                <h3 class="font-bold text-lg mt-4 mb-2">Medimos antes de construir</h3>
                 <p class="text-gray-600 text-sm leading-relaxed">Registramos horas, errores y tiempos de respuesta actuales. Sin línea base no hay forma honesta de probar un ahorro.</p>
             </article>
-            <article class="bg-white border border-gray-200 p-6 rounded-2xl">
-                <p class="text-brand font-extrabold text-sm">2 · Supuestos visibles</p>
-                <h3 class="font-bold text-lg mt-2 mb-2">Cálculo que puedes auditar</h3>
+            <article class="reveal card-lift bg-white border border-gray-200 p-6 rounded-2xl" style="--d:80ms">
+                <div class="flex items-center justify-between">
+                    <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7V3Z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></span>
+                    <span class="text-5xl font-extrabold text-gray-200 leading-none">02</span>
+                </div>
+                <h3 class="font-bold text-lg mt-4 mb-2">Cálculo que puedes auditar</h3>
                 <p class="text-gray-600 text-sm leading-relaxed">Nuestra calculadora usa tus números y un escenario de reducción que tú ajustas. Nada de porcentajes escondidos.</p>
             </article>
-            <article class="bg-white border border-gray-200 p-6 rounded-2xl">
-                <p class="text-brand font-extrabold text-sm">3 · Tu stack, no el nuestro</p>
-                <h3 class="font-bold text-lg mt-2 mb-2">Integración con lo que ya usas</h3>
+            <article class="reveal card-lift bg-white border border-gray-200 p-6 rounded-2xl" style="--d:160ms">
+                <div class="flex items-center justify-between">
+                    <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span>
+                    <span class="text-5xl font-extrabold text-gray-200 leading-none">03</span>
+                </div>
+                <h3 class="font-bold text-lg mt-4 mb-2">Integración con lo que ya usas</h3>
                 <p class="text-gray-600 text-sm leading-relaxed">WhatsApp, Shopify, MercadoLibre, operadores logísticos, calendarios y CRM. Revisamos la conexión técnica antes de cotizar.</p>
             </article>
-            <article class="bg-white border border-gray-200 p-6 rounded-2xl">
-                <p class="text-brand font-extrabold text-sm">4 · Todo queda registrado</p>
-                <h3 class="font-bold text-lg mt-2 mb-2">Trazabilidad por diseño</h3>
+            <article class="reveal card-lift bg-white border border-gray-200 p-6 rounded-2xl" style="--d:240ms">
+                <div class="flex items-center justify-between">
+                    <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                    <span class="text-5xl font-extrabold text-gray-200 leading-none">04</span>
+                </div>
+                <h3 class="font-bold text-lg mt-4 mb-2">Trazabilidad por diseño</h3>
                 <p class="text-gray-600 text-sm leading-relaxed">Cada acción del agente queda en un registro auditable, con respaldo documental cuando el proceso es legal o contractual.</p>
             </article>
         </div>
     </section>
-
-    <!-- Calculadora -->
-    <section id="calculadora" class="py-14 md:py-24 px-4 md:px-6 bg-white border-y border-gray-200">
+    <section id="mini-crm" class="py-14 md:py-24 px-4 md:px-6 bg-white border-y border-gray-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 reveal">
+                <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Mini CRM y sistema de leads</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight leading-[1.1]">Tu propio CRM, simple y a tu medida</h2>
+                <p class="text-gray-600 mt-4 text-base md:text-lg leading-relaxed">Para equipos que pagan una plataforma gigante y usan solo una parte. Construimos un sistema liviano con lo que de verdad necesitas, que tu equipo entiende el primer día.</p>
+                <ul class="mt-7 space-y-4">
+                    <li class="flex gap-3"><span class="w-10 h-10 rounded-xl bg-tint text-brand flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span><div><p class="font-bold text-gray-900">Cada lead entra solo</p><p class="text-sm text-gray-600 leading-relaxed">Del formulario de tu web y de WhatsApp directo a tu panel, con origen, país y lo que necesita.</p></div></li>
+                    <li class="flex gap-3"><span class="w-10 h-10 rounded-xl bg-tint text-brand flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><div><p class="font-bold text-gray-900">Estados y próxima acción</p><p class="text-sm text-gray-600 leading-relaxed">Nuevo, contactado, cotizado, ganado o perdido. Nada se pierde y siempre sabes qué sigue.</p></div></li>
+                    <li class="flex gap-3"><span class="w-10 h-10 rounded-xl bg-tint text-brand flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><div><p class="font-bold text-gray-900">Aviso al instante</p><p class="text-sm text-gray-600 leading-relaxed">Tu equipo recibe cada lead por correo con un enlace para responder por WhatsApp en un clic.</p></div></li>
+                    <li class="flex gap-3"><span class="w-10 h-10 rounded-xl bg-tint text-brand flex items-center justify-center shrink-0"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg></span><div><p class="font-bold text-gray-900">Un panel con lo que importa</p><p class="text-sm text-gray-600 leading-relaxed">De dónde vienen tus clientes y cuánto tardas en responder, sin pagar por funciones que no ocupas.</p></div></li>
+                </ul>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20mini%20CRM%20o%20sistema%20de%20leads." target="_blank" rel="noopener" data-track="form_open" data-loc="mini_crm" data-need="mini-crm" class="inline-flex items-center justify-center gap-2.5 min-h-[52px] px-7 rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-lg shadow-wa/25 transition-colors mt-8">Cotizar mi mini CRM</a>
+            </div>
+            <div class="lg:col-span-7 reveal" style="--d:120ms" aria-hidden="true">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-tr from-sky-200/50 to-emerald-200/40 blur-3xl rounded-[2rem]"></div>
+                    <div class="relative rounded-3xl bg-white border border-gray-200 shadow-2xl shadow-brand-dark/10 overflow-hidden">
+                        <div class="flex items-center gap-2 px-4 py-3 border-b border-gray-200 bg-gray-50">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span><span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                            <span class="ml-2 text-xs font-semibold text-gray-600">Panel de leads</span>
+                            <span class="ml-auto text-[10px] font-semibold text-gray-500 bg-white border border-gray-200 rounded-full px-2 py-0.5">Datos de muestra</span>
+                        </div>
+                        <div class="p-4 md:p-6 grid grid-cols-1 sm:grid-cols-5 gap-4">
+                            <div class="sm:col-span-3 rounded-2xl border border-gray-200 p-4">
+                                <p class="text-xs font-bold text-gray-700 mb-3">Leads por origen</p>
+                                <div class="flex items-end gap-2 sm:gap-3 h-36"><div class="flex-1 flex flex-col justify-end items-center gap-1"><div class="w-full rounded-t-md bg-gradient-to-t from-brand to-sky-400" style="height:52px"></div><span class="text-[9px] text-gray-500 font-semibold">Web</span></div><div class="flex-1 flex flex-col justify-end items-center gap-1"><div class="w-full rounded-t-md bg-gradient-to-t from-brand to-sky-400" style="height:96px"></div><span class="text-[9px] text-gray-500 font-semibold">WhatsApp</span></div><div class="flex-1 flex flex-col justify-end items-center gap-1"><div class="w-full rounded-t-md bg-gradient-to-t from-brand to-sky-400" style="height:38px"></div><span class="text-[9px] text-gray-500 font-semibold">LinkedIn</span></div><div class="flex-1 flex flex-col justify-end items-center gap-1"><div class="w-full rounded-t-md bg-gradient-to-t from-brand to-sky-400" style="height:74px"></div><span class="text-[9px] text-gray-500 font-semibold">Google</span></div><div class="flex-1 flex flex-col justify-end items-center gap-1"><div class="w-full rounded-t-md bg-gradient-to-t from-brand to-sky-400" style="height:30px"></div><span class="text-[9px] text-gray-500 font-semibold">Referidos</span></div></div>
+                            </div>
+                            <div class="sm:col-span-2 space-y-3">
+                                <div class="rounded-2xl border border-gray-200 p-4"><p class="text-[11px] font-semibold text-gray-500">Tiempo de primera respuesta</p><p class="text-2xl font-extrabold text-gray-900 mt-1">&lt; 5 min</p><p class="text-[11px] text-wa font-bold mt-1">Meta de respuesta</p></div>
+                                <div class="rounded-2xl border border-gray-200 p-4"><p class="text-[11px] font-semibold text-gray-500 mb-2">Embudo</p>
+                                    <div class="space-y-1.5"><div class="h-2 rounded-full bg-brand w-full"></div><div class="h-2 rounded-full bg-brand/70 w-4/5"></div><div class="h-2 rounded-full bg-brand/45 w-3/5"></div><div class="h-2 rounded-full bg-wa w-2/5"></div></div>
+                                </div>
+                            </div>
+                            <div class="sm:col-span-5 rounded-2xl border border-gray-200 divide-y divide-gray-100">
+                                <div class="flex items-center gap-3 p-3"><span class="w-8 h-8 rounded-full bg-tint text-brand text-xs font-bold flex items-center justify-center">AP</span><div class="flex-1 min-w-0"><div class="h-2 rounded bg-gray-300 w-1/3"></div><div class="h-1.5 rounded bg-gray-200 w-1/2 mt-1.5"></div></div><span class="text-[10px] font-bold px-2 py-1 rounded-full bg-tint text-brand">Cotizado</span></div>
+                                <div class="flex items-center gap-3 p-3"><span class="w-8 h-8 rounded-full bg-tint text-brand text-xs font-bold flex items-center justify-center">JR</span><div class="flex-1 min-w-0"><div class="h-2 rounded bg-gray-300 w-2/5"></div><div class="h-1.5 rounded bg-gray-200 w-1/3 mt-1.5"></div></div><span class="text-[10px] font-bold px-2 py-1 rounded-full bg-gray-100 text-gray-600">Nuevo</span></div>
+                                <div class="flex items-center gap-3 p-3"><span class="w-8 h-8 rounded-full bg-tint text-brand text-xs font-bold flex items-center justify-center">MS</span><div class="flex-1 min-w-0"><div class="h-2 rounded bg-gray-300 w-1/4"></div><div class="h-1.5 rounded bg-gray-200 w-2/5 mt-1.5"></div></div><span class="text-[10px] font-bold px-2 py-1 rounded-full bg-emerald-100 text-emerald-800">Ganado</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="capacidades" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14 reveal">
+            <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Servicios</p>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">¿Dónde pierde horas tu equipo hoy?</h2>
+            <p class="text-gray-600 mt-4 text-base md:text-lg">Elige tu caso. Cada solución se conecta a lo que ya usas y queda simple de operar.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:0ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.9.7 3.2 2.4 3.5 5.2"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Pagas licencias carísimas por un CRM que casi no usas</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Un mini CRM y un sistema de leads hechos a la medida de tu equipo: contactos, cotizaciones y seguimiento en un solo lugar, simple de usar, como alternativa a plataformas como Salesforce o HubSpot.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Todos tus leads y clientes ordenados, sin pagar por funciones que no ocupas.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20mini%20CRM%20o%20sistema%20de%20leads." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_mini-crm" data-need="mini-crm" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:80ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 11.5h7M8.5 14.5h4"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Respondes cotizaciones y consultas por WhatsApp a mano</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Un agente de IA responde, califica prospectos y agenda citas por WhatsApp y correo, conectado a tus bases de datos y con traspaso a una persona cuando hace falta.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Respuesta inmediata 24/7 y a tu equipo solo llegan prospectos calificados.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20la%20automatizaci%C3%B3n%20de%20WhatsApp%20y%20atenci%C3%B3n." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_automatizar-whatsapp" data-need="automatizar-whatsapp" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:160ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Cobrar es perseguir facturas y cuadrar planillas</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Conciliación de datos, informes y seguimiento de cobros automáticos, con procesamiento de documentación contable sin digitación manual.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Menos errores en planillas y menos horas administrativas.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20la%20automatizaci%C3%B3n%20de%20cobranza%20y%20planillas." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_conectar-sistemas" data-need="conectar-sistemas" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:0ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-5 9 5-9 5-9-5Z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Tu stock y tus ventas no cuadran entre canales</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Integramos plataformas de venta, ERP y bodegas con reglas de negocio e IA para anticipar quiebres de stock.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Stock consistente entre canales.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20la%20integraci%C3%B3n%20de%20inventario%20y%20canales%20de%20venta." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_conectar-sistemas" data-need="conectar-sistemas" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:80ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Tus reportes viven en planillas o en un panel que nadie abre</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Mini SaaS y paneles a medida: herramientas internas y tableros simples, conectados a tus datos, que tu equipo abre cada día.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Datos al día en un panel que tu equipo entiende, sin depender de licencias caras.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20mini%20SaaS%20o%20panel%20a%20medida." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_mini-saas" data-need="mini-saas" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="reveal card-lift group bg-white border border-gray-200 p-6 md:p-8 rounded-3xl flex flex-col" style="--d:160ms">
+                <span class="w-12 h-12 rounded-2xl bg-tint text-brand flex items-center justify-center mb-4"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8 4 12l4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>
+                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Necesitas una web o un sistema simple que tu equipo sí use</h3>
+                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4 flex-1">Desarrollamos sitios web y sistemas a medida (formularios, paneles, flujos de aprobación) sobre herramientas simples como Google Workspace, WhatsApp o tu ERP.</p>
+                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Datos ordenados desde el primer día y menos software nuevo que aprender.</p>
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20sitio%20web%20o%20sistema%20a%20medida." target="_blank" rel="noopener" data-track="form_open" data-loc="servicio_web-marketing" data-need="web-marketing" class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-brand hover:text-brand-dark">Cotizar esto <svg class="w-4 h-4 transition-transform group-hover:translate-x-1 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+        </div>
+    </section>
+<section id="calculadora" class="py-14 md:py-24 px-4 md:px-6 bg-white border-y border-gray-200">
         <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             <div>
                 <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Calculadora</p>
-                <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">¿Cuánto cuesta hoy una tarea manual en tu empresa?</h2>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">¿Cuánto cuesta hoy una tarea manual en tu empresa?</h2>
                 <p class="text-gray-600 mt-4 text-base leading-relaxed">Ingresa cuánto tiempo dedica tu equipo a una tarea repetitiva (responder consultas, digitar, conciliar, coordinar). El costo mensual sale solo de tus datos; el ahorro depende del escenario que elijas.</p>
             </div>
             <form id="calc" class="bg-gray-50 border border-gray-200 rounded-2xl p-5 md:p-6 space-y-4" onsubmit="return false">
@@ -428,120 +629,111 @@
             </form>
         </div>
     </section>
-
-    <section id="capacidades" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
-            <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Servicios</p>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">¿Dónde pierde horas tu equipo hoy?</h2>
-            <p class="text-gray-600 mt-4 text-base">Elige tu caso. Cada solución se conecta a lo que ya usas y queda simple de operar.</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-8">
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Pagas licencias carísimas por un CRM que casi no usas</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Un mini CRM y un sistema de leads hechos a la medida de tu equipo: contactos, cotizaciones y seguimiento en un solo lugar, simple de usar, como alternativa a plataformas como Salesforce o HubSpot.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Todos tus leads y clientes ordenados, sin pagar por funciones que no ocupas.</p>
-            </article>
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Respondes cotizaciones y consultas por WhatsApp a mano</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Un agente de IA responde, califica prospectos y agenda citas por WhatsApp y correo, conectado a tus bases de datos y con traspaso a una persona cuando hace falta.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Respuesta inmediata 24/7 y a tu equipo solo llegan prospectos calificados.</p>
-            </article>
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Cobrar es perseguir facturas y cuadrar planillas</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Conciliación de datos, informes y seguimiento de cobros automáticos, con procesamiento de documentación contable sin digitación manual.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Menos errores en planillas y menos horas administrativas.</p>
-            </article>
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Tu stock y tus ventas no cuadran entre canales</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Integramos plataformas de venta, ERP y bodegas con reglas de negocio e IA para anticipar quiebres de stock.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Stock consistente entre canales.</p>
-            </article>
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Tus reportes viven en planillas o en un panel que nadie abre</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Mini SaaS y paneles a medida: herramientas internas y tableros simples, conectados a tus datos, que tu equipo abre cada día.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Datos al día en un panel que tu equipo entiende, sin depender de licencias caras.</p>
-            </article>
-            <article class="bg-white border border-gray-200 p-6 md:p-8 rounded-2xl">
-                <h3 class="text-lg md:text-xl font-bold text-gray-900 mb-3">Necesitas una web o un sistema simple que tu equipo sí use</h3>
-                <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">Desarrollamos sitios web y sistemas a medida (formularios, paneles, flujos de aprobación) sobre herramientas simples como Google Workspace, WhatsApp o tu ERP.</p>
-                <p class="text-sm text-brand font-semibold bg-tint px-3 py-2 rounded-xl border border-tint-line">Qué cambia: Datos ordenados desde el primer día y menos software nuevo que aprender.</p>
-            </article>
-        </div>
-        <div class="text-center mt-8 md:mt-10">
-            <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="servicios" class="inline-block w-full sm:w-auto bg-wa text-white px-8 py-4 rounded-xl font-bold hover:bg-wa-dark">Quiero cotizar el mío</a>
-        </div>
-    </section>
-
-    <section id="casos" class="py-14 md:py-24 bg-white border-y border-gray-200 px-4 md:px-6">
+    <section id="casos" class="py-14 md:py-24 bg-gray-100 border-y border-gray-200 px-4 md:px-6">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
+            <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14 reveal">
                 <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Casos de aplicación</p>
-                <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Así se ve en tu industria</h2>
-                <p class="text-gray-600 mt-4 text-base">Tres escenarios con su arquitectura y la forma de medir el resultado.</p>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">Así se ve en tu industria</h2>
+                <p class="text-gray-600 mt-4 text-base md:text-lg">Tres escenarios con su arquitectura y la forma de medir el resultado.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
-                <article class="bg-gray-50 rounded-2xl border border-gray-200 p-6 flex flex-col justify-between">
-                    <div>
-                        <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">Inmobiliario · Postventa</p>
-                        <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">IA para postventa inmobiliaria</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">Recepción de observaciones por WhatsApp, asignación a contratistas con plazo y acta digital de cierre.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+                <article class="reveal card-lift group bg-white rounded-3xl border border-gray-200 overflow-hidden flex flex-col" style="--d:0ms">
+                    <div class="relative h-32 bg-gradient-to-br from-tint via-white to-emerald-50 flex items-center justify-center border-b border-gray-200">
+                        <span class="absolute inset-0 grid-dots opacity-60"></span>
+                        <span class="relative w-16 h-16 rounded-2xl bg-white shadow-lg text-brand flex items-center justify-center"><svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4l9-2v19M14 9l5 2v10M3 21h18M9 8h1M9 12h1M9 16h1"/></svg></span>
                     </div>
-                    <a href="/casos/inmobiliaria" data-track="case_click" data-loc="inmobiliaria" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm">Ver el caso →</a>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">Inmobiliario · Postventa</p>
+                            <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">IA para postventa inmobiliaria</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">Recepción de observaciones por WhatsApp, asignación a contratistas con plazo y acta digital de cierre.</p>
+                            <ul class="mt-4 flex flex-wrap gap-1.5"><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">WhatsApp</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Contratistas</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Acta digital</li></ul>
+                        </div>
+                        <a href="/casos/inmobiliaria" data-track="case_click" data-loc="inmobiliaria" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm transition-colors">Ver el caso →</a>
+                    </div>
                 </article>
-                <article class="bg-gray-50 rounded-2xl border border-gray-200 p-6 flex flex-col justify-between">
-                    <div>
-                        <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">E-commerce · Retail</p>
-                        <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">Inventario multicanal sin descalces</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">Stock sincronizado entre tiendas y marketplaces, y un agente que informa el estado de despacho.</p>
+                <article class="reveal card-lift group bg-white rounded-3xl border border-gray-200 overflow-hidden flex flex-col" style="--d:80ms">
+                    <div class="relative h-32 bg-gradient-to-br from-tint via-white to-emerald-50 flex items-center justify-center border-b border-gray-200">
+                        <span class="absolute inset-0 grid-dots opacity-60"></span>
+                        <span class="relative w-16 h-16 rounded-2xl bg-white shadow-lg text-brand flex items-center justify-center"><svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></svg></span>
                     </div>
-                    <a href="/casos/ecommerce" data-track="case_click" data-loc="ecommerce" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm">Ver el caso →</a>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">E-commerce · Retail</p>
+                            <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">Inventario multicanal sin descalces</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">Stock sincronizado entre tiendas y marketplaces, y un agente que informa el estado de despacho.</p>
+                            <ul class="mt-4 flex flex-wrap gap-1.5"><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Shopify</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">MercadoLibre</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Despachos</li></ul>
+                        </div>
+                        <a href="/casos/ecommerce" data-track="case_click" data-loc="ecommerce" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm transition-colors">Ver el caso →</a>
+                    </div>
                 </article>
-                <article class="bg-gray-50 rounded-2xl border border-gray-200 p-6 flex flex-col justify-between">
-                    <div>
-                        <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">Salud · Estética · Servicios</p>
-                        <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">Agenda llena y comisiones sin planilla</h3>
-                        <p class="text-gray-600 text-sm leading-relaxed">Agendamiento por WhatsApp, confirmación de asistencia y liquidación automática por profesional.</p>
+                <article class="reveal card-lift group bg-white rounded-3xl border border-gray-200 overflow-hidden flex flex-col" style="--d:160ms">
+                    <div class="relative h-32 bg-gradient-to-br from-tint via-white to-emerald-50 flex items-center justify-center border-b border-gray-200">
+                        <span class="absolute inset-0 grid-dots opacity-60"></span>
+                        <span class="relative w-16 h-16 rounded-2xl bg-white shadow-lg text-brand flex items-center justify-center"><svg class="w-8 h-8 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11Z"/></svg></span>
                     </div>
-                    <a href="/casos/salud" data-track="case_click" data-loc="salud" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm">Ver el caso →</a>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <p class="eyebrow text-xs font-bold text-brand uppercase tracking-wider">Salud · Estética · Servicios</p>
+                            <h3 class="text-lg font-bold text-gray-900 mt-3 mb-2">Agenda llena y comisiones sin planilla</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">Agendamiento por WhatsApp, confirmación de asistencia y liquidación automática por profesional.</p>
+                            <ul class="mt-4 flex flex-wrap gap-1.5"><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Agenda</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Asistencia</li><li class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-gray-100 text-gray-700">Comisiones</li></ul>
+                        </div>
+                        <a href="/casos/salud" data-track="case_click" data-loc="salud" class="mt-6 block text-center bg-brand text-white font-bold hover:bg-brand-dark px-4 py-3 rounded-xl text-sm transition-colors">Ver el caso →</a>
+                    </div>
                 </article>
             </div>
         </div>
     </section>
-
     <section id="metodologia" class="py-14 md:py-24 px-4 md:px-6 max-w-7xl mx-auto">
-        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14">
+        <div class="text-center max-w-3xl mx-auto mb-10 md:mb-14 reveal">
             <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Cómo empezamos</p>
-            <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Del primer mensaje a tu primer proceso automatizado, sin sorpresas</h2>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">Del primer mensaje a tu primer proceso automatizado, sin sorpresas</h2>
         </div>
-        <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">01 · Cuéntanos tu proyecto</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Brief inicial</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Una conversación corta por WhatsApp: qué necesitas, qué sistemas usas y dónde se pierde tiempo hoy.</p>
+        <div class="relative">
+            <span class="hidden md:block absolute top-[1.375rem] left-[12.5%] right-[12.5%] h-0.5 bg-gradient-to-r from-brand/20 via-brand to-brand/20"></span>
+            <span class="md:hidden absolute left-[1.3rem] top-4 bottom-4 w-0.5 bg-brand/25"></span>
+            <ol class="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-6">
+            <li class="reveal relative pl-14 md:pl-0 md:pt-16" style="--d:0ms">
+                <span class="absolute left-0 top-0 md:left-1/2 md:-translate-x-1/2 w-11 h-11 rounded-full bg-white border-2 border-brand text-brand font-extrabold flex items-center justify-center shadow-md z-10">1</span>
+                <div class="bg-white p-6 rounded-2xl border border-gray-200 md:text-center card-lift h-full">
+                    <p class="text-brand font-extrabold text-sm">Cuéntanos tu proyecto</p>
+                    <h3 class="text-gray-900 font-bold mt-1 mb-2">Brief inicial</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Una conversación corta por WhatsApp: qué necesitas, qué sistemas usas y dónde se pierde tiempo hoy.</p>
+                </div>
             </li>
-            <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">02 · Cotización por escrito</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Alcance y plazo claros</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Recibes por escrito el alcance, el plazo y las condiciones antes de construir nada. Sin letra chica.</p>
+            <li class="reveal relative pl-14 md:pl-0 md:pt-16" style="--d:80ms">
+                <span class="absolute left-0 top-0 md:left-1/2 md:-translate-x-1/2 w-11 h-11 rounded-full bg-white border-2 border-brand text-brand font-extrabold flex items-center justify-center shadow-md z-10">2</span>
+                <div class="bg-white p-6 rounded-2xl border border-gray-200 md:text-center card-lift h-full">
+                    <p class="text-brand font-extrabold text-sm">Cotización por escrito</p>
+                    <h3 class="text-gray-900 font-bold mt-1 mb-2">Alcance y plazo claros</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Recibes por escrito el alcance, el plazo y las condiciones antes de construir nada. Sin letra chica.</p>
+                </div>
             </li>
-            <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">03 · Piloto de un proceso</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Empezamos por lo que más pesa</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Automatizamos primero el proceso que más horas consume y lo probamos con tus datos reales.</p>
+            <li class="reveal relative pl-14 md:pl-0 md:pt-16" style="--d:160ms">
+                <span class="absolute left-0 top-0 md:left-1/2 md:-translate-x-1/2 w-11 h-11 rounded-full bg-white border-2 border-brand text-brand font-extrabold flex items-center justify-center shadow-md z-10">3</span>
+                <div class="bg-white p-6 rounded-2xl border border-gray-200 md:text-center card-lift h-full">
+                    <p class="text-brand font-extrabold text-sm">Piloto de un proceso</p>
+                    <h3 class="text-gray-900 font-bold mt-1 mb-2">Empezamos por lo que más pesa</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Automatizamos primero el proceso que más horas consume y lo probamos con tus datos reales.</p>
+                </div>
             </li>
-            <li class="bg-white p-6 rounded-2xl border border-gray-200">
-                <p class="text-brand font-extrabold">04 · Medición</p>
-                <h3 class="text-gray-900 font-bold mt-2 mb-2">Resultado contra tu línea base</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Comparamos contra la medición inicial. Si funciona, escalamos al siguiente proceso.</p>
+            <li class="reveal relative pl-14 md:pl-0 md:pt-16" style="--d:240ms">
+                <span class="absolute left-0 top-0 md:left-1/2 md:-translate-x-1/2 w-11 h-11 rounded-full bg-white border-2 border-brand text-brand font-extrabold flex items-center justify-center shadow-md z-10">4</span>
+                <div class="bg-white p-6 rounded-2xl border border-gray-200 md:text-center card-lift h-full">
+                    <p class="text-brand font-extrabold text-sm">Medición</p>
+                    <h3 class="text-gray-900 font-bold mt-1 mb-2">Resultado contra tu línea base</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Comparamos contra la medición inicial. Si funciona, escalamos al siguiente proceso.</p>
+                </div>
             </li>
-        </ol>
+            </ol>
+        </div>
     </section>
-
-    <section id="faq" class="py-14 md:py-24 px-4 md:px-6 bg-white border-y border-gray-200">
+<section id="faq" class="py-14 md:py-24 px-4 md:px-6 bg-white border-y border-gray-200">
         <div class="max-w-3xl mx-auto">
             <div class="text-center mb-10">
                 <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Preguntas frecuentes</p>
-                <h2 class="text-2xl md:text-4xl font-extrabold text-gray-900 mt-2">Lo que suelen preguntarnos</h2>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-gray-900 mt-3 tracking-tight">Lo que suelen preguntarnos</h2>
             </div>
             <div class="space-y-3">
                 <details class="group bg-gray-50 border border-gray-200 rounded-xl p-5">
@@ -583,21 +775,22 @@
             </div>
         </div>
     </section>
-
-    <section id="contacto" class="py-14 md:py-24 px-4 md:px-6 bg-gray-100">
-        <div class="max-w-5xl mx-auto bg-white rounded-3xl border border-gray-200 p-6 md:p-14 shadow-xl">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-                <div class="lg:col-span-7 space-y-5">
-                    <p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Cotización sin compromiso</p>
-                    <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900 leading-tight">Cuéntanos tu proyecto</h2>
-                    <p class="text-gray-600 text-base leading-relaxed">En una conversación corta vemos qué necesitas, qué sistemas usas y cómo resolverlo de forma simple. Te respondemos en horario hábil de Chile.</p>
-                    <p class="text-sm text-gray-600">También puedes escribirnos a <a href="mailto:contacto@stratafactory.cl" class="font-semibold text-gray-800 underline">contacto@stratafactory.cl</a>.</p>
-                </div>
-                <div class="lg:col-span-5 bg-gray-50 p-5 md:p-6 rounded-2xl border border-gray-200 space-y-3">
-                    <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="contacto"
-                       class="flex items-center justify-center gap-2.5 w-full min-h-[52px] rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-md"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotizar mi proyecto</a>
-                    <p class="text-xs text-gray-500 text-center leading-snug">Te pedimos nombre y WhatsApp, y abrimos el chat con tu solicitud lista. <a href="/privacidad" class="underline">Política de privacidad</a></p>
-                </div>
+    <section id="contacto" class="relative overflow-hidden py-16 md:py-28 px-4 md:px-6 bg-gradient-to-br from-brand-dark via-[#0B2552] to-brand text-white">
+        <span class="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-sky-400/20 blur-3xl"></span>
+        <span class="absolute -bottom-24 -right-16 w-96 h-96 rounded-full bg-emerald-400/15 blur-3xl"></span>
+        <div class="relative max-w-4xl mx-auto text-center reveal">
+            <p class="eyebrow text-sky-200 font-bold uppercase tracking-wider text-xs">Cotización sin compromiso</p>
+            <h2 class="text-3xl md:text-6xl font-extrabold leading-[1.05] tracking-tight mt-3">Cuéntanos tu proyecto</h2>
+            <p class="text-sky-100/90 text-base md:text-xl leading-relaxed mt-5 max-w-2xl mx-auto">En una conversación corta vemos qué necesitas, qué sistemas usas y cómo resolverlo de forma simple. Te respondemos en horario hábil de Chile.</p>
+            <div class="mt-9 max-w-md mx-auto">
+                <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="contacto"
+                   class="flex items-center justify-center gap-2.5 w-full min-h-[56px] rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-lg shadow-xl shadow-black/30 transition-colors"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotizar mi proyecto</a>
+                <p class="text-xs text-sky-100/80 text-center leading-snug mt-3">Te pedimos nombre y WhatsApp, y abrimos el chat con tu solicitud lista. <a href="/privacidad" class="underline">Política de privacidad</a></p>
+            </div>
+            <p class="mt-6 text-sm text-sky-100/90">También puedes escribirnos a <a href="mailto:contacto@stratafactory.cl" class="font-semibold text-white underline">contacto@stratafactory.cl</a></p>
+            <div class="mt-10 pt-8 border-t border-white/15">
+                <p class="text-xs uppercase tracking-wider text-sky-200 font-semibold mb-3">Atendemos de forma remota desde Santiago</p>
+                <ul class="flex flex-wrap justify-center gap-2"><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Chile</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>México</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Colombia</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Perú</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ecuador</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Costa Rica</li><li class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-sm font-semibold"><svg class="w-3.5 h-3.5 text-sky-200 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Panamá</li></ul>
             </div>
         </div>
     </section>
@@ -624,7 +817,7 @@
         </div>
     </footer>
 
-    <!-- Barra de conversión móvil -->
+<!-- Barra de conversión móvil -->
     <div id="stickyBar" class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white px-3 pt-2.5 shadow-[0_-4px_16px_rgba(0,0,0,0.14)] transition-transform duration-200" style="padding-bottom:max(0.625rem,env(safe-area-inset-bottom))">
         <a href="https://wa.me/56981749481?text=Hola%20Strata%20Factory%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener" data-track="form_open" data-loc="sticky" class="flex items-center justify-center gap-2.5 w-full min-h-[50px] rounded-[10px] bg-[#0E7A40] text-white font-bold text-base active:bg-[#0b6234]"><svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Cotizar mi proyecto</a>
     </div>

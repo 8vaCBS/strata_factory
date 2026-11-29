@@ -139,6 +139,8 @@
     dlg.querySelector('#leadFormWrap').classList.remove('hidden');
     dlg.querySelector('#leadDone').classList.add('hidden');
     dlg.querySelector('#leadError').classList.add('hidden');
+    var needSel = dlg.querySelector('[name=necesidad]');
+    if (needSel) needSel.value = trigger.getAttribute('data-need') || ''; // el botón de cada servicio llega con la opción elegida
     var btn = dlg.querySelector('#leadForm button[type=submit]');
     btn.disabled = false;
     var wa = dlg.querySelector('[name=whatsapp]');
@@ -261,6 +263,38 @@
     });
     render();
   }
+
+  /* ---------- Aparición suave y contadores (mejora progresiva; el texto final ya está en el HTML) ---------- */
+  (function reveal() {
+    var els = document.querySelectorAll('.reveal');
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var nf = new Intl.NumberFormat('es-CL');
+    function countUp(el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      if (!target || reduce) return;
+      var node = el.firstChild; // el número es el primer nodo de texto; el "%" va en un <span> aparte
+      if (!node || node.nodeType !== 3) return;
+      var prefix = (node.nodeValue.match(/^[^\d]*/) || [''])[0];
+      var t0 = null;
+      function frame(t) {
+        if (t0 === null) t0 = t;
+        var k = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - k, 3);
+        node.nodeValue = prefix + nf.format(Math.round(target * e));
+        if (k < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    function show(el) {
+      el.classList.add('in');
+      el.querySelectorAll('[data-count]').forEach(countUp);
+    }
+    window.__rv = true;
+    if (!('IntersectionObserver' in window) || reduce) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { show(en.target); io.unobserve(en.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+  })();
 
   // Barra inferior móvil: se oculta cuando la sección de contacto está a la vista
   var bar = document.getElementById('stickyBar');

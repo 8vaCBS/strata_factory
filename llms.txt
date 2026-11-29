@@ -13,6 +13,13 @@
 ## Cómo trabaja
 Brief inicial del proyecto, cotización por escrito, línea base medible, diseño, integración por API y despliegue con medición contra la línea base. Los proyectos se cotizan caso a caso.
 
+## Datos de mercado citados en el sitio (no son resultados de Strata Factory)
+- 83% de las empresas de Latinoamérica sigue en etapas tempranas de IA; solo 11% la adoptó de forma amplia y 5% reporta resultados significativos. Fuente: EY, Desafíos y tendencias de las empresas en Latinoamérica 2026 (1.988 directores y ejecutivos).
+- 61% tiene dificultades para convertir su inversión en IA en valor medible. Fuente: ManageEngine, Digital Transformation in Latin America 2026 (1.000 decisores en Brasil, México, Colombia, Chile y República Dominicana; promedio regional).
+- 73% ve en la calidad o disponibilidad de los datos una barrera para la IA y 79% vio resultados de baja calidad que causaron reprocesos o retrasos; 64% probó casos de IA agéntica pero solo 3% se considera completamente preparado. Fuente: SAP y Oxford Economics, The Value of AI 2026, citado por SAP Latinoamérica (Tabulado, 26-nov-2026).
+- Más del 40% de los proyectos de IA agéntica podría cancelarse antes de fines de 2027. Fuente: proyección de Gartner, citada por AvanzaMás.
+- Meta ofrece 1.000 mensajes de servicio gratis al mes por número en WhatsApp Business API y desde el 1 de octubre de 2026 cobra por mensaje entregado. Fuente: Meta for Developers, Pricing on the WhatsApp Business Platform.
+
 ## Páginas
 - [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
 - [IA para postventa inmobiliaria](https://www.stratafactory.cl/casos/inmobiliaria)
