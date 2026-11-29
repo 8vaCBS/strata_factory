@@ -1,15 +1,17 @@
 # Strata Factory
 
-> Firma de ingeniería de workflows y agentes de IA con base en Santiago, Chile. Automatiza procesos operativos de empresas en Chile y LATAM (WhatsApp, finanzas administrativas, inventario, postventa), integrándose con los sistemas que la empresa ya usa. Atiende de forma remota en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.
+> Strata Factory, con base en Santiago, Chile, construye automatizaciones, mini CRM, sistemas de leads y mini SaaS simples y a medida para que los equipos dejen de pagar licencias carísimas en plataformas como Salesforce, HubSpot o Power BI. También automatiza procesos con IA (WhatsApp, finanzas administrativas, inventario, postventa), integrándose con los sistemas que la empresa ya usa. Atiende de forma remota en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.
 
 ## Qué hace
+- Mini CRM y sistemas de leads a medida
+- Mini SaaS y paneles a medida
 - Agentes de IA para atención comercial y WhatsApp
 - Workflows financieros y administrativos
 - Sincronización de inventarios y operaciones multicanal
 - Trazabilidad, auditoría y postventa con respaldo documental
 
 ## Cómo trabaja
-Diagnóstico sin costo de 30 minutos, línea base medible, diseño del workflow, integración por API y despliegue con medición contra la línea base.
+Brief inicial del proyecto, cotización por escrito, línea base medible, diseño, integración por API y despliegue con medición contra la línea base. Los proyectos se cotizan caso a caso.
 
 ## Páginas
 - [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes

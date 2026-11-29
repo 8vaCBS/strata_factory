@@ -2,16 +2,31 @@
   var WA = '56981749481';
   // Google Apps Script que guarda cada lead en la hoja "Strata Leads" (ver docs/leads-google-sheet.gs)
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvu9ueISa-WO3vgxMC56GCqq_BD9Vq7DJ3cbbIYqvV4PJ0L4VGbT5-MyXBo_uOum0b/exec';
-  var DEFAULT_INTRO = 'Hola Strata Factory, quiero un diagnóstico gratuito.';
+  var DEFAULT_INTRO = 'Hola Strata Factory, quiero cotizar un proyecto.';
   var SECTORS = { inmobiliaria: 1, ecommerce: 1, salud: 1, automotriz: 1, servicios: 1 };
   var NEEDS = [
-    ['whatsapp-ia', 'Automatizar WhatsApp y atención con IA'],
-    ['administrativo', 'Cobranza y procesos administrativos'],
-    ['inventario', 'Inventario y operaciones'],
-    ['postventa', 'Postventa y trazabilidad'],
-    ['web-sistema', 'Desarrollo web o sistema a medida'],
-    ['otro', 'Otro problema de mi negocio']
+    ['mini-crm', 'Mini CRM o sistema de leads'],
+    ['automatizar-whatsapp', 'Automatizar WhatsApp y atención'],
+    ['conectar-sistemas', 'Conectar mis sistemas (ERP, facturación, planillas)'],
+    ['mini-saas', 'Mini SaaS o panel a medida'],
+    ['reemplazar-licencia', 'Reemplazar una licencia cara (Salesforce, HubSpot, Power BI…)'],
+    ['web-marketing', 'Sitio web o marketing digital'],
+    ['otro', 'Otro proyecto']
   ];
+  // País a partir del prefijo telefónico (no se pregunta: menos fricción)
+  var COUNTRIES = { '56': 'Chile', '52': 'México', '57': 'Colombia', '51': 'Perú', '593': 'Ecuador', '506': 'Costa Rica',
+    '507': 'Panamá', '598': 'Uruguay', '595': 'Paraguay', '591': 'Bolivia', '54': 'Argentina', '55': 'Brasil',
+    '34': 'España', '1': 'EE. UU. / Canadá' };
+  function parsePhone(raw) {
+    var t = (raw || '').trim();
+    var digits = t.replace(/\D/g, '');
+    if (t.charAt(0) === '+') { /* ya trae prefijo */ }
+    else if (digits.indexOf('00') === 0) digits = digits.slice(2);
+    else if (!(digits.indexOf('56') === 0 && digits.length === 11)) digits = '56' + digits.replace(/^0+/, ''); // sin prefijo: se asume Chile
+    var code = '';
+    [3, 2, 1].some(function (n) { var c = digits.slice(0, n); if (COUNTRIES[c]) { code = c; return true; } return false; });
+    return { digits: digits, code: code, country: COUNTRIES[code] || 'Otro', e164: '+' + digits };
+  }
   var WA_ICON = '<svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>';
 
   function track(name, params) {
@@ -25,7 +40,7 @@
   // Atribución: guarda UTMs y referrer de la primera visita de la sesión
   (function captureAttribution() {
     var p = new URLSearchParams(location.search);
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'].forEach(function (k) {
       if (p.get(k)) store(k, p.get(k));
     });
     if (!store('landing')) store('landing', location.pathname);
@@ -34,7 +49,7 @@
 
   function attribution() {
     var o = { landing: store('landing') || location.pathname, referrer: store('ref') || '' };
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) {
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid'].forEach(function (k) {
       var v = store(k); if (v) o[k] = v;
     });
     return o;
@@ -49,7 +64,7 @@
     var s = new URLSearchParams(location.search).get('sector');
     if (s && SECTORS[s]) return s;
     var last = location.pathname.replace(/\.html$/, '').replace(/\/$/, '').split('/').pop();
-    return SECTORS[last] ? last : 'otro';
+    return SECTORS[last] ? last : 'general';
   }
 
   // Eventos de clic: data-track="nombre_evento" data-loc="ubicacion"
@@ -66,7 +81,7 @@
   function field(label, input) {
     return '<label class="block"><span class="block text-sm font-semibold text-gray-700 mb-1">' + label + '</span>' + input + '</label>';
   }
-  var INPUT = 'w-full px-4 py-3 bg-white border border-gray-300 rounded-lg text-base focus:outline-none focus:border-brand';
+  var INPUT = 'w-full min-h-[48px] px-4 py-3 bg-white border border-gray-300 rounded-xl text-base focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/20';
 
   function buildDialog() {
     var opts = '<option value="">Selecciona una opción</option>' + NEEDS.map(function (n) {
@@ -80,28 +95,25 @@
       '<div class="p-4 md:p-6 relative">' +
         '<button type="button" data-close class="absolute top-2 right-2 w-11 h-11 flex items-center justify-center text-2xl text-gray-500 hover:text-gray-900" aria-label="Cerrar">&times;</button>' +
         '<div id="leadFormWrap">' +
-          '<p class="text-brand font-bold uppercase tracking-wider text-xs">Diagnóstico sin costo</p>' +
-          '<h2 id="leadTitle" class="text-lg md:text-xl font-extrabold leading-tight mt-1 pr-8">Antes de escribirnos por WhatsApp</h2>' +
-          '<p class="text-sm text-gray-600 mt-1.5">Déjanos tus datos y abrimos el chat con tu solicitud lista.</p>' +
+          '<p class="eyebrow text-brand font-bold uppercase tracking-wider text-xs">Cotización sin compromiso</p>' +
+          '<h2 id="leadTitle" class="text-lg md:text-xl font-extrabold leading-tight mt-1 pr-8">Cuéntanos tu proyecto</h2>' +
+          '<p class="text-sm text-gray-600 mt-1.5">Déjanos tus datos y abrimos WhatsApp con tu solicitud lista. Respondemos en horario hábil.</p>' +
           '<form id="leadForm" class="space-y-3 mt-3" novalidate>' +
             field('Nombre *', '<input type="text" name="nombre" required minlength="2" autocomplete="name" placeholder="Tu nombre" class="' + INPUT + '">') +
             field('WhatsApp *', '<input type="tel" name="whatsapp" required inputmode="tel" autocomplete="tel" maxlength="25" placeholder="+56 9 1234 5678" class="' + INPUT + '">') +
-            field('Correo *', '<input type="email" name="email" required inputmode="email" autocomplete="email" placeholder="nombre@empresa.cl" class="' + INPUT + '">') +
             field('¿Qué necesitas? *', '<select name="necesidad" required class="' + INPUT + '">' + opts + '</select>') +
-            field('¿Qué proceso te consume más tiempo? <span class="font-normal text-gray-500">(opcional)</span>', '<textarea name="detalle" rows="2" maxlength="500" placeholder="Ej: respondemos 80 consultas diarias por WhatsApp a mano" class="' + INPUT + '"></textarea>') +
+            field('Tu proyecto en una línea <span class="font-normal text-gray-500">(opcional)</span>', '<textarea name="detalle" rows="2" maxlength="500" placeholder="Ej: queremos reemplazar HubSpot por algo más simple" class="' + INPUT + '"></textarea>') +
+            field('Correo <span class="font-normal text-gray-500">(opcional)</span>', '<input type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@empresa.cl" class="' + INPUT + '">') +
             '<input type="text" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] w-0 h-0 opacity-0">' +
-            '<label class="flex items-start gap-2.5 text-xs text-gray-600 leading-snug">' +
-              '<input type="checkbox" name="consent" required class="mt-0.5 w-5 h-5 shrink-0 accent-[#cc0000]">' +
-              '<span>Acepto que Strata Factory use mis datos solo para responder mi solicitud. <a href="/privacidad" target="_blank" rel="noopener" class="underline">Política de privacidad</a></span>' +
-            '</label>' +
             '<p id="leadError" class="text-sm text-red-700 font-semibold hidden" role="alert"></p>' +
-            '<button type="submit" class="flex items-center justify-center gap-2.5 w-full min-h-[50px] rounded-[10px] bg-[#0E7A40] hover:bg-[#0b6234] text-white font-bold text-base disabled:opacity-60">' + WA_ICON + '<span>Continuar a WhatsApp</span></button>' +
+            '<button type="submit" class="flex items-center justify-center gap-2.5 w-full min-h-[52px] rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-md disabled:opacity-60">' + WA_ICON + '<span>Continuar a WhatsApp</span></button>' +
+            '<p class="text-xs text-gray-500 leading-snug text-center">Al continuar aceptas nuestra <a href="/privacidad" target="_blank" rel="noopener" class="underline">Política de privacidad</a>. Usamos tus datos solo para responder tu solicitud.</p>' +
           '</form>' +
         '</div>' +
-        '<div id="leadDone" class="hidden text-center py-2 space-y-4" role="status">' +
+      '<div id="leadDone" class="hidden text-center py-2 space-y-4" role="status">' +
           '<p class="text-lg font-extrabold" id="leadDoneTitle">¡Listo!</p>' +
-          '<p class="text-sm text-gray-600">Abrimos WhatsApp con tu solicitud. Si no se abrió, toca el botón.</p>' +
-          '<a id="leadDoneWa" href="#" target="_blank" rel="noopener" class="flex items-center justify-center gap-2.5 w-full min-h-[50px] rounded-[10px] bg-[#0E7A40] hover:bg-[#0b6234] text-white font-bold text-base">' + WA_ICON + '<span>Abrir WhatsApp</span></a>' +
+          '<p class="text-sm text-gray-600">Abrimos WhatsApp con tu solicitud. Si no se abrió, toca el botón. Te respondemos en horario hábil.</p>' +
+          '<a id="leadDoneWa" href="#" target="_blank" rel="noopener" class="flex items-center justify-center gap-2.5 w-full min-h-[50px] rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base">' + WA_ICON + '<span>Abrir WhatsApp</span></a>' +
           '<button type="button" data-close class="min-h-[44px] px-4 text-sm font-semibold text-gray-600 underline">Cerrar</button>' +
         '</div>' +
       '</div>';
@@ -129,6 +141,8 @@
     dlg.querySelector('#leadError').classList.add('hidden');
     var btn = dlg.querySelector('#leadForm button[type=submit]');
     btn.disabled = false;
+    var wa = dlg.querySelector('[name=whatsapp]');
+    if (wa && !wa.value) wa.value = '+56 ';
     document.documentElement.classList.add('overflow-hidden');
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     var first = dlg.querySelector('[name=nombre]');
@@ -142,8 +156,10 @@
   }
 
   function buildMessage(d) {
-    var lines = [ctx.intro, '', '- Nombre: ' + d.nombre, '- WhatsApp: ' + d.whatsapp, '- Correo: ' + d.email, '- Necesito: ' + d.necesidad];
-    if (d.detalle) lines.push('- Detalle: ' + d.detalle);
+    var lines = [ctx.intro, '', '- Nombre: ' + d.nombre, '- WhatsApp: ' + d.whatsapp, '- País: ' + d.pais];
+    if (d.email) lines.push('- Correo: ' + d.email);
+    lines.push('- Necesito: ' + d.necesidad);
+    if (d.detalle) lines.push('- Proyecto: ' + d.detalle);
     return lines.join('\n');
   }
 
@@ -151,8 +167,11 @@
     e.preventDefault();
     var form = e.target;
     var err = form.querySelector('#leadError');
-    var digits = form.whatsapp.value.replace(/\D/g, '');
-    form.whatsapp.setCustomValidity(digits.length >= 8 && digits.length <= 15 ? '' : 'Ingresa un número de WhatsApp válido (8 a 15 dígitos).');
+    var ph = parsePhone(form.whatsapp.value);
+    var msg = '';
+    if (ph.digits.length < 8 || ph.digits.length > 15) msg = 'Ingresa un número de WhatsApp válido (8 a 15 dígitos).';
+    else if (ph.code === '56' && ph.digits.length !== 11) msg = 'Revisa tu número: en Chile son 9 dígitos después de +56.';
+    form.whatsapp.setCustomValidity(msg);
     if (!form.checkValidity()) {
       form.reportValidity();
       return;
@@ -161,16 +180,21 @@
     var sel = form.necesidad;
     var d = {
       nombre: form.nombre.value.trim(),
-      whatsapp: form.whatsapp.value.trim(),
+      whatsapp: ph.e164,
+      pais: ph.country,
       email: form.email.value.trim(),
       necesidad: sel.options[sel.selectedIndex].text,
       detalle: form.detalle.value.trim(),
       rubro: sector(),
-      contexto: ctx.intro,
+      canal: 'miniform',
+      boton: ctx.loc,
+      pagina: location.pathname,
       origen: attribution(),
       fecha: new Date().toISOString()
     };
-    var url = waLink(buildMessage(d));
+    var text = buildMessage(d);
+    d.contexto = text; // idéntico al mensaje que se envía por WhatsApp
+    var url = waLink(text);
     var spam = !!form.empresa_web.value; // campo trampa: un bot lo llena, una persona no
 
     btn.disabled = true;
@@ -187,7 +211,7 @@
           keepalive: true
         }).catch(function () {});
       } catch (x) {}
-      track('generate_lead', { form: 'miniform', location: ctx.loc, need: sel.value, page: location.pathname });
+      track('generate_lead', { method: 'miniform', form: 'miniform', location: ctx.loc, need: sel.value, country: ph.country, page: location.pathname });
       track('whatsapp_click', { location: ctx.loc, page: location.pathname });
     }
 
