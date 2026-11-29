@@ -17,7 +17,7 @@ export function home() {
   const estratos = capas.map(([t, d, h]) => `<a class="estrato" href="${h}" data-track="capa_click" data-loc="hero"><b>${t}</b><span>${d}</span></a>`).join('');
 
   const pains = PAINS.map((p) => `<article class="fila bg-white p-5 md:p-7 grid md:grid-cols-[12.5rem_1fr] gap-3 md:gap-8" id="${p.id}">
-    <p class="fila-n" aria-hidden="true">${p.n}</p>
+    <p class="fila-n${String(p.n).length > 4 ? " fila-n-s" : ""}" aria-hidden="true">${p.n}</p>
     <div>
       <h3 class="h-md">${p.q}</h3>
       <p class="mt-2.5"><span class="sr-only">${p.n} </span>${p.stat}</p>
