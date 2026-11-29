@@ -70,3 +70,8 @@ input[type=range]:focus-visible { outline: 2px solid #27508F; outline-offset: 2p
 .bar-v { transform-origin: bottom; animation: growY 1s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes growY { from { transform: scaleY(.04); } to { transform: scaleY(1); } }
 @media (prefers-reduced-motion: reduce) { .bar-v { animation: none !important; } }
+
+/* Flecha "volver arriba": por encima de la barra fija en móvil */
+#toTop { bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
+.bar-hidden #toTop { bottom: 1rem; }
+@media (min-width: 768px) { #toTop { bottom: 1.5rem; right: 1.5rem; } }

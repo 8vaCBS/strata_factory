@@ -382,12 +382,38 @@
     });
   })();
 
+  /* ---------- Flecha "volver arriba" ---------- */
+  (function toTop() {
+    var btn = document.createElement('button');
+    btn.id = 'toTop'; btn.type = 'button'; btn.setAttribute('aria-label', 'Volver arriba'); btn.title = 'Volver arriba';
+    btn.className = 'fixed right-4 z-40 w-12 h-12 rounded-full bg-white text-brand border border-gray-200 shadow-xl flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition duration-300 hover:bg-tint';
+    btn.innerHTML = '<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';
+    document.body.appendChild(btn);
+    var shown = false, ticking = false;
+    function update() {
+      ticking = false;
+      var show = (window.pageYOffset || document.documentElement.scrollTop) > 700;
+      if (show === shown) return;
+      shown = show;
+      btn.classList.toggle('opacity-0', !show); btn.classList.toggle('pointer-events-none', !show); btn.classList.toggle('translate-y-2', !show);
+      btn.tabIndex = show ? 0 : -1;
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    btn.addEventListener('click', function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+      track('back_to_top', { page: location.pathname });
+    });
+    btn.tabIndex = -1; update();
+  })();
+
   // Barra inferior móvil: se oculta cuando la sección de contacto está a la vista
   var bar = document.getElementById('stickyBar');
   var contact = document.getElementById('contacto');
   if (bar && contact && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (en) {
       bar.classList.toggle('translate-y-full', en[0].isIntersecting);
+      document.documentElement.classList.toggle('bar-hidden', en[0].isIntersecting);
     }, { threshold: 0.15 }).observe(contact);
   }
 
