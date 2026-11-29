@@ -65,3 +65,8 @@ input[type=range]:focus-visible { outline: 2px solid #27508F; outline-offset: 2p
   .crm-in, .crm-out, .crm-pop, .crm-win { animation: none !important; }
   .spark { animation: none !important; stroke-dashoffset: 0; }
 }
+
+/* Barras verticales de las maquetas de dashboard */
+.bar-v { transform-origin: bottom; animation: growY 1s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes growY { from { transform: scaleY(.04); } to { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .bar-v { animation: none !important; } }

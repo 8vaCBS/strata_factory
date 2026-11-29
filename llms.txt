@@ -20,7 +20,14 @@ Brief inicial del proyecto, cotización por escrito, línea base medible, diseñ
 - Más del 40% de los proyectos de IA agéntica podría cancelarse antes de fines de 2027. Fuente: proyección de Gartner, citada por AvanzaMás.
 
 ## Páginas
-- [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
+- [Inicio](https://www.stratafactory.cl/): servicios, mini CRM, datos de mercado, guías, metodología, calculadora de costo de tareas manuales (con la fórmula y los supuestos) y preguntas frecuentes
+- [Mini CRM y sistema de leads](https://www.stratafactory.cl/servicios/mini-crm)
+- [Dashboards automáticos](https://www.stratafactory.cl/servicios/dashboards-automaticos)
+- [Automatizaciones](https://www.stratafactory.cl/servicios/automatizaciones)
+- [Sitios web y marketing digital](https://www.stratafactory.cl/servicios/sitios-web-y-marketing-digital)
+- [Guía: qué es un mini CRM](https://www.stratafactory.cl/guias/que-es-un-mini-crm)
+- [Guía: cómo calcular el costo de una tarea manual](https://www.stratafactory.cl/guias/costo-de-una-tarea-manual)
+- [Guía: cómo armar un dashboard automático desde planillas](https://www.stratafactory.cl/guias/dashboard-automatico-desde-planillas)
 - [IA para postventa inmobiliaria](https://www.stratafactory.cl/casos/inmobiliaria)
 - [IA para e-commerce y retail](https://www.stratafactory.cl/casos/ecommerce)
 - [IA para salud, estética y servicios](https://www.stratafactory.cl/casos/salud)

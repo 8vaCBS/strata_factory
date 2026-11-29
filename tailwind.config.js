@@ -1,7 +1,7 @@
 // Paleta basada en el logo: azul marino #02122D + cuadrado rojo #F50E13.
 // Neutros con tinte azul claro (alivio, sin fríos duros). El verde de WhatsApp es el ÚNICO color saturado de acción.
 module.exports = {
-  content: ['./index.html', './casos/*.html', './privacidad.html', './assets/app.js'],
+  content: ['./index.html', './casos/*.html', './servicios/*.html', './guias/*.html', './privacidad.html', './assets/app.js'],
   theme: {
     extend: {
       fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'] },
