@@ -127,10 +127,13 @@
     var btn = form.querySelector('button[type=submit]');
     btn.disabled = true;
     err.classList.add('hidden');
+    // La hoja actual guarda hasta la columna "Necesidad": país y detalle viajan dentro de ese texto
+    var payload = {}; for (var k in d) payload[k] = d[k];
+    payload.necesidad = d.necesidad + ' | País: ' + d.pais + (d.detalle ? ' | ' + d.detalle : '');
     if (!spam) {
       try {
         // Apps Script no responde CORS: text/plain en modo no-cors (respuesta opaca; si no falla, llegó)
-        fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(d), keepalive: true }).catch(function () {});
+        fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), keepalive: true }).catch(function () {});
       } catch (x) {}
       track('generate_lead', { form: 'miniform', location: ctx.loc, need: sel.value, country: d.pais, page: location.pathname });
       track('whatsapp_click', { location: ctx.loc, page: location.pathname });
