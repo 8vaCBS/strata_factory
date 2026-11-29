@@ -193,8 +193,8 @@ export function relatedLinks(slugs) {
   return `<div class="related">${items.map(([n, u]) => `<a href="${u}"><span>${n}</span>${icon('arrow')}</a>`).join('')}</div>`;
 }
 
-export function resultCards(results, dark = false) {
-  return `<div class="res-grid ${dark ? 'dk' : ''}">${results.map(([n, t, s], i) => `<div class="rc rv" style="--d:${i * 0.07}s"><div class="n">${n}</div><p>${t}</p><div class="s">${s}</div></div>`).join('')}</div>`;
+export function resultCards(results) {
+  return `<div class="led">${results.map(([n, t, s], i) => `<div class="rv" style="--d:${i * 0.07}s"><div class="n g">${n}</div><p>${t}</p><div class="s">${s}</div></div>`).join('')}</div>`;
 }
 
 export function ctaBand({ title, need = '' }) {

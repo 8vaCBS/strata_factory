@@ -168,6 +168,45 @@
   }
   $$('form[data-lead]').forEach(function (f) { f.addEventListener('submit', onSubmit); });
 
+  /* ---------- Ficha «tu semana»: Hoy vs Con Strata ---------- */
+  $$('[data-ledger]').forEach(function (root) {
+    var rows = $$('.lg-rows li', root), tot = $('.tot', root), btns = $$('.sw button', root), timer, max = 14;
+    function set(mode) {
+      root.setAttribute('data-mode', mode);
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-m') === mode); });
+      rows.forEach(function (li) {
+        var v = +li.getAttribute(mode === 'auto' ? 'data-b' : 'data-a');
+        $('.h', li).textContent = v + ' h';
+        $('.bar i', li).style.setProperty('--w', (v / max * 100) + '%');
+      });
+      tot.textContent = tot.getAttribute(mode === 'auto' ? 'data-b' : 'data-a') + ' h';
+    }
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () { clearInterval(timer); set(b.getAttribute('data-m')); track('ledger_toggle', { mode: b.getAttribute('data-m') }); });
+    });
+    if (!reduce && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (en, ob) {
+        if (!en[0].isIntersecting) return;
+        ob.disconnect();
+        setTimeout(function () { set('auto'); }, 1400);
+        timer = setInterval(function () { set(root.getAttribute('data-mode') === 'auto' ? 'manual' : 'auto'); }, 3800);
+      }, { threshold: 0.5 }).observe(root);
+    }
+  });
+
+  /* ---------- Índice de servicios (acordeón con vista previa) ---------- */
+  $$('[data-svc]').forEach(function (list) {
+    var rows = $$('.svc-row', list);
+    rows.forEach(function (row) {
+      $('.svc-h', row).addEventListener('click', function () {
+        var was = row.classList.contains('on'), wide = window.innerWidth >= 960;
+        rows.forEach(function (r) { r.classList.remove('on'); $('.svc-h', r).setAttribute('aria-expanded', 'false'); });
+        if (!was || wide) { row.classList.add('on'); $('.svc-h', row).setAttribute('aria-expanded', 'true'); }
+        track('service_open', { service: $('h3', row).textContent });
+      });
+    });
+  });
+
   /* ---------- Calculadora: ¿cuánto te cuesta hacerlo a mano? ---------- */
   $$('[data-calc]').forEach(function (root) {
     var per = $('#k-per', root), hrs = $('#k-hrs', root), red = $('#k-red', root), cur = $('#k-cur', root), cost = $('#k-cost', root), cta = $('#k-cta', root);
