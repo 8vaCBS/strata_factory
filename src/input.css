@@ -45,3 +45,23 @@ input[type=range]:focus-visible { outline: 2px solid #27508F; outline-offset: 2p
   .bar-fill { transition: none !important; width: var(--w, 0%) !important; }
   .card-lift:hover { transform: none; }
 }
+
+/* ---------- Mini CRM "en vivo" ---------- */
+.crm-row { transition: background-color .6s ease; }
+.crm-in { animation: crmIn .55s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes crmIn { from { opacity: 0; transform: translateY(-12px); background: #E2F3EA; } to { opacity: 1; transform: none; background: transparent; } }
+.crm-out { animation: crmOut .35s ease forwards; }
+@keyframes crmOut { to { opacity: 0; transform: translateX(14px); } }
+.crm-pop { display: inline-block; animation: crmPop .45s ease; }
+@keyframes crmPop { 0% { transform: scale(.85); } 60% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.crm-win { animation: crmWin 1.3s ease; }
+@keyframes crmWin { 0%, 100% { background: transparent; } 25% { background: #E2F3EA; } }
+[data-crm-toast] { opacity: 0; transform: translateY(-6px); transition: opacity .3s ease, transform .3s ease; pointer-events: none; }
+[data-crm-toast].show { opacity: 1; transform: none; }
+.spark { stroke-dasharray: 140; stroke-dashoffset: 140; animation: spark 1.4s .3s ease forwards; }
+@keyframes spark { to { stroke-dashoffset: 0; } }
+.js .reveal:not(.in) .spark { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .crm-in, .crm-out, .crm-pop, .crm-win { animation: none !important; }
+  .spark { animation: none !important; stroke-dashoffset: 0; }
+}

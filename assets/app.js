@@ -296,6 +296,92 @@
     els.forEach(function (el) { io.observe(el); });
   })();
 
+  /* ---------- Maqueta "en vivo" del mini CRM (decorativa): llegan leads, avanzan de etapa, suben los contadores ---------- */
+  (function crmLive() {
+    var roots = document.querySelectorAll('[data-crm]');
+    if (!roots.length) return;
+    var STAGES = ['Nuevo', 'Contactado', 'Cotizado', 'Ganado'];
+    var PILL = ['bg-gray-100 text-gray-700', 'bg-tint text-brand', 'bg-sky-100 text-sky-800', 'bg-emerald-100 text-emerald-800'];
+    var TONES = ['bg-tint text-brand', 'bg-emerald-100 text-emerald-800', 'bg-amber-100 text-amber-800', 'bg-sky-100 text-sky-800', 'bg-gray-100 text-gray-700'];
+    var POOL = [['Mateo Salinas', 'Estudio Contable MS', 'Chile', 'WhatsApp'], ['Paula Vega', 'Centro Lumina', 'Ecuador', 'Web'],
+      ['Javier Castro', 'Distribuidora Maule', 'Chile', 'Google'], ['Isidora León', 'Taller Sur', 'Perú', 'WhatsApp'],
+      ['Tomás Aguirre', 'Tienda Alto', 'México', 'Web'], ['Daniela Pino', 'Clínica Vita', 'Colombia', 'WhatsApp']];
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var nf = new Intl.NumberFormat('es-CL');
+    var PILL_BASE = 'crm-pill text-[11px] font-bold px-2.5 py-1 rounded-full shrink-0 ';
+
+    function rowHTML(l, stage, tone) {
+      var ini = l[0].split(' ').slice(0, 2).map(function (w) { return w.charAt(0); }).join('').toUpperCase();
+      return '<li class="crm-row flex items-center gap-3 px-3 py-2.5" data-stage="' + stage + '"><span class="w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold shrink-0 ' + TONES[tone % 5] + '">' + ini + '</span>' +
+        '<div class="min-w-0 flex-1"><p class="text-[13px] font-bold text-gray-900 truncate">' + l[0] + '</p><p class="text-[11px] text-gray-500 truncate">' + l[1] + ' · ' + l[2] + '</p></div>' +
+        '<span class="hidden sm:inline text-[11px] font-semibold text-gray-500 shrink-0">' + l[3] + '</span>' +
+        '<span class="' + PILL_BASE + PILL[stage] + '">' + STAGES[stage] + '</span></li>';
+    }
+
+    roots.forEach(function (root, idx) {
+      var list = root.querySelector('[data-crm-list]');
+      var toast = root.querySelector('[data-crm-toast]');
+      var toastText = root.querySelector('[data-crm-toast-text]');
+      var max = parseInt(root.getAttribute('data-crm-max'), 10) || 5;
+      var counters = root.querySelectorAll('[data-crm-count]');
+      var kpis = {}, kv = {};
+      root.querySelectorAll('[data-crm-kpi]').forEach(function (e) { var k = e.getAttribute('data-crm-kpi'); kpis[k] = e; kv[k] = parseInt(e.textContent, 10) || 0; });
+      var pool = POOL.slice(idx % POOL.length).concat(POOL.slice(0, idx % POOL.length));
+      var step = 0, tone = 5, timer = null, toastTimer = null, onScreen = false;
+
+      function rows() { return Array.prototype.filter.call(list.children, function (r) { return !r.classList.contains('crm-out'); }); }
+      function counts() {
+        var c = [0, 0, 0, 0];
+        rows().forEach(function (r) { c[+r.getAttribute('data-stage')]++; });
+        counters.forEach(function (el) { el.textContent = c[+el.getAttribute('data-crm-count')]; });
+      }
+      function bump(k) {
+        var el = kpis[k]; if (!el) return;
+        kv[k]++; el.textContent = nf.format(kv[k]);
+        el.classList.remove('crm-pop'); void el.offsetWidth; el.classList.add('crm-pop');
+      }
+      function say(txt) {
+        if (!toast) return;
+        toastText.textContent = txt; toast.classList.add('show');
+        clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2300);
+      }
+      function addLead() {
+        var l = pool.shift(); pool.push(l);
+        var tmp = document.createElement('ul'); tmp.innerHTML = rowHTML(l, 0, tone++);
+        var li = tmp.firstChild; li.classList.add('crm-in');
+        list.insertBefore(li, list.firstChild);
+        bump('leads'); say('Nuevo lead · ' + l[0] + ' · vía ' + l[3]);
+        var all = rows();
+        if (all.length > max) {
+          var last = all[all.length - 1]; last.classList.add('crm-out');
+          setTimeout(function () { if (last.parentNode) last.parentNode.removeChild(last); counts(); }, 380);
+        }
+        counts();
+      }
+      function advance() {
+        var cand = rows().filter(function (r) { return +r.getAttribute('data-stage') < 3 && !r.classList.contains('crm-in'); });
+        if (!cand.length) cand = rows().filter(function (r) { return +r.getAttribute('data-stage') < 3; });
+        if (!cand.length) return;
+        var r = cand[cand.length - 1], s = +r.getAttribute('data-stage') + 1, pill = r.querySelector('.crm-pill');
+        r.setAttribute('data-stage', s);
+        pill.className = PILL_BASE + 'crm-pop ' + PILL[s]; pill.textContent = STAGES[s];
+        if (s === 2) bump('cot');
+        if (s === 3) { bump('won'); r.classList.remove('crm-win'); void r.offsetWidth; r.classList.add('crm-win'); say('¡Proyecto ganado!'); }
+        counts();
+      }
+      function tick() { if (step % 3 === 0) addLead(); else advance(); step++; }
+      function start() { if (!timer && onScreen && !document.hidden) timer = setInterval(tick, 2600); }
+      function stop() { clearInterval(timer); timer = null; }
+
+      counts();
+      if (reduce) return; // sin movimiento: se queda el estado inicial
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (en) { onScreen = en[0].isIntersecting; if (onScreen) start(); else stop(); }, { threshold: 0.25 }).observe(root);
+      }
+      document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+    });
+  })();
+
   // Barra inferior móvil: se oculta cuando la sección de contacto está a la vista
   var bar = document.getElementById('stickyBar');
   var contact = document.getElementById('contacto');
