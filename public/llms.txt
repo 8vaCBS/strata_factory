@@ -1,45 +1,35 @@
 # Strata Factory
 
-> Firma chilena de ingeniería de IA operativa, contexto empresarial y gobernanza medible para el mid-market y las PyMEs de Latinoamérica. Base en Santiago de Chile. Lleva pilotos de IA a producción, conecta la IA al ERP, implementa cumplimiento de Shadow AI (Ley 21.719 y normativa LATAM), reduce el costo de WhatsApp Business API y de modelos (AI FinOps) y habilita equipos. Atiende de forma remota en Chile, Perú, Colombia, México, Ecuador, Costa Rica y Panamá.
+> Firma chilena de automatización con IA para empresas medianas y PyMEs de Chile y Latinoamérica. Base en Santiago. Implementa agentes de IA en WhatsApp, cobranza y conciliación automática, inventario y compras, postventa, lectura de documentos e integración con ERP (Defontana, Softland, Bsale, SAP Business One, Odoo, Siigo, Alegra, CONTPAQi), sin cambiar los sistemas del cliente. Atiende de forma remota en Chile, Perú, Colombia, México, Ecuador, Costa Rica y Panamá.
 
-Última actualización: 29 de noviembre de 2026. No publica tarifas: trabaja con alcance, plazo y valor cerrados por escrito tras un diagnóstico; la conversación inicial de 15 minutos no tiene costo.
+No publica tarifas: cada proyecto se cotiza con alcance, plazo y valor cerrados por escrito; la conversación inicial de 15 minutos no tiene costo. Última actualización: 29 de noviembre de 2026.
 
 ## Servicios
-- [Diagnóstico de ROI y línea base](https://www.stratafactory.cl/servicios/diagnostico-roi-ia): Medimos el antes: horas, errores, costo y riesgo. Decides con números, no con promesas.
-- [Rescate de pilotos a producción](https://www.stratafactory.cl/servicios/rescate-pilotos-ia): Tu chatbot errático o automatización estancada llega a producción en 3 a 4 semanas.
-- [Capa de contexto ERP + MCP](https://www.stratafactory.cl/servicios/contexto-erp-mcp): Conectamos tu ERP y tu facturación electrónica a la IA, con permisos mínimos y sin migrar.
-- [Blindaje Shadow AI y cumplimiento](https://www.stratafactory.cl/servicios/cumplimiento-shadow-ai): Entorno de IA controlado, PII protegida y bitácora lista para fiscalización.
-- [AI FinOps y WhatsApp API](https://www.stratafactory.cl/servicios/ai-finops-whatsapp): Recortamos burbujas, tokens y factura de Meta, con repago acelerado.
-- [Operación agéntica administrada](https://www.stratafactory.cl/servicios/operacion-agentica): Monitoreo, evals y parches para que tu automatización no se degrade en meses.
-- [Habilitación y adopción de equipos](https://www.stratafactory.cl/servicios/habilitacion-equipos-ia): Talleres sobre tus procesos reales. Tu equipo usa la IA, no la esquiva.
-- [Productos Strata](https://www.stratafactory.cl/servicios/productos-strata): Tres productos verticales nacidos de casos reales: postventa, conciliación DTE y gobernanza WhatsApp.
+- [Agentes de IA en WhatsApp](https://www.stratafactory.cl/servicios/agentes-whatsapp-ia): Responde, califica y toma pedidos 24/7, conectado a tu ERP. Una persona entra cuando hace falta.
+- [Cobranza y conciliación automática](https://www.stratafactory.cl/servicios/cobranza-conciliacion-automatica): Cruza banco, facturas y ERP sola. Cobra con recordatorios escalonados. Cierra el mes sin planillas.
+- [Inventario y compras sincronizados](https://www.stratafactory.cl/servicios/inventario-compras-automatizado): Un solo stock para tus canales y tu bodega. Alertas de reposición antes del quiebre.
+- [Postventa y gestión de solicitudes](https://www.stratafactory.cl/servicios/postventa-operaciones): Cada solicitud con foto, responsable, plazo y acta firmada. Sin correos perdidos.
+- [Lectura de documentos y back-office](https://www.stratafactory.cl/servicios/documentos-backoffice): Facturas, guías y órdenes leídas, validadas y registradas sin digitar.
+- [Integración de IA con tu ERP](https://www.stratafactory.cl/servicios/integracion-erp-ia): Tu IA con datos reales de Defontana, Softland, SAP, Odoo, Siigo y más. Sin cambiar de sistema.
+- [Rescate de chatbots y pilotos de IA](https://www.stratafactory.cl/servicios/rescate-chatbots-automatizaciones): ¿Ya probaste IA y no funcionó? Lo llevamos a producción en 3 a 4 semanas.
+- [Menos costo en WhatsApp e IA](https://www.stratafactory.cl/servicios/ahorro-costos-whatsapp-ia): Desde octubre de 2026 WhatsApp cobra por mensaje. Recortamos burbujas y consumo de IA.
+- [IA segura para tu equipo](https://www.stratafactory.cl/servicios/ia-segura-empresas): Que tu equipo use IA sin filtrar datos de tus clientes. Entorno controlado y registro de uso.
 
-## Casos por sector
-- [Inmobiliaria y construcción](https://www.stratafactory.cl/casos/inmobiliaria): Postventa inmobiliaria: −60% de tiempo en garantías
-- [E-commerce y retail](https://www.stratafactory.cl/casos/ecommerce): E-commerce sin ventas sin stock ni burbujas de más
-- [Salud y servicios](https://www.stratafactory.cl/casos/salud): Clínicas sin planillas de comisiones ni horas muertas
-- [Logística y comex](https://www.stratafactory.cl/casos/logistica): Logística lista para el DTE de transporte de mayo 2027
-- [Distribución B2B](https://www.stratafactory.cl/casos/distribucion): Pedidos por WhatsApp que llegan al ERP, no al teléfono del vendedor
-- [Finanzas y cobranza](https://www.stratafactory.cl/casos/finanzas): Conciliación y cobranza sin planillas y con auditoría
+## Rubros
+- [Distribuidoras y mayoristas](https://www.stratafactory.cl/casos/distribucion): Distribuidoras: pedidos de WhatsApp directo a tu ERP
+- [E-commerce y retail](https://www.stratafactory.cl/casos/ecommerce): E-commerce: un solo stock, cero ventas sin stock
+- [Logística y comercio exterior](https://www.stratafactory.cl/casos/logistica): Logística: documentos sin digitar y clientes siempre informados
+- [Inmobiliarias y constructoras](https://www.stratafactory.cl/casos/inmobiliaria): Inmobiliarias: postventa con −60% de tiempo de resolución
+- [Clínicas, salud y servicios](https://www.stratafactory.cl/casos/salud): Clínicas: agenda llena y cero planillas de comisiones
+- [Finanzas y contabilidad](https://www.stratafactory.cl/casos/finanzas): Finanzas: conciliación y cobranza sin planillas
 
 ## Países
-- [IA para empresas en Chile](https://www.stratafactory.cl/chile)
-- [IA para empresas en Perú](https://www.stratafactory.cl/peru)
-- [IA para empresas en Colombia](https://www.stratafactory.cl/colombia)
-- [IA para empresas en México](https://www.stratafactory.cl/mexico)
-
-## Guías
-- [Tarifas de WhatsApp Business API 2026: tabla por país](https://www.stratafactory.cl/guias/tarifas-whatsapp-business-api-2026): Cuánto cobra Meta por mensaje en WhatsApp Business API desde el 1 de octubre de 2026: tabla por país, ejemplo de cálculo y cómo reducir la factura.
-- [Ley 21.719 e IA: qué debe hacer tu empresa antes de octubre 2027](https://www.stratafactory.cl/guias/ley-21719-inteligencia-artificial-empresas): Qué exige la Ley 21.719 (Chile) a empresas que usan IA: vigencia 15-oct-2027, multas hasta 20.000 UTM, art. 8 bis y checklist técnico de implementación.
-- [Franquicia SENCE 2027: qué cambia para capacitar en IA](https://www.stratafactory.cl/guias/franquicia-sence-2027-capacitacion-ia): Qué cambia en la Franquicia Tributaria SENCE desde el 1 de enero de 2027: tope 0,7% de la planilla, cobertura 80% hasta 25 UTM y exclusión de autoinstrucción.
-- [Por qué fallan los pilotos de IA en Latinoamérica](https://www.stratafactory.cl/guias/por-que-fallan-los-pilotos-de-ia): El 83% de las empresas de LATAM sigue en fases iniciales de IA y solo el 5% reporta resultados significativos. Causas del fracaso y cómo rescatar un piloto.
-
-## Herramientas
-- [Calculadora del shock WhatsApp API](https://www.stratafactory.cl/herramientas/calculadora-whatsapp-api): Calcula cuánto pagas desde octubre de 2026 por tu bot de WhatsApp y cuánto ahorrarías consolidando conversaciones. Tarifas de Meta por país.
-- [¿Por qué falló tu piloto de IA?](https://www.stratafactory.cl/herramientas/diagnostico-piloto-ia): Responde 4 preguntas y descubre qué Sprint necesita tu piloto de IA: rescate, contexto ERP, cumplimiento, FinOps o habilitación del equipo.
-- [Autodiagnóstico de cumplimiento IA y Shadow AI](https://www.stratafactory.cl/herramientas/autodiagnostico-cumplimiento-ia): Mide tu exposición a Shadow AI y a la normativa de tu país (Ley 21.719, D.S. 115-2025-PCM, Circular 002 SIC, LOPDP, Ley 81) en 2 minutos.
+- [Automatización con IA en Chile](https://www.stratafactory.cl/chile)
+- [Automatización con IA en Perú](https://www.stratafactory.cl/peru)
+- [Automatización con IA en Colombia](https://www.stratafactory.cl/colombia)
+- [Automatización con IA en México](https://www.stratafactory.cl/mexico)
 
 ## Contacto
-- Email: contacto@stratafactory.cl
 - WhatsApp: +56 9 8174 9481
-- Contenido completo en Markdown: https://www.stratafactory.cl/llms-full.txt
+- Email: contacto@stratafactory.cl
+- Contenido completo: https://www.stratafactory.cl/llms-full.txt

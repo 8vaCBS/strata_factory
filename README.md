@@ -1,11 +1,11 @@
 # stratafactory.cl
 
-Sitio estático, mobile first y GEO/SEO first. Sin dependencias.
+Sitio comercial estático, mobile first y GEO/SEO first. Sin dependencias.
 
-- `site/content.mjs`: todo el contenido (servicios, casos, países, guías, FAQ). Fuente: deep research LATAM 2026–2027. **No incluir precios de Strata Factory.**
-- `site/*.mjs`: generador (home, páginas internas, herramientas, JSON-LD, sitemap, robots, `llms.txt`).
-- `site/static/`: CSS, JS (formulario → Google Sheet → WhatsApp, calculadora y tests), fuentes e imágenes.
-- `public/`: salida generada que publica Vercel (`outputDirectory`). Se versiona para que el deploy no dependa de un build.
+- `site/content.mjs`: todo el contenido (servicios, rubros, países, FAQ). **Regla editorial: no mostrar precios de Strata Factory.**
+- `site/*.mjs`: generador (home, páginas internas, calculadora, JSON-LD, sitemap, robots, `llms.txt`).
+- `site/static/`: CSS, JS (formulario → Google Sheet → WhatsApp, calculadora), fuentes e imágenes.
+- `public/`: salida generada que publica Vercel (`outputDirectory`).
 
 ```bash
 npm run build   # regenera /public
