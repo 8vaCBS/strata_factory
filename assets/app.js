@@ -7,9 +7,9 @@
   var NEEDS = [
     ['mini-crm', 'Mini CRM o sistema de leads'],
     ['automatizar-whatsapp', 'Automatizar WhatsApp y atención'],
-    ['conectar-sistemas', 'Conectar mis sistemas (ERP, facturación, planillas)'],
-    ['mini-saas', 'Mini SaaS o panel a medida'],
-    ['reemplazar-licencia', 'Reemplazar una licencia cara (Salesforce, HubSpot, Power BI…)'],
+    ['conectar-sistemas', 'Ordenar mis planillas y sistemas'],
+    ['mini-saas', 'Dashboard o mini SaaS a medida'],
+    ['reemplazar-licencia', 'Dejar de pagar una plataforma cara'],
     ['web-marketing', 'Sitio web o marketing digital'],
     ['otro', 'Otro proyecto']
   ];
@@ -102,7 +102,7 @@
             field('Nombre *', '<input type="text" name="nombre" required minlength="2" autocomplete="name" placeholder="Tu nombre" class="' + INPUT + '">') +
             field('WhatsApp *', '<input type="tel" name="whatsapp" required inputmode="tel" autocomplete="tel" maxlength="25" placeholder="+56 9 1234 5678" class="' + INPUT + '">') +
             field('¿Qué necesitas? *', '<select name="necesidad" required class="' + INPUT + '">' + opts + '</select>') +
-            field('Tu proyecto en una línea <span class="font-normal text-gray-500">(opcional)</span>', '<textarea name="detalle" rows="2" maxlength="500" placeholder="Ej: queremos reemplazar HubSpot por algo más simple" class="' + INPUT + '"></textarea>') +
+            field('Tu proyecto en una línea <span class="font-normal text-gray-500">(opcional)</span>', '<textarea name="detalle" rows="2" maxlength="500" placeholder="Ej: queremos dejar de pagar una plataforma cara" class="' + INPUT + '"></textarea>') +
             field('Correo <span class="font-normal text-gray-500">(opcional)</span>', '<input type="email" name="email" inputmode="email" autocomplete="email" placeholder="nombre@empresa.cl" class="' + INPUT + '">') +
             '<input type="text" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] w-0 h-0 opacity-0">' +
             '<p id="leadError" class="text-sm text-red-700 font-semibold hidden" role="alert"></p>' +
@@ -303,9 +303,9 @@
     var STAGES = ['Nuevo', 'Contactado', 'Cotizado', 'Ganado'];
     var PILL = ['bg-gray-100 text-gray-700', 'bg-tint text-brand', 'bg-sky-100 text-sky-800', 'bg-emerald-100 text-emerald-800'];
     var TONES = ['bg-tint text-brand', 'bg-emerald-100 text-emerald-800', 'bg-amber-100 text-amber-800', 'bg-sky-100 text-sky-800', 'bg-gray-100 text-gray-700'];
-    var POOL = [['Mateo Salinas', 'Estudio Contable MS', 'Chile', 'WhatsApp'], ['Paula Vega', 'Centro Lumina', 'Ecuador', 'Web'],
-      ['Javier Castro', 'Distribuidora Maule', 'Chile', 'Google'], ['Isidora León', 'Taller Sur', 'Perú', 'WhatsApp'],
-      ['Tomás Aguirre', 'Tienda Alto', 'México', 'Web'], ['Daniela Pino', 'Clínica Vita', 'Colombia', 'WhatsApp']];
+    var POOL = [['Mateo Salinas', 'Estudio Contable MS', 'Chile', 'Chat'], ['Paula Vega', 'Centro Lumina', 'Ecuador', 'Web'],
+      ['Javier Castro', 'Distribuidora Maule', 'Chile', 'Referido'], ['Isidora León', 'Taller Sur', 'Perú', 'Chat'],
+      ['Tomás Aguirre', 'Tienda Alto', 'México', 'Web'], ['Daniela Pino', 'Clínica Vita', 'Colombia', 'Chat']];
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var nf = new Intl.NumberFormat('es-CL');
     var PILL_BASE = 'crm-pill text-[11px] font-bold px-2.5 py-1 rounded-full shrink-0 ';

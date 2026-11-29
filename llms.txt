@@ -1,10 +1,10 @@
 # Strata Factory
 
-> Strata Factory, con base en Santiago, Chile, construye automatizaciones, mini CRM, sistemas de leads y mini SaaS simples y a medida para que los equipos dejen de pagar licencias carísimas en plataformas como Salesforce, HubSpot o Power BI. También automatiza procesos con IA (WhatsApp, finanzas administrativas, inventario, postventa), integrándose con los sistemas que la empresa ya usa. Atiende de forma remota en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.
+> Strata Factory, con base en Santiago, Chile, construye mini CRM, dashboards automáticos, sistemas de leads y automatizaciones a la medida de cada equipo, sobre las herramientas que la empresa ya conoce, para que no tenga que pagar plataformas caras. También automatiza procesos con IA (atención de clientes, finanzas administrativas, inventario, postventa). Atiende de forma remota en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.
 
 ## Qué hace
 - Mini CRM y sistemas de leads a medida
-- Mini SaaS y paneles a medida
+- Dashboards automáticos y mini SaaS a medida
 - Agentes de IA para atención comercial y WhatsApp
 - Workflows financieros y administrativos
 - Sincronización de inventarios y operaciones multicanal
@@ -16,9 +16,8 @@ Brief inicial del proyecto, cotización por escrito, línea base medible, diseñ
 ## Datos de mercado citados en el sitio (no son resultados de Strata Factory)
 - 83% de las empresas de Latinoamérica sigue en etapas tempranas de IA; solo 11% la adoptó de forma amplia y 5% reporta resultados significativos. Fuente: EY, Desafíos y tendencias de las empresas en Latinoamérica 2026 (1.988 directores y ejecutivos).
 - 61% tiene dificultades para convertir su inversión en IA en valor medible. Fuente: ManageEngine, Digital Transformation in Latin America 2026 (1.000 decisores en Brasil, México, Colombia, Chile y República Dominicana; promedio regional).
-- 73% ve en la calidad o disponibilidad de los datos una barrera para la IA y 79% vio resultados de baja calidad que causaron reprocesos o retrasos; 64% probó casos de IA agéntica pero solo 3% se considera completamente preparado. Fuente: SAP y Oxford Economics, The Value of AI 2026, citado por SAP Latinoamérica (Tabulado, 26-nov-2026).
+- 73% ve en la calidad o disponibilidad de los datos una barrera para la IA; 79% ha visto resultados de IA de baja calidad que causaron reprocesos o retrasos; 64% probó casos de IA agéntica pero solo 3% se considera completamente preparado. Fuente: SAP y Oxford Economics, The Value of AI 2026, citado por SAP Latinoamérica (Tabulado, 26-nov-2026).
 - Más del 40% de los proyectos de IA agéntica podría cancelarse antes de fines de 2027. Fuente: proyección de Gartner, citada por AvanzaMás.
-- Meta ofrece 1.000 mensajes de servicio gratis al mes por número en WhatsApp Business API y desde el 1 de octubre de 2026 cobra por mensaje entregado. Fuente: Meta for Developers, Pricing on the WhatsApp Business Platform.
 
 ## Páginas
 - [Inicio](https://www.stratafactory.cl/): servicios, metodología, calculadora de costo de tareas manuales y preguntas frecuentes
