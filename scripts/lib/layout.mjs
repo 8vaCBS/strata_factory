@@ -106,16 +106,11 @@ export function contactSection(need = '', intro = 'Hola Strata Factory, quiero c
   return `<section id="contacto" class="bg-ink text-white sec" aria-labelledby="contacto-h">
   <div class="wrap grid md:grid-cols-2 gap-10 md:gap-14 items-start">
     <div>
-      <h2 id="contacto-h" class="h-lg">Cuéntanos tu caso y abrimos el chat con tu solicitud lista</h2>
-      <p class="lead mt-4 text-slate-200">Conversación inicial de 15 minutos, sin costo. Si hay encaje, te proponemos un diagnóstico con precio y plazo cerrados por escrito.</p>
-      <ul class="mt-6 space-y-2 text-slate-200">
-        <li>Respondemos por WhatsApp y correo, en horario hábil de Chile.</li>
-        <li>Sin letra chica: alcance, plazo y precio antes de construir.</li>
-        <li>Tu información se usa solo para responder tu solicitud (<a href="/privacidad" class="underline">privacidad</a>).</li>
-      </ul>
-      <p class="mt-6 text-slate-300 text-sm">¿Prefieres escribir directo? <a data-direct class="underline font-semibold text-white" href="https://wa.me/${SITE.wa}">${SITE.waPretty}</a> · <a class="underline font-semibold text-white" href="mailto:${SITE.email}">${SITE.email}</a></p>
+      <h2 id="contacto-h" class="h-lg">Cuéntanos tu caso. Abrimos WhatsApp con todo listo.</h2>
+      <p class="lead mt-4 text-slate-300">Conversación inicial de 15 minutos, sin costo. Si hay encaje, te proponemos un diagnóstico con precio y plazo por escrito.</p>
+      <p class="mt-6 text-slate-300 text-sm">¿Prefieres escribir directo? <a data-direct class="underline font-semibold text-white" href="https://wa.me/${SITE.wa}">${SITE.waPretty}</a> · <a class="underline font-semibold text-white" href="mailto:${SITE.email}">${SITE.email}</a>. Usamos tus datos solo para responderte (<a href="/privacidad" class="underline">privacidad</a>).</p>
     </div>
-    <div class="bg-white text-ink rounded-2xl p-5 md:p-7 shadow-2xl">
+    <div class="bg-white text-ink rounded-xl p-5 md:p-7 shadow-2xl">
       <div data-inline-form data-need="${need}" data-intro="${esc(intro)}" data-loc="contacto"></div>
       <noscript><a data-direct class="btn-wa w-full" href="https://wa.me/${SITE.wa}">${WA_ICON}<span>Escribir por WhatsApp</span></a></noscript>
     </div>
@@ -125,7 +120,7 @@ export function contactSection(need = '', intro = 'Hola Strata Factory, quiero c
 
 function footer() {
   const col = (t, items) => `<div><p class="font-display font-bold text-white mb-3">${t}</p><ul class="space-y-1">${items.map(([n, p]) => `<li><a class="inline-block py-1.5 hover:text-white hover:underline" href="${p}">${n}</a></li>`).join('')}</ul></div>`;
-  return `<footer class="bg-[#0a1330] text-slate-300 pt-12 pb-32 md:pb-12 text-sm">
+  return `<footer class="bg-[#0B0B0F] text-slate-300 pt-12 pb-32 md:pb-12 text-sm">
   <div class="wrap grid sm:grid-cols-2 lg:grid-cols-4 gap-9">
     <div><img src="/assets/logo.webp" width="410" height="112" alt="Strata Factory" class="h-10 w-auto brightness-0 invert" loading="lazy">
       <p class="mt-4 max-w-xs">Ingeniería de IA operativa para medianas empresas y pymes de Chile y Latinoamérica. Santiago, Chile.</p>
@@ -136,7 +131,7 @@ function footer() {
   </div>
   <div class="wrap mt-10 pt-6 border-t border-white/10 text-slate-400">© 2026 Strata Factory · Santiago, Chile · Atendemos Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá, de forma remota.</div>
 </footer>
-<div id="stickyBar" class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur px-3 pt-2.5 shadow-[0_-6px_20px_rgba(15,27,61,0.18)] transition-transform duration-200" style="padding-bottom:max(0.65rem,env(safe-area-inset-bottom))">
+<div id="stickyBar" class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur px-3 pt-2.5 shadow-[0_-6px_20px_rgba(11,11,15,0.2)] transition-transform duration-200" style="padding-bottom:max(0.65rem,env(safe-area-inset-bottom))">
   <a href="${waHref('Hola Strata Factory, quiero cotizar.')}" data-open-form data-track="form_open" data-loc="sticky" class="btn-wa w-full !min-h-[54px] text-[1.05rem]" rel="noopener">${WA_ICON}<span>Cotizar por WhatsApp</span></a>
 </div>
 <a href="${waHref('Hola Strata Factory, quiero cotizar.')}" data-open-form data-track="form_open" data-loc="flotante" class="hidden md:inline-flex fixed bottom-6 right-6 z-40 btn-wa shadow-xl rounded-full !px-5" rel="noopener" id="floatWA">${WA_ICON}<span>Contactar</span></a>`;
@@ -157,7 +152,7 @@ export function page(o) {
 <meta name="description" content="${esc(o.description)}">
 <meta name="author" content="Strata Factory">
 <meta name="robots" content="${o.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}">
-<meta name="theme-color" content="#0F1B3D">
+<meta name="theme-color" content="#0B0B0F">
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="es-CL" href="${url}">
 <link rel="alternate" hreflang="x-default" href="${url}">

@@ -127,3 +127,24 @@ export const HOME_FAQS = [
 ];
 
 export const fmtSources = (keys) => keys.map((k) => `<li><a class="underline hover:text-brand" href="${SRC[k][1]}" target="_blank" rel="noopener">${SRC[k][0]}</a></li>`).join('');
+
+export const IND_SHORT = {
+  logistica: ['Logística y comex', 'Guías y facturas digitadas a mano'],
+  distribucion: ['Distribución B2B', 'Pedidos por el WhatsApp personal del vendedor'],
+  'mineria-construccion': ['Minería e inmobiliarias', 'Postventa y gobernanza de IA'],
+  manufactura: ['Manufactura', 'Paradas y planificación manual'],
+  'servicios-profesionales': ['Estudios jurídicos y contables', 'Cierres mensuales y revisión de contratos'],
+  agro: ['Agro y acuicultura', 'Reportes regulatorios y trazabilidad'],
+  salud: ['Salud y clínicas', 'Inasistencias y comisiones en planillas'],
+  finanzas: ['Finanzas y cobranza', 'Conciliaciones y cobranza lentas'],
+  comercio: ['Comercio y e-commerce', 'Stock descuadrado entre canales']
+};
+export const PAIS_KEY = {
+  chile: ['15 oct 2027', 'entra en vigencia la Ley 21.719 de datos'],
+  peru: ['US$0,030', 'por mensaje de WhatsApp, la tarifa más alta'],
+  colombia: ['Circular 002', 'de la SIC: ya se fiscaliza IA y datos'],
+  mexico: ['CFDI 4.0', 'pedidos de WhatsApp conectados a tu ERP'],
+  ecuador: ['LOPDP', 'multas de hasta 1% del volumen de negocios'],
+  'costa-rica': ['PROCOMER', 'fondos no reembolsables para digitalizar'],
+  panama: ['Ley 81', 'ARCO en 5 a 10 días hábiles']
+};

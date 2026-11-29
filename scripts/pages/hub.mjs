@@ -1,7 +1,9 @@
 import { page, ctaWA, faqHTML, faqNode, crumbsHTML, esc, SITE } from '../lib/layout.mjs';
 import { serviceNode, itemListNode } from '../lib/schema.mjs';
 import { SERVICES, PRODUCTS } from '../content/services.mjs';
-import { INDUSTRIES, COUNTRIES, FUNDING, SRC, fmtSources } from '../content/data.mjs';
+import { INDUSTRIES, COUNTRIES, FUNDING, SRC, fmtSources, IND_SHORT, PAIS_KEY } from '../content/data.mjs';
+
+const acc = (id, title, tag, inner, open = false) => `<details class="acc" id="${id}"${open ? ' open' : ''}><summary><span class="block"><b>${title}</b>${tag ? `<span class="tag">${tag}</span>` : ''}</span></summary><div class="acc-in">${inner}</div></details>`;
 
 const tick = '<span class="mt-[0.55em] w-2.5 h-2.5 shrink-0 bg-brand" aria-hidden="true"></span>';
 const ul = (items) => `<ul class="mt-4 grid gap-3">${items.map((i) => `<li class="flex gap-3">${tick}<span>${i}</span></li>`).join('')}</ul>`;
@@ -16,7 +18,7 @@ export function servicePages() {
   <div class="wrap pt-7 md:pt-12 pb-10 md:pb-16">
     ${crumbsHTML(crumbs, true)}
     <h1 class="h-hero2 max-w-4xl">${s.h1}</h1>
-    <p class="lead mt-5 text-slate-200">${s.answer}</p>
+    <p class="lead mt-5 text-slate-200">${s.answer.split(". ")[0]}.</p>${s.answer.includes(". ") ? `<details class="mt-3 max-w-xl text-slate-300"><summary class="cursor-pointer font-semibold text-white min-h-[44px] flex items-center">Ver el detalle</summary><p class="pb-2">${s.answer.slice(s.answer.indexOf(". ") + 2)}</p></details>` : ''}
     <dl class="mt-8 grid sm:grid-cols-3 gap-x-8 gap-y-4 border-t border-white/20 pt-5 max-w-4xl">
       <div><dt class="text-sm text-slate-300">Plazo</dt><dd class="font-display font-bold text-lg">${s.plazo}</dd></div>
       <div><dt class="text-sm text-slate-300">Precio en Chile</dt><dd class="font-display font-bold text-lg">${s.precio.clp}</dd></div>
@@ -26,7 +28,7 @@ export function servicePages() {
   </div>
 </section>
 
-${s.context ? `<section class="sec !pb-0"><div class="wrap grid md:grid-cols-[1fr_1.5fr] gap-6 md:gap-14"><h2 class="h-md">Por qué importa</h2><p class="text-lg max-w-2xl">${s.context}</p></div></section>` : ''}
+${s.context ? `<section class="sec !pb-0"><div class="wrap"><details class="faq"><summary>Por qué importa ahora</summary><div class="ans"><p class="text-lg">${s.context}</p></div></details></div></section>` : ''}
 
 <section class="sec">
   <div class="wrap grid md:grid-cols-2 gap-10 md:gap-16">
@@ -135,61 +137,55 @@ export function productos() {
 
 export function industrias() {
   const crumbs = [['Inicio', '/'], ['Industrias', '/industrias']];
-  const secs = INDUSTRIES.map((i) => `<section class="py-9 border-t border-slate-300" id="${i.id}">
-    <h2 class="h-md">${i.name}</h2>
-    <div class="mt-4 grid md:grid-cols-2 gap-6 md:gap-14">
-      <div><h3 class="text-base font-semibold text-slate2">El problema</h3><p class="mt-1.5">${i.pain}</p></div>
-      <div><h3 class="text-base font-semibold text-slate2">Lo que hacemos</h3><p class="mt-1.5">${i.solution}</p>
+  const secs = INDUSTRIES.map((i) => acc(i.id, IND_SHORT[i.id][0], IND_SHORT[i.id][1], `
+    <div class="grid md:grid-cols-2 gap-6 md:gap-12">
+      <div><h3 class="text-sm font-semibold text-slate2 !font-sans">El problema</h3><p class="mt-1.5">${i.pain}</p></div>
+      <div><h3 class="text-sm font-semibold text-slate2 !font-sans">Lo que hacemos</h3><p class="mt-1.5">${i.solution}</p>
         <p class="mt-3">${i.links.map(([n, p]) => `<a class="inline-flex items-center min-h-[44px] mr-5 font-semibold text-brand underline underline-offset-4" href="${p}">${n}</a>`).join('')}</p></div>
     </div>
-    <ul class="mt-4 grid gap-2.5 text-sm">${i.ev.map(([l, t]) => `<li class="border-l-4 ${l.startsWith('Caso de Strata') ? 'border-brand' : 'border-slate-300'} pl-3"><span class="font-semibold">${l}.</span> ${t}</li>`).join('')}</ul>
-  </section>`).join('');
+    <ul class="mt-4 grid gap-2.5 text-sm">${i.ev.map(([l, t]) => `<li class="border-l-4 ${l.startsWith('Caso de Strata') ? 'border-signal' : 'border-slate-300'} pl-3"><span class="font-semibold">${l}.</span> ${t}</li>`).join('')}</ul>`)).join('');
   const body = `
 <section class="bg-ink text-white"><div class="wrap pt-7 md:pt-12 pb-10 md:pb-16">
   ${crumbsHTML(crumbs, true)}
   <h1 class="h-hero2 max-w-4xl">IA para nueve industrias de Chile y Latinoamérica</h1>
-  <p class="lead mt-5 text-slate-200">Las empresas que obtienen impacto medible no lanzan iniciativas genéricas: automatizan un cuello de botella con alto volumen repetitivo y conexión directa a caja, margen o riesgo legal. Estos son los nueve donde la urgencia es más clara en 2026 y 2027.</p>
+  <p class="lead mt-5 text-slate-200">El impacto medible aparece cuando se ataca un cuello de botella con mucho volumen repetitivo. Estas son las nueve industrias donde hoy es más urgente.</p>
   <div class="mt-8">${ctaWA('Cotizar para mi industria', { need: 'diagnostico', intro: 'Hola Strata Factory, quiero cotizar para mi industria.', loc: 'industrias-hero' })}</div>
 </div></section>
 <section class="sec"><div class="wrap">
-  <p class="text-sm text-slate2 max-w-3xl">Las cifras marcadas como referencia provienen de proveedores, fabricantes, estudios o consultoras externas, y no son resultados de proyectos de Strata Factory. Los resultados de Strata se miden contra la línea base de cada cliente.</p>
-  <div class="mt-4">${secs}</div>
+  <p class="text-sm text-slate2 max-w-3xl">Toca una industria para abrirla. Las cifras marcadas como referencia vienen de terceros y no son resultados de Strata Factory.</p>
+  <div class="mt-6 border-t-2 border-ink">${secs}</div>
 </div></section>`;
   return { file: 'industrias.html', html: page({ path: '/industrias', title: 'IA por industria: logística, minería, salud, retail y más | Strata Factory', description: 'Dolores, soluciones y referencias de mercado de IA operativa en nueve industrias de Chile y LATAM: logística, distribución, minería, manufactura, salud, finanzas y comercio.', need: 'diagnostico', crumbs, jsonld: [itemListNode('Industrias atendidas', INDUSTRIES.map((i) => [i.name, `/industrias#${i.id}`]))], body }) };
 }
 
 export function paises() {
   const crumbs = [['Inicio', '/'], ['Países', '/paises']];
-  const t = { head: ['País', 'Norma o fecha clave', 'Tarifa de Meta por mensaje de servicio'], rows: COUNTRIES.map((c) => [`<a class="underline hover:text-brand" href="#${c.id}">${c.name}</a>`, c.rule, c.wa]) };
-  const secs = COUNTRIES.map((c) => `<section class="py-9 border-t border-slate-300" id="${c.id}">
-    <h2 class="h-md">${c.name}</h2><p class="mt-2 text-lg max-w-3xl">${c.hook}</p>
+  const secs = COUNTRIES.map((c) => acc(c.id, c.name, `${PAIS_KEY[c.id][0]}: ${PAIS_KEY[c.id][1]}`, `
+    <p class="text-lg max-w-3xl">${c.hook}</p>
     <dl class="mt-5 grid md:grid-cols-2 gap-x-12 gap-y-4 max-w-5xl">
       <div><dt class="font-semibold text-slate2 text-sm">Norma y fechas</dt><dd>${c.rule}</dd></div>
       <div><dt class="font-semibold text-slate2 text-sm">ERP y facturación</dt><dd>${c.erp}</dd></div>
       <div><dt class="font-semibold text-slate2 text-sm">Por dónde empezamos</dt><dd>${c.wedge}</dd></div>
       <div><dt class="font-semibold text-slate2 text-sm">Tarifa de Meta, mensaje de servicio</dt><dd>${c.wa} (referencia, octubre de 2026)</dd></div>
     </dl>
-    <p class="mt-4">${ctaWA(`Cotizar desde ${c.name}`, { need: 'diagnostico', intro: `Hola Strata Factory, quiero cotizar desde ${c.name}.`, loc: `pais-${c.id}`, cls: 'btn-wa' })}</p>
-  </section>`).join('');
+    <p class="mt-4">${ctaWA(`Cotizar desde ${c.name}`, { need: 'diagnostico', intro: `Hola Strata Factory, quiero cotizar desde ${c.name}.`, loc: `pais-${c.id}`, cls: 'btn-wa' })}</p>`)).join('');
   const body = `
 <section class="bg-ink text-white"><div class="wrap pt-7 md:pt-12 pb-10 md:pb-16">
   ${crumbsHTML(crumbs, true)}
   <h1 class="h-hero2 max-w-4xl">IA operativa en Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá</h1>
-  <p class="lead mt-5 text-slate-200">Operamos desde Santiago, de forma remota. La ley de datos, el ERP dominante y la tarifa de WhatsApp cambian de un país a otro, y con ellos cambia por dónde conviene empezar.</p>
+  <p class="lead mt-5 text-slate-200">Operamos desde Santiago, de forma remota. La ley, el ERP y la tarifa de WhatsApp cambian en cada país.</p>
   <div class="mt-8">${ctaWA('Cotizar desde mi país', { need: 'diagnostico', intro: 'Hola Strata Factory, quiero cotizar.', loc: 'paises-hero' })}</div>
 </div></section>
 <section class="sec"><div class="wrap">
-  <h2 class="h-md">Resumen por país</h2>
-  <div class="tbl-wrap mt-5"><table class="tbl"><thead><tr>${t.head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${t.rows.map((r) => `<tr><th scope="row" class="!bg-transparent !text-ink text-left font-semibold p-3 align-top border-t border-[#e3e7ef]">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div>
-  <p class="mt-3 text-xs text-slate2">Tarifas de referencia (octubre de 2026). Confirma siempre la tarifa vigente en la página oficial de Meta. Para Ecuador, Costa Rica y Panamá se usa la tarifa del resto de Latinoamérica.</p>
-  <div class="mt-8">${secs}</div>
+  <p class="text-sm text-slate2 max-w-3xl">Toca un país para abrirlo. Tarifas de referencia de octubre de 2026: confirma siempre la vigente en la página oficial de Meta. Para Ecuador, Costa Rica y Panamá se usa la tarifa del resto de Latinoamérica.</p>
+  <div class="mt-6 border-t-2 border-ink">${secs}</div>
 </div></section>`;
   return { file: 'paises.html', html: page({ path: '/paises', title: 'IA operativa por país: Chile, México, Colombia, Perú y más | Strata Factory', description: 'Leyes de datos, ERPs, facturación electrónica y tarifa de WhatsApp API por país en Latinoamérica, y por dónde conviene empezar tu proyecto de IA en cada mercado.', need: 'diagnostico', crumbs, jsonld: [itemListNode('Países atendidos', COUNTRIES.map((c) => [c.name, `/paises#${c.id}`]))], body }) };
 }
 
 export function financiamiento() {
   const crumbs = [['Inicio', '/'], ['Financiamiento', '/financiamiento']];
-  const rows = FUNDING.map(([pais, inst, cob, uso, src]) => `<tr><th scope="row" class="!bg-transparent !text-ink text-left font-semibold p-3 align-top border-t border-[#e3e7ef]">${pais}</th><td><strong>${inst}</strong></td><td>${cob}${src.length ? `<br><span class="text-xs">Fuente: ${src.map((k) => `<a class="underline" target="_blank" rel="noopener" href="${SRC[k][1]}">${SRC[k][0].split(',')[0]}</a>`).join(', ')}</span>` : ''}</td><td>${uso}</td></tr>`).join('');
+  const rows = FUNDING.map(([pais, inst, cob, uso, src], k) => acc('f' + k, pais, inst, `<p><strong>Cobertura y topes:</strong> ${cob}</p><p class="mt-2"><strong>Cómo se aplica con Strata:</strong> ${uso}</p>${src.length ? `<p class="mt-2 text-xs text-slate2">Fuente: ${src.map((k2) => `<a class="underline" target="_blank" rel="noopener" href="${SRC[k2][1]}">${SRC[k2][0].split(',')[0]}</a>`).join(', ')}</p>` : ''}`)).join('');
   const faqs = [
     ['¿Cuánto puede cofinanciar CORFO PATI?', 'Hasta 60% del costo total del proyecto, con topes de $350 a $390 millones según la modalidad, para grupos de pymes que comparten una brecha tecnológica. El porcentaje depende del tamaño de la empresa: 80% micro y pequeñas, 60% medianas y 40% grandes. La convocatoria 2026 está en ventanilla abierta.'],
     ['¿Strata Factory garantiza la adjudicación?', 'No. Preparamos cartas técnicas, cronogramas y la propuesta de proveedor para tu postulación, pero la adjudicación depende de la entidad que otorga el fondo.'],
@@ -199,12 +195,12 @@ export function financiamiento() {
 <section class="bg-ink text-white"><div class="wrap pt-7 md:pt-12 pb-10 md:pb-16">
   ${crumbsHTML(crumbs, true)}
   <h1 class="h-hero2 max-w-4xl">Cómo cofinanciar tu proyecto de IA: CORFO, SENCE y fondos de la región</h1>
-  <p class="lead mt-5 text-slate-200">Varios instrumentos públicos cubren entre 50% y 80% de proyectos de adopción tecnológica y capacitación. Strata Factory prepara las cartas técnicas y los cronogramas para tu postulación y figura como proveedor tecnológico.</p>
+  <p class="lead mt-5 text-slate-200">Varios instrumentos públicos cubren entre 50% y 80% de proyectos de adopción tecnológica y capacitación. Nosotros preparamos las cartas técnicas y los cronogramas.</p>
   <div class="mt-8">${ctaWA('Evaluar mi postulación', { need: 'diagnostico', intro: 'Hola Strata Factory, quiero evaluar cofinanciar mi proyecto de IA.', loc: 'fin-hero' })}</div>
 </div></section>
 <section class="sec"><div class="wrap">
   <h2 class="h-md">Instrumentos por país</h2>
-  <div class="tbl-wrap mt-5"><table class="tbl" style="min-width:52rem"><thead><tr><th scope="col">País</th><th scope="col">Instrumento</th><th scope="col">Cobertura y topes</th><th scope="col">Cómo se aplica con Strata</th></tr></thead><tbody>${rows}</tbody></table></div>
+  <div class="mt-5 border-t-2 border-ink">${rows}</div>
   <p class="mt-4 text-sm text-slate2 max-w-3xl">Las condiciones cambian por convocatoria y por tamaño de empresa. Esta tabla es una referencia a noviembre de 2026: revisa siempre las bases vigentes. Strata Factory no es una entidad financiadora ni garantiza adjudicación.</p>
 </div></section>
 <section class="bg-mist sec"><div class="wrap grid lg:grid-cols-[.8fr_1.2fr] gap-8 lg:gap-16"><h2 class="h-md">Preguntas frecuentes</h2><div>${faqHTML(faqs, true)}</div></div></section>`;

@@ -1,180 +1,160 @@
 import { page, ctaWA, faqHTML, faqNode, waHref, WA_ICON, esc } from '../lib/layout.mjs';
 import { serviceNode } from '../lib/schema.mjs';
 import { SERVICES } from '../content/services.mjs';
-import { PAINS, INDUSTRIES, COUNTRIES, HOME_FAQS, SRC } from '../content/data.mjs';
+import { PAINS, INDUSTRIES, COUNTRIES, HOME_FAQS, SRC, IND_SHORT } from '../content/data.mjs';
 import { waCalcHTML } from '../content/tools.mjs';
 
 const money = (s) => `<span class="font-semibold">${s}</span>`;
 
 export function home() {
-  const capas = [
-    ['Equipo habilitado', 'Capacitación con relator en vivo, sobre tus propios procesos.', '/servicios/capacitacion-ia-equipos'],
-    ['Cumplimiento y gobernanza', 'Entorno controlado, filtros de datos personales y bitácoras auditables.', '/servicios/cumplimiento-ia-shadow-ai'],
-    ['Costos de IA y WhatsApp', 'Menos mensajes entregados, modelos bien enrutados, alertas de gasto.', '/servicios/finops-whatsapp-api'],
-    ['Agentes en producción', 'Flujos deterministas y control humano en las excepciones. Operados cada mes.', '/servicios/rescate-pilotos-ia'],
-    ['Contexto: tu ERP, tu facturación, tus datos', 'Conexión por API oficial o MCP, con permisos mínimos y sin migrar.', '/servicios/integracion-erp-mcp']
-  ];
-  const estratos = capas.map(([t, d, h]) => `<a class="estrato" href="${h}" data-track="capa_click" data-loc="hero"><b>${t}</b><span>${d}</span></a>`).join('');
+  // ---------- Hero: 100 empresas = 100 puntos (EY, julio 2026) ----------
+  const dots = Array.from({ length: 100 }, (_, i) => {
+    const cls = i < 83 ? 'd' : i < 94 ? 'd m' : i < 99 ? 'd h' : 'd';
+    const last = i === 98 ? ' last' : '';
+    const cx = 5 + (i % 10) * 10, cy = 5 + Math.floor(i / 10) * 10;
+    return `<circle class="${cls}${last}" cx="${cx}" cy="${cy}" r="3.7" style="animation-delay:${(i * 14 + 250)}ms"/>`;
+  }).join('');
+  const waffle = `<figure class="relative">
+    <svg class="waffle" viewBox="0 0 100 100" role="img" aria-label="Cien puntos que representan cien empresas de Latinoamérica: 83 siguen en pilotos o tareas puntuales de IA, 11 tienen adopción plena y 5 reportan resultados significativos.">${dots}</svg>
+    <figcaption class="mt-5">
+      <p class="font-display font-extrabold text-xl md:text-2xl leading-tight" style="font-stretch:110%">De 100 empresas de Latinoamérica, solo 5 ven resultados significativos con IA.</p>
+      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 text-slate-300">
+        <span class="leg"><i style="background:#34343E"></i>83 en pilotos o tareas puntuales</span>
+        <span class="leg"><i style="background:#fff"></i>11 con adopción plena</span>
+        <span class="leg"><i style="background:#FF4A24"></i>5 con resultados</span>
+      </p>
+      <p class="mt-2 text-xs text-slate-400">Fuente: EY, 1.988 directivos de 18 países, julio de 2026.</p>
+    </figcaption></figure>`;
 
-  const pains = PAINS.map((p) => `<article class="fila bg-white p-5 md:p-7 grid md:grid-cols-[12.5rem_1fr] gap-3 md:gap-8" id="${p.id}">
-    <p class="fila-n${String(p.n).length > 4 ? " fila-n-s" : ""}" aria-hidden="true">${p.n}</p>
-    <div>
-      <h3 class="h-md">${p.q}</h3>
-      <p class="mt-2.5"><span class="sr-only">${p.n} </span>${p.stat}</p>
-      <p class="text-sm text-slate2 mt-1">Fuente: ${p.src}.</p>
-      <p class="mt-3"><strong>Lo que hacemos:</strong> ${p.a}</p>
-      <a href="${p.href}" data-track="pain_click" data-loc="${p.id}" class="inline-flex items-center min-h-[44px] mt-1 font-semibold text-brand underline underline-offset-4 hover:text-brand-dark">${p.cta}</a>
-    </div>
-  </article>`).join('\n');
+  // ---------- Seis números ----------
+  const short = {
+    roi: ['sigue en pilotos o tareas puntuales de IA', 'EY, 2026'],
+    erp: ['dice que la calidad de sus datos frena a la IA', 'SAP Latinoamérica'],
+    agentes: ['está lista para operar agentes a escala', 'SAP Latinoamérica'],
+    shadow: ['de los incidentes de seguridad viene de IA sin control', 'IBM y Ponemon, 2026'],
+    wa: ['por mensaje de WhatsApp en Chile desde octubre', 'Meta, oct. 2026'],
+    equipo: ['más de ROI en equipos preparados (89% vs 65%)', 'Estudios ejecutivos 2026']
+  };
+  const stats = PAINS.map((p) => `<a class="stat" href="${p.href}" data-track="pain_click" data-loc="${p.id}">
+    <p class="num${String(p.n).length > 4 ? ' n-sm' : ''}">${p.n}</p>
+    <p class="t">${short[p.id][0]}</p>
+    <em>${p.cta}</em>
+    <small>Fuente: ${short[p.id][1]}</small></a>`).join('');
 
-  const s = (slug) => SERVICES.find((x) => x.slug === slug);
-  const ruta = `<ol class="mt-10 grid gap-0 border-t border-slate-300">
-    <li class="grid grid-cols-[3rem_1fr] md:grid-cols-[4.5rem_1fr_16rem] gap-x-4 gap-y-2 py-6 border-b border-slate-300">
-      <span class="font-display font-black text-4xl md:text-5xl text-brand leading-none">1</span>
-      <div><h3 class="h-md"><a class="hover:text-brand" href="/servicios/diagnostico-roi-ia">Mides: Diagnóstico de ROI</a></h3><p class="mt-1.5 text-slate2">7 a 10 días hábiles. Línea base, pilotos, ERP y caso de negocio a 90 días. Conversación inicial de 15 minutos sin costo.</p></div>
-      <p class="col-start-2 md:col-start-3 md:text-right">${money('Desde $590.000 + IVA')}<br><span class="text-sm text-slate2">100% descontable si contratas implementación en 60 días</span></p>
-    </li>
-    <li class="grid grid-cols-[3rem_1fr] md:grid-cols-[4.5rem_1fr_16rem] gap-x-4 gap-y-2 py-6 border-b border-slate-300">
-      <span class="font-display font-black text-4xl md:text-5xl text-brand leading-none">2</span>
-      <div><h3 class="h-md">Intervienes: Sprints cerrados de 2 a 6 semanas</h3>
-        <ul class="mt-2 grid sm:grid-cols-2 gap-x-6 text-slate2">
-          <li><a class="inline-block py-1.5 underline underline-offset-2 hover:text-brand" href="/servicios/rescate-pilotos-ia">Rescate de pilotos</a></li>
-          <li><a class="inline-block py-1.5 underline underline-offset-2 hover:text-brand" href="/servicios/integracion-erp-mcp">IA conectada a tu ERP</a></li>
-          <li><a class="inline-block py-1.5 underline underline-offset-2 hover:text-brand" href="/servicios/cumplimiento-ia-shadow-ai">Cumplimiento y Shadow AI</a></li>
-          <li><a class="inline-block py-1.5 underline underline-offset-2 hover:text-brand" href="/servicios/finops-whatsapp-api">FinOps de WhatsApp API</a></li>
-        </ul></div>
-      <p class="col-start-2 md:col-start-3 md:text-right">${money('Desde $2.900.000 + IVA')}<br><span class="text-sm text-slate2">Alcance, plazo y precio por escrito</span></p>
-    </li>
-    <li class="grid grid-cols-[3rem_1fr] md:grid-cols-[4.5rem_1fr_16rem] gap-x-4 gap-y-2 py-6 border-b border-slate-300">
-      <span class="font-display font-black text-4xl md:text-5xl text-brand leading-none">3</span>
-      <div><h3 class="h-md"><a class="hover:text-brand" href="/servicios/operacion-ia-administrada">Operas: IA administrada cada mes</a></h3><p class="mt-1.5 text-slate2">Monitoreo 24/7, parches de API, evaluaciones mensuales y reporte de costo por resultado.</p></div>
-      <p class="col-start-2 md:col-start-3 md:text-right">${money('Desde $490.000/mes + IVA')}<br><span class="text-sm text-slate2">Modelos y mensajes de Meta, al costo</span></p>
-    </li>
-  </ol>
-  <p class="mt-6 text-slate2 max-w-2xl">En paralelo: <a class="underline font-semibold hover:text-brand" href="/servicios/capacitacion-ia-equipos">capacitación de equipos</a> (talleres con relator en vivo, desde $2.400.000 + IVA) y <a class="underline font-semibold hover:text-brand" href="/productos">productos</a> para postventa, conciliación de documentos y control de WhatsApp.</p>`;
-
-  const inds = INDUSTRIES.map((i) => `<li><a class="flex items-center justify-between gap-3 min-h-[56px] py-3 border-b border-slate-300 hover:text-brand" href="/industrias#${i.id}" data-track="industria_click" data-loc="${i.id}"><span class="font-semibold">${i.name}</span><span aria-hidden="true" class="text-brand text-xl">+</span></a></li>`).join('');
-
-  const paises = COUNTRIES.filter((c) => c.primary).map((c) => `<li class="py-5 border-b border-slate-300 grid md:grid-cols-[9rem_1fr_auto] gap-x-6 gap-y-1 items-baseline">
-    <h3 class="h-md">${c.name}</h3><p class="text-slate2">${c.hook}</p><a class="font-semibold text-brand underline underline-offset-4 inline-flex items-center min-h-[44px]" href="/paises#${c.id}">Ver ${c.name}</a></li>`).join('');
+  // ---------- Industrias y países ----------
+  const indShort = IND_SHORT;
+  const inds = INDUSTRIES.map((i) => `<a class="tile" href="/industrias#${i.id}" data-track="industria_click" data-loc="${i.id}"><b>${indShort[i.id][0]}</b><span>${indShort[i.id][1]}</span></a>`).join('');
+  const pais = [['chile', 'Chile', '15 oct 2027', 'entra en vigencia la Ley 21.719 de datos'], ['peru', 'Perú', 'US$0,030', 'por mensaje de WhatsApp, la tarifa más alta'], ['colombia', 'Colombia', 'Circular 002', 'de la SIC: ya se fiscaliza IA y datos'], ['mexico', 'México', 'CFDI 4.0', 'pedidos de WhatsApp conectados a tu ERP']];
+  const paises = pais.map(([id, n, big, d]) => `<a class="tile tile-l" href="/paises#${id}" data-track="pais_click" data-loc="${id}"><b>${n}</b><span><strong class="block font-display text-2xl text-ink" style="font-stretch:118%">${big}</strong>${d}</span></a>`).join('');
 
   const body = `
 <section class="bg-ink text-white overflow-hidden">
-  <div class="wrap pt-9 md:pt-20 pb-14 md:pb-24 grid lg:grid-cols-[1.08fr_.92fr] gap-10 lg:gap-16 items-end">
+  <div class="wrap pt-8 md:pt-16 pb-12 md:pb-20 grid lg:grid-cols-[1.1fr_.9fr] gap-10 lg:gap-16 items-center">
     <div>
-      <h1 class="h-xl">Tu IA se quedó en piloto. La llevamos a producción y medimos el retorno.</h1>
-      <p class="lead mt-5 text-slate-200">Strata Factory es una firma de ingeniería de IA operativa en Santiago. Conectamos agentes a tu ERP y a WhatsApp, cumplimos las leyes de datos y controlamos el costo, para medianas empresas y pymes de Chile y Latinoamérica.</p>
+      <h1 class="h-xl">Tu IA se quedó en piloto. <span class="text-signal">La llevamos a producción.</span></h1>
+      <p class="lead mt-6 text-slate-300">Conectamos IA a tu ERP y a WhatsApp, cumplimos la ley y medimos el retorno. Precio y plazo cerrados.</p>
       <div class="mt-7 flex flex-col sm:flex-row gap-3">
         ${ctaWA('Cotizar por WhatsApp', { need: 'diagnostico', intro: 'Hola Strata Factory, quiero cotizar un proyecto de IA.', loc: 'hero' })}
         <a class="btn-line text-white" href="/herramientas/calculadora-whatsapp-api" data-track="hero_calc">Calcular mi sobrecosto de WhatsApp</a>
       </div>
-      <p class="mt-5 text-sm text-slate-300">Primera conversación de 15 minutos, sin costo. Precio y plazo cerrados por escrito.</p>
     </div>
-    <div class="relative pt-10 lg:pt-12" aria-label="Las cinco capas de una IA que funciona en una empresa">
-      <div class="estratos hero-estratos">
-        <span class="testigo-tag">Diagnóstico: medimos el antes</span>
-        <span class="testigo" aria-hidden="true"></span>
-        ${estratos}
-      </div>
-    </div>
+    ${waffle}
   </div>
 </section>
 
-<section class="sec" aria-labelledby="que-es">
-  <div class="wrap grid md:grid-cols-[1fr_1.5fr] gap-8 md:gap-14">
-    <h2 id="que-es" class="h-lg">Qué es Strata Factory</h2>
-    <div class="prose-s text-lg">
-      <p><strong>Strata Factory es una firma de ingeniería de IA operativa constituida en Chile.</strong> Hacemos cuatro cosas: medir el retorno real de tu IA, rescatar pilotos que no llegaron a producción, conectar agentes a tu ERP y facturación electrónica sin migrar software, y mantener bajo control el cumplimiento normativo y los costos, incluido el cobro de WhatsApp Business API de Meta.</p>
-      <p>Trabajamos con precio y plazo cerrados por escrito para medianas empresas y pymes de Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá. Cada acción de un agente queda en un registro auditable.</p>
-    </div>
-  </div>
-</section>
-
-<section class="bg-mist sec" id="dolores" aria-labelledby="dolores-h">
+<section class="sec !pb-6" aria-label="Qué es Strata Factory">
   <div class="wrap">
-    <h2 id="dolores-h" class="h-lg max-w-3xl">Lo que las empresas nos piden en 2026</h2>
-    <p class="lead mt-4 text-slate2">Dejaron de preguntar si probar IA. Preguntan cómo hacer que funcione, que cumpla la ley y que se note en el resultado.</p>
-    <div class="mt-9 grid gap-3.5">${pains}</div>
-    <p class="mt-5 text-xs text-slate2">Cifras de estudios publicados en 2026, recopiladas en el informe de mercado de Strata Factory. Fuentes al final de esta página.</p>
+    <ul class="grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-5 font-display font-extrabold text-lg md:text-xl leading-tight" style="font-stretch:108%">
+      ${['Empresa constituida en Chile', 'Precio y plazo por escrito', 'Sin migrar tu ERP', 'Cada acción queda en un registro'].map((t) => `<li class="flex gap-3 border-t-4 border-signal pt-3">${t}</li>`).join('')}
+    </ul>
+    <p class="mt-8 max-w-3xl text-lg text-slate2"><strong class="text-ink">Strata Factory es una firma de ingeniería de IA operativa con base en Santiago.</strong> Atendemos de forma remota a medianas empresas y pymes de Chile, México, Colombia, Perú, Ecuador, Costa Rica y Panamá.</p>
+  </div>
+</section>
+
+<section class="sec bg-mist" id="dolores" aria-labelledby="dolores-h">
+  <div class="wrap">
+    <h2 id="dolores-h" class="h-lg max-w-3xl">Seis problemas. Seis números.</h2>
+    <p class="mt-3 text-slate2 md:hidden">Desliza para ver los seis.</p>
+    <div class="snap mt-7 md:mt-10">${stats}</div>
+  </div>
+</section>
+
+<section class="bg-signal text-ink sec overflow-hidden" id="whatsapp" aria-labelledby="wa-h" data-reveal>
+  <div class="wrap grid lg:grid-cols-[1fr_1fr] gap-10 lg:gap-16 items-start">
+    <div>
+      <h2 id="wa-h" class="h-lg">WhatsApp ya cobra. Tu bot puede costar 61% menos.</h2>
+      <p class="num mt-6" aria-hidden="true" style="font-size:clamp(5rem,28vw,10rem)">−61%</p>
+      <div class="mt-6 grid gap-2.5" role="img" aria-label="Factura anual de WhatsApp en Chile: bot actual de 7 mensajes por consulta, US$5.280; agente consolidado de 2,5 mensajes, US$2.040.">
+        <div class="bar bar-a"><span>Bot actual: US$5.280 al año</span></div>
+        <div class="bar bar-b"><span>Consolidado: US$2.040</span></div>
+      </div>
+      <p class="mt-4 text-sm font-medium">Modelo para una empresa en Chile: 3.000 conversaciones y 2.000 avisos al mes, tarifa de Meta de octubre de 2026. El bot actual envía 7 mensajes por consulta; el consolidado, 2,5.</p>
+    </div>
+    <div class="bg-white rounded-xl p-5 md:p-7 shadow-xl">
+      <h3 class="h-md">Pruébalo con tus números</h3>
+      <div class="mt-5">${waCalcHTML(true)}</div>
+    </div>
   </div>
 </section>
 
 <section class="sec" id="como-se-contrata" aria-labelledby="ruta-h">
   <div class="wrap">
-    <h2 id="ruta-h" class="h-lg max-w-3xl">Cómo se contrata: mides, intervienes y operas</h2>
-    <p class="lead mt-4 text-slate2">Empiezas por un paso pequeño con precio fijo. Si hay retorno, escalas.</p>
-    ${ruta}
-    <p class="mt-6"><a class="btn-red" href="/servicios#precios">Ver todos los precios</a></p>
+    <h2 id="ruta-h" class="h-lg max-w-3xl">Mides. Intervienes. Operas.</h2>
+    <div class="mt-9 grid md:grid-cols-3 gap-4">
+      <a class="paso" href="/servicios/diagnostico-roi-ia" data-track="paso_click" data-loc="mides"><span class="pn" aria-hidden="true">1</span><h3 class="text-2xl mt-4">Mides</h3><p class="mt-1.5 font-semibold">Diagnóstico de ROI en 7 a 10 días.</p><p class="mt-1 opacity-80">Se descuenta si sigues con nosotros.</p><span class="pill">desde $590.000 + IVA</span></a>
+      <a class="paso" href="/servicios" data-track="paso_click" data-loc="intervienes"><span class="pn" aria-hidden="true">2</span><h3 class="text-2xl mt-4">Intervienes</h3><p class="mt-1.5 font-semibold">Sprints cerrados de 2 a 6 semanas.</p><p class="mt-1 opacity-80">Rescate, ERP, cumplimiento o costos.</p><span class="pill">desde $2.900.000 + IVA</span></a>
+      <a class="paso" href="/servicios/operacion-ia-administrada" data-track="paso_click" data-loc="operas"><span class="pn" aria-hidden="true">3</span><h3 class="text-2xl mt-4">Operas</h3><p class="mt-1.5 font-semibold">IA administrada cada mes.</p><p class="mt-1 opacity-80">Monitoreo, parches y costo por resultado.</p><span class="pill">desde $490.000/mes + IVA</span></a>
+    </div>
+    <p class="mt-6 flex flex-wrap gap-x-6 gap-y-1 font-semibold">
+      <a class="inline-flex items-center min-h-[44px] underline underline-offset-4 hover:text-brand" href="/servicios/capacitacion-ia-equipos">Capacitación de equipos</a>
+      <a class="inline-flex items-center min-h-[44px] underline underline-offset-4 hover:text-brand" href="/productos">Productos</a>
+      <a class="inline-flex items-center min-h-[44px] underline underline-offset-4 hover:text-brand" href="/servicios#precios">Todos los precios</a>
+    </p>
   </div>
 </section>
 
-<section class="bg-mist sec" id="herramientas" aria-labelledby="herr-h">
-  <div class="wrap grid lg:grid-cols-[1.1fr_.9fr] gap-10 lg:gap-14 items-start">
-    <div class="bg-white rounded-2xl p-5 md:p-8 shadow-sm border border-slate-200">
-      <h2 id="herr-h" class="h-lg">¿Cuánto te cuesta WhatsApp desde octubre?</h2>
-      <p class="mt-3 mb-6 text-slate2">Desde el 1 de octubre de 2026 Meta cobra los mensajes de servicio. Mueve los controles y mira tu cifra.</p>
-      ${waCalcHTML(true)}
-    </div>
-    <div class="grid gap-4">
-      <a href="/herramientas/test-piloto-ia" data-track="tool_click" data-loc="home-test" class="block bg-white border-l-[6px] border-brand p-6 hover:shadow-md transition-shadow">
-        <h3 class="h-md">¿Por qué falló tu piloto de IA?</h3><p class="mt-2 text-slate2">Cuatro preguntas y te decimos cuál es el mejor primer paso.</p><span class="inline-block mt-3 font-semibold text-brand underline underline-offset-4">Hacer el test</span></a>
-      <a href="/herramientas/calculadora-costo-manual" data-track="tool_click" data-loc="home-manual" class="block bg-white border-l-[6px] border-brand p-6 hover:shadow-md transition-shadow">
-        <h3 class="h-md">¿Cuánto cuesta esa tarea manual?</h3><p class="mt-2 text-slate2">Personas, horas y costo por hora: el gasto mensual sale de tus datos.</p><span class="inline-block mt-3 font-semibold text-brand underline underline-offset-4">Usar la calculadora</span></a>
-      <a href="/guias/ley-datos-personales-ia-chile" data-track="tool_click" data-loc="home-guia-ley" class="block bg-white border-l-[6px] border-brand p-6 hover:shadow-md transition-shadow">
-        <h3 class="h-md">La Ley 21.719 y tu IA: qué hacer antes del 15 de octubre de 2027</h3><p class="mt-2 text-slate2">Guía con fechas verificadas y una lista de controles técnicos.</p><span class="inline-block mt-3 font-semibold text-brand underline underline-offset-4">Leer la guía</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="industrias" aria-labelledby="ind-h">
-  <div class="wrap grid lg:grid-cols-[1fr_1.1fr] gap-10 lg:gap-16">
-    <div>
-      <h2 id="ind-h" class="h-lg">Industrias donde la urgencia ya es real</h2>
-      <p class="lead mt-4 text-slate2">El impacto medible aparece cuando se ataca un cuello de botella con alto volumen repetitivo y conexión directa a caja, margen o riesgo legal.</p>
-      <div class="mt-7 grid gap-3">
-        <a class="block border-l-[6px] border-brand pl-4 py-2 font-semibold hover:text-brand" href="/casos/inmobiliaria">Caso: postventa inmobiliaria con actas digitales</a>
-        <a class="block border-l-[6px] border-brand pl-4 py-2 font-semibold hover:text-brand" href="/casos/ecommerce">Caso: e-commerce con inventario sincronizado</a>
-        <a class="block border-l-[6px] border-brand pl-4 py-2 font-semibold hover:text-brand" href="/casos/salud">Caso: salud y servicios con agenda y comisiones</a>
-      </div>
-    </div>
-    <ul class="border-t border-slate-300">${inds}</ul>
-  </div>
-</section>
-
-<section class="bg-mist sec" id="paises" aria-labelledby="pais-h">
+<section class="bg-ink text-white sec" id="industrias" aria-labelledby="ind-h">
   <div class="wrap">
-    <h2 id="pais-h" class="h-lg max-w-3xl">Un mensaje distinto para cada país</h2>
-    <p class="lead mt-4 text-slate2">La ley, el ERP dominante y la tarifa de WhatsApp cambian de un mercado a otro. Por eso partimos por lo que más urge en el tuyo.</p>
-    <ul class="mt-8 border-t border-slate-300">${paises}</ul>
-    <p class="mt-6 text-slate2">También atendemos <a class="underline font-semibold hover:text-brand" href="/paises#ecuador">Ecuador</a>, <a class="underline font-semibold hover:text-brand" href="/paises#costa-rica">Costa Rica</a> y <a class="underline font-semibold hover:text-brand" href="/paises#panama">Panamá</a>, de forma remota.</p>
-  </div>
-</section>
-
-<section class="sec" aria-labelledby="fin-h">
-  <div class="wrap">
-    <div class="border-l-[6px] border-brand pl-5 md:pl-8 py-2 max-w-4xl">
-      <h2 id="fin-h" class="h-lg">Parte de tu proyecto puede estar cofinanciado</h2>
-      <p class="lead mt-4 text-slate2">En Chile, CORFO PATI cofinancia hasta 60% para grupos de pymes y la franquicia SENCE puede financiar la capacitación con relator en vivo. También hay instrumentos en Perú, Colombia, Costa Rica y Uruguay.</p>
-      <p class="mt-6"><a class="btn-red" href="/financiamiento" data-track="fin_click">Ver instrumentos y topes</a></p>
+    <h2 id="ind-h" class="h-lg max-w-3xl">Nueve industrias con urgencia real</h2>
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-3 gap-3 [&>*:last-child]:col-span-2 md:[&>*:last-child]:col-span-1">${inds}</div>
+    <div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
+      <a class="btn-line text-white" href="/casos/inmobiliaria">Caso: postventa inmobiliaria</a>
+      <a class="btn-line text-white" href="/casos/ecommerce">Caso: e-commerce</a>
+      <a class="btn-line text-white" href="/casos/salud">Caso: salud y servicios</a>
     </div>
   </div>
 </section>
 
-<section class="bg-ink text-white sec" aria-labelledby="medir-h">
-  <div class="wrap grid md:grid-cols-[1fr_1.2fr] gap-8 md:gap-14 items-start">
-    <h2 id="medir-h" class="h-lg">No prometemos ahorros: los medimos contigo</h2>
-    <div class="prose-s text-slate-200 text-lg">
-      <p>Antes de construir fijamos una línea base: horas, errores, tiempos de respuesta y costo mensual. Después medimos contra ella.</p>
-      <p class="font-display font-bold text-white text-xl md:text-2xl leading-snug" style="font-stretch:105%">ROI a 12 meses = [(horas reasignadas × costo hora) + ahorro en errores, multas y tarifas de Meta + margen de ventas recuperadas − costo total a 12 meses] ÷ costo total a 12 meses</p>
-      <p>Solo contamos las horas que de verdad se reasignan a tareas de valor. El costo total incluye implementación, operación, consumo de modelos y mensajes, y el tiempo de tu equipo.</p>
+<section class="sec" id="paises" aria-labelledby="pais-h">
+  <div class="wrap">
+    <h2 id="pais-h" class="h-lg max-w-3xl">Cada país tiene su urgencia</h2>
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">${paises}</div>
+    <p class="mt-5 text-slate2">También: <a class="underline font-semibold hover:text-brand" href="/paises#ecuador">Ecuador</a>, <a class="underline font-semibold hover:text-brand" href="/paises#costa-rica">Costa Rica</a> y <a class="underline font-semibold hover:text-brand" href="/paises#panama">Panamá</a>.</p>
+  </div>
+</section>
+
+<section class="bg-sun text-ink sec !py-12" aria-labelledby="fin-h">
+  <div class="wrap grid md:grid-cols-[1fr_auto] gap-6 items-center">
+    <div><h2 id="fin-h" class="h-lg">Hasta 60% cofinanciado.</h2><p class="mt-3 text-lg font-medium max-w-xl">CORFO PATI para grupos de pymes y franquicia SENCE para capacitación con relator en vivo.</p></div>
+    <a class="btn bg-ink text-white hover:bg-ink2" href="/financiamiento" data-track="fin_click">Ver instrumentos y topes</a>
+  </div>
+</section>
+
+<section class="bg-mist sec" aria-labelledby="herr-h">
+  <div class="wrap">
+    <h2 id="herr-h" class="h-lg max-w-3xl">Herramientas gratis</h2>
+    <div class="mt-8 grid md:grid-cols-3 gap-4">
+      <a href="/herramientas/test-piloto-ia" data-track="tool_click" data-loc="home-test" class="paso"><h3 class="text-xl">¿Por qué falló tu piloto?</h3><p class="mt-2">4 preguntas, 2 minutos.</p><span class="pill">Hacer el test</span></a>
+      <a href="/herramientas/calculadora-costo-manual" data-track="tool_click" data-loc="home-manual" class="paso"><h3 class="text-xl">¿Cuánto cuesta esa tarea manual?</h3><p class="mt-2">Calcula el gasto mensual.</p><span class="pill">Calcular</span></a>
+      <a href="/guias/ley-datos-personales-ia-chile" data-track="tool_click" data-loc="home-guia-ley" class="paso"><h3 class="text-xl">Ley 21.719 y tu IA</h3><p class="mt-2">Qué hacer antes del 15 de octubre de 2027.</p><span class="pill">Leer la guía</span></a>
     </div>
   </div>
 </section>
 
 <section class="sec" id="faq" aria-labelledby="faq-h">
-  <div class="wrap grid lg:grid-cols-[.8fr_1.2fr] gap-8 lg:gap-16">
-    <div><h2 id="faq-h" class="h-lg">Preguntas frecuentes</h2><p class="mt-4 text-slate2">Respuestas directas, con precios y fechas. ¿Falta algo? Escríbenos por WhatsApp.</p></div>
-    <div>${faqHTML(HOME_FAQS, true)}</div>
+  <div class="wrap grid lg:grid-cols-[.7fr_1.3fr] gap-8 lg:gap-16">
+    <div><h2 id="faq-h" class="h-lg">Preguntas frecuentes</h2></div>
+    <div>${faqHTML(HOME_FAQS, false)}</div>
   </div>
 </section>
 

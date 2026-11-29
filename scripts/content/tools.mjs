@@ -27,7 +27,7 @@ export function waCalcHTML(compact = false) {
     <p class="font-display font-extrabold text-3xl md:text-4xl" id="w-hoy">–</p>
     <div class="grid grid-cols-2 gap-4 mt-4 text-sm">
       <div><p class="text-slate-300">Con respuestas consolidadas (2,5 mensajes por consulta)</p><p class="font-display font-bold text-xl" id="w-nuevo">–</p></div>
-      <div><p class="text-slate-300">Ahorro anual posible</p><p class="font-display font-bold text-xl text-[#ff8a8a]" id="w-ahorro">–</p></div>
+      <div><p class="text-slate-300">Ahorro anual posible</p><p class="font-display font-bold text-xl text-signal" id="w-ahorro">–</p></div>
     </div>
     <p class="mt-3 text-sm text-slate-300" id="w-pct"></p>
   </div>
@@ -47,7 +47,7 @@ export function manualCalcHTML() {
     <p class="font-display font-extrabold text-3xl md:text-4xl" id="c-mensual">–</p>
     <div class="grid grid-cols-2 gap-4 mt-4 text-sm">
       <div><p class="text-slate-300">Ahorro mensual en el escenario</p><p class="font-display font-bold text-xl" id="c-ahorro">–</p></div>
-      <div><p class="text-slate-300">Ahorro anual en el escenario</p><p class="font-display font-bold text-xl text-[#ff8a8a]" id="c-anual">–</p></div>
+      <div><p class="text-slate-300">Ahorro anual en el escenario</p><p class="font-display font-bold text-xl text-signal" id="c-anual">–</p></div>
     </div>
   </div>
   <p class="text-xs text-slate2">El costo sale de tus datos; el ahorro es un escenario que tú ajustas, no una promesa. Para medirlo de verdad fijamos una línea base en el diagnóstico.</p>
@@ -55,8 +55,8 @@ export function manualCalcHTML() {
 </div>`;
 }
 
-const radio = (name, label, score) => `<label class="flex items-start gap-3 p-3.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-brand has-[:checked]:bg-red-50 min-h-[52px]">
-  <input type="radio" name="${name}" required data-s='${JSON.stringify(score)}' class="mt-1 w-5 h-5 shrink-0 accent-[#cc0000]"><span>${label}</span></label>`;
+const radio = (name, label, score) => `<label class="flex items-start gap-3 p-3.5 rounded-lg border border-slate-300 bg-white cursor-pointer has-[:checked]:border-brand has-[:checked]:bg-orange-50 min-h-[52px]">
+  <input type="radio" name="${name}" required data-s='${JSON.stringify(score)}' class="mt-1 w-5 h-5 shrink-0 accent-[#D8300F]"><span>${label}</span></label>`;
 
 export function testHTML() {
   return `<form id="pilotTest" class="grid gap-7" novalidate>

@@ -74,7 +74,7 @@
         '</div>' +
         f('detalle', '¿Qué proceso te consume más tiempo? <span class="font-normal text-slate2">(opcional)</span>', '<textarea id="ID" name="detalle" rows="2" maxlength="500" placeholder="Ej: respondemos 80 consultas diarias por WhatsApp a mano" class="fld"></textarea>') +
         '<input type="text" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px] w-0 h-0 opacity-0">' +
-        '<label class="flex items-start gap-2.5 text-xs text-slate2 leading-snug"><input type="checkbox" name="consent" required class="mt-0.5 w-5 h-5 shrink-0 accent-[#cc0000]"><span>Acepto que Strata Factory use mis datos solo para responder mi solicitud. <a href="/privacidad" target="_blank" rel="noopener" class="underline">Política de privacidad</a></span></label>' +
+        '<label class="flex items-start gap-2.5 text-xs text-slate2 leading-snug"><input type="checkbox" name="consent" required class="mt-0.5 w-5 h-5 shrink-0 accent-[#D8300F]"><span>Acepto que Strata Factory use mis datos solo para responder mi solicitud. <a href="/privacidad" target="_blank" rel="noopener" class="underline">Política de privacidad</a></span></label>' +
         '<p class="lead-err text-sm text-red-700 font-semibold hidden" role="alert"></p>' +
         '<button type="submit" class="btn-wa w-full">' + WA_ICON + '<span>Continuar a WhatsApp</span></button>' +
       '</form>' +
@@ -215,7 +215,7 @@
       var rate = parseFloat(g('w-pais').value) || 0;
       var conv = parseFloat(g('w-conv').value) || 0;
       var msgs = parseFloat(g('w-msgs').value) || 0;
-      var util = g('w-util') ? Math.max(0, parseFloat(g('w-util').value) || 0) : Math.round(conv * 0.67);
+      var util = g('w-util') ? Math.max(0, parseFloat(g('w-util').value) || 0) : Math.round(conv * 2 / 3);
       var bill = function (m) { return (Math.max(0, conv * m - 1000) + util) * rate * 12; };
       var hoy = bill(msgs), nuevo = bill(Math.min(msgs, 2.5)), ahorro = Math.max(0, hoy - nuevo);
       g('w-conv-v').textContent = conv.toLocaleString('es-CL');
@@ -296,6 +296,21 @@
       if (fl) fl.classList.toggle('!hidden', on);
     }, { threshold: 0.15 }).observe(contact);
   }
+
+  /* ---------- Animaciones que se activan al entrar en pantalla ---------- */
+  var rv = document.querySelectorAll('[data-reveal]');
+  if (rv.length && 'IntersectionObserver' in window) {
+    var ro = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in-view'); ro.unobserve(x.target); } }); }, { threshold: 0.25 });
+    rv.forEach(function (n) { ro.observe(n); });
+  } else { rv.forEach(function (n) { n.classList.add('in-view'); }); }
+
+  /* ---------- Abrir el acordeón que corresponde al # de la dirección ---------- */
+  function openHash() {
+    var id = location.hash.slice(1); if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, 30); }
+  }
+  openHash(); window.addEventListener('hashchange', openHash);
 
   /* ---------- Menú (móvil y tablet) ---------- */
   var menuBtn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
