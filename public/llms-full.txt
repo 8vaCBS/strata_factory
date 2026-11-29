@@ -1,0 +1,652 @@
+# Strata Factory · contenido completo
+
+Actualizado el 29 de noviembre de 2026. Fuente: https://www.stratafactory.cl
+
+---
+
+## Preguntas frecuentes
+
+**¿Qué es Strata Factory?**
+Strata Factory es una firma chilena de ingeniería de IA operativa, contexto empresarial y gobernanza medible para el mid-market y las PyMEs de Latinoamérica, con base en Santiago. Lleva pilotos de IA a producción, conecta la IA al ERP, cumple la normativa de datos y controla costos de modelos y WhatsApp.
+
+**¿En qué se diferencia de una agencia de chatbots?**
+Un chatbot de WhatsApp ya es un commodity. Strata Factory se enfoca en lo que bloquea el retorno: línea base medible, datos y contexto sobre tu ERP, gobernanza de Shadow AI, control de costos y operación continua.
+
+**¿Mi piloto de IA no dio resultados, se puede rescatar?**
+Sí. El Sprint 2A lleva pilotos estancados a producción en 3 a 4 semanas separando reglas deterministas del razonamiento del modelo, con revisión humana y evaluación continua.
+
+**¿Con qué ERPs y sistemas se integran?**
+Defontana, Softland, Bsale, Random, SAP Business One, Odoo, Siigo, Alegra y CONTPAQi, además de Shopify, MercadoLibre, WhatsApp Business API y facturación electrónica (SII, CFDI 4.0, DIAN, SUNAT y SRI). La apertura de API se valida en el diagnóstico.
+
+**¿Cuánto cuesta trabajar con Strata Factory?**
+Trabajamos con alcance, plazo y valor cerrados por escrito; el monto depende de tu operación y se define después del diagnóstico. La conversación inicial de 15 minutos no tiene costo, y el diagnóstico completo se descuenta si implementas.
+
+**¿Qué pasó con la tarifa de WhatsApp Business API?**
+Desde el 1 de octubre de 2026 Meta cobra por mensaje entregado (USD 0,02 en Chile, USD 0,03 en Perú) y limita las respuestas gratuitas a 1.000 por mes. Los bots con muchas burbujas por consulta se encarecieron. Hay una calculadora en este sitio.
+
+**¿Esto cumple la Ley 21.719?**
+Strata Factory implementa técnicamente los controles (inventario de IA, filtros de PII, flujos ARCO y bitácoras) que tu asesor legal define. No ofrece asesoría jurídica. La ley entra en plena vigencia el 15 de octubre de 2027.
+
+**¿Trabajan fuera de Chile?**
+Sí, de forma remota en Chile, Perú, Colombia, México, Ecuador, Costa Rica y Panamá, con facturación desde Chile.
+
+**¿Cuánto tarda un proyecto?**
+El diagnóstico toma de 7 a 10 días hábiles y los sprints de 2 a 6 semanas, con criterios de aceptación escritos.
+
+---
+
+## Diagnóstico de ROI y línea base (L1)
+https://www.stratafactory.cl/servicios/diagnostico-roi-ia
+
+El diagnóstico de Strata Factory es un producto de 7 a 10 días hábiles que mide tu línea base (horas, errores, tiempos de respuesta y costo mensual), audita pilotos fallidos y uso de Shadow AI, valida la factibilidad técnica de tu ERP y entrega un caso de negocio a 90 días con presupuesto cerrado. Si implementas dentro de los 60 a 90 días siguientes, se descuenta completo.
+
+Síntomas:
+- Invertiste en IA y nadie puede decir cuánto retorno dio
+- Tu directorio o CFO pide un caso de negocio antes de aprobar presupuesto
+- Tienes varios pilotos abiertos y ninguno en producción
+- No sabes si tu ERP o tus datos están listos para IA
+
+Entregables:
+- Línea base auditada: Horas, errores, tiempos de respuesta y costo mensual actual medidos sobre tu operación real.
+- Inventario de pilotos y Shadow AI: Qué se probó, qué falló, qué herramientas usa tu equipo por fuera y qué norma local toca.
+- Factibilidad ERP/API: Auditoría de conectividad y limpieza mínima sobre 50 registros reales antes de tocar IA.
+- Caso de negocio a 90 días: Presupuesto cerrado, costos variables de inferencia y mensajería, y fórmula de ROI transparente.
+
+Cifras:
+- 7–10: días hábiles hasta el caso de negocio (Alcance y plazo cerrados)
+- 4: entregables que conservas siempre (Aunque decidas no continuar)
+- 61%: de decisores en Brasil, México, Colombia, Chile y R. Dominicana no logra convertir IA en valor medible (ManageEngine, jul 2026)
+- 46%: de líderes en México y 47% en Colombia no tiene un método confiable para medir ROI (AWS / Strand Partners, 2026)
+
+**¿El diagnóstico es gratis?**
+La conversación inicial de 15 minutos no tiene costo. El diagnóstico completo es un servicio de alcance y valor cerrados que se descuenta íntegramente si contratas una implementación en los 60 a 90 días siguientes.
+
+**¿Qué pasa si no quiero continuar después?**
+Los cuatro documentos son tuyos: línea base, inventario de riesgos, auditoría técnica y caso de negocio. Puedes ejecutarlos con otro proveedor o con tu equipo.
+
+**¿Sirve si todavía no tengo ningún piloto?**
+Sí. Es el mejor momento: medimos el proceso antes de construir, que es lo que permite demostrar retorno después.
+
+**¿Cuánto tarda?**
+Entre 7 y 10 días hábiles desde que tenemos acceso a la información del proceso.
+
+---
+
+## Rescate de pilotos a producción (2A)
+https://www.stratafactory.cl/servicios/rescate-pilotos-ia
+
+El rescate de pilotos de Strata Factory interviene chatbots erráticos o automatizaciones estancadas en 3 a 4 semanas: separa la lógica determinista (cálculos, reglas tributarias, validaciones) del razonamiento del modelo, agrega puntos de revisión humana para excepciones y deja una suite de evaluación de 20 a 50 casos reales de fallo.
+
+Síntomas:
+- El bot inventa precios, plazos o políticas
+- Funciona en la demo y falla con datos reales
+- Nadie sabe cuánto ahorra ni cuánto cuesta cada respuesta
+- Pagas licencias que tu equipo no usa
+
+Entregables:
+- Lógica determinista aparte: Cálculos, reglas y validaciones salen del modelo y pasan a código verificable.
+- Humano en las excepciones: El modelo razona solo en pasos variables; una persona valida lo que no es rutina.
+- Suite de evaluación: 20 a 50 casos reales de fallo que se ejecutan en cada cambio para evitar regresiones.
+- Puesta en producción: Monitoreo, límites de costo y traspaso documentado a tu equipo o a operación administrada.
+
+Cifras:
+- 83%: de las empresas de LATAM sigue en fases iniciales de IA (EY, jul 2026 · 1.988 directivos, 18 países)
+- 3%: de las empresas se considera preparada para escalar IA agéntica (SAP Latinoamérica, 2026)
+- +40%: de los proyectos de IA agéntica será cancelado antes de fines de 2027 (Gartner (proyección))
+- 3–4: semanas para llevar un piloto a producción (Sprint de alcance cerrado)
+
+**¿Qué tipos de piloto pueden rescatarse?**
+Chatbots de WhatsApp, agentes de atención, automatizaciones de cobranza, extracción de documentos y asistentes internos que ya existen pero no funcionan de forma confiable.
+
+**¿Hay que empezar de cero?**
+Normalmente no. Reutilizamos lo que sirve (integraciones, prompts, datos) y rehacemos lo que genera el fallo.
+
+**¿Por qué fallan los pilotos?**
+Por cuatro causas repetidas: datos sin contexto, razonamiento del modelo donde hacía falta una regla, nadie responsable de las excepciones y falta de línea base para medir.
+
+---
+
+## Capa de contexto ERP + MCP (2B)
+https://www.stratafactory.cl/servicios/contexto-erp-mcp
+
+La capa de contexto de Strata Factory conecta ERPs locales (Defontana, Bsale, Softland, SAP Business One, Odoo, Siigo, Alegra, CONTPAQi) y facturación electrónica (SII, CFDI 4.0, DIAN, SUNAT, SRI) mediante APIs oficiales o servidores MCP con usuario técnico de privilegio mínimo y registro completo, tras depurar el subconjunto crítico de datos maestros.
+
+Síntomas:
+- Tu IA responde con precios o stock desactualizados
+- Tus vendedores cierran pedidos por WhatsApp personal, fuera del ERP
+- Quieres IA pero no vas a cambiar de ERP
+- Tu equipo digita facturas, guías y órdenes a mano
+
+Entregables:
+- Conectores oficiales: API oficial o servidor MCP por sistema, con credenciales de privilegio mínimo.
+- Facturación electrónica: Lectura y validación de DTE, CFDI 4.0, DIAN, SUNAT o SRI según tu país.
+- Datos maestros depurados: Limpieza del subconjunto crítico: clientes, productos, precios y stock.
+- Registro completo: Cada consulta y cada escritura queda trazada: quién, qué, cuándo y con qué resultado.
+
+Cifras:
+- 73%: de las organizaciones reporta problemas de calidad o disponibilidad de datos (SAP Multi-Country LatAm)
+- 79%: sufrió resultados deficientes que causaron reprocesos o retrasos (SAP Multi-Country LatAm)
+- 30–50%: del tiempo de ingeniería de una integración ERP se va en limpiar datos (Experiencia de proyectos regionales)
+- 0: migraciones de software necesarias (Trabajamos sobre tu stack)
+
+**¿Con qué ERPs trabajan?**
+Defontana, Bsale, Softland, Random, SAP Business One, Odoo, Siigo, Alegra y CONTPAQi, además de Shopify, MercadoLibre y WhatsApp Business API. La apertura de API de cada sistema se valida en el diagnóstico.
+
+**¿Qué es MCP?**
+Model Context Protocol: un estándar para que un modelo de IA consulte sistemas externos de forma controlada. Lo usamos con un usuario técnico de permisos mínimos para que la IA solo vea y haga lo autorizado.
+
+**¿Puede la IA escribir en mi ERP?**
+Solo con reglas deterministas para los cálculos y con una bandeja de excepciones revisada por una persona antes de registrar lo dudoso.
+
+---
+
+## Blindaje Shadow AI y cumplimiento (2C)
+https://www.stratafactory.cl/servicios/cumplimiento-shadow-ai
+
+El blindaje de Strata Factory convierte la política en arquitectura: despliega un entorno corporativo de IA con cláusulas de no-entrenamiento, filtros que anonimizan datos personales antes de llamar a modelos externos, flujos automáticos para solicitudes ARCO, bitácoras auditables de decisiones automatizadas con revisión humana y una matriz de controles alineada a ISO/IEC 42001. No reemplaza a tu asesor legal: operativiza lo que él define.
+
+Síntomas:
+- Tu equipo pega datos de clientes en ChatGPT personal
+- No existe un inventario de agentes y automatizaciones con IA
+- Un mandante o auditor exige gobernanza de IA
+- Tu política de privacidad es un PDF que ningún sistema respeta
+
+Entregables:
+- Entorno de IA corporativo: Cláusulas de no-entrenamiento y opción de modelos locales o nube híbrida para datos sensibles.
+- Filtros de PII: RUT, cédulas y tarjetas se enmascaran antes de salir hacia un modelo externo.
+- Flujos ARCO automáticos: Acceso, rectificación, cancelación y oposición con los plazos de cada país.
+- Bitácora de decisiones: Registro auditable de decisiones automatizadas con revisión humana y matriz ISO/IEC 42001.
+
+Cifras:
+- 43%: de los incidentes de seguridad ya se vincula a Shadow AI, el doble que un año antes (IBM / Ponemon, Cost of a Data Breach 2026)
+- 92%: de las empresas atacadas en sus modelos de IA carecía de controles de acceso adecuados (IBM / Ponemon, 2026)
+- 82%: de los trabajadores en Colombia usa herramientas personales de IA; solo 18% de las empresas tiene estrategia integral (EY / AWS-Strand, 2026)
+- 20.000: UTM: multa máxima bajo la Ley 21.719 en Chile (vigencia plena: 15 de octubre de 2027) (Ley 21.719 / 21.855)
+
+**¿Esto es asesoría legal?**
+No. Implementamos técnicamente los controles que tu abogado o delegado de protección de datos define. La interpretación jurídica sigue siendo de tu asesor.
+
+**¿Qué normas cubren?**
+Ley 21.719/21.855 (Chile), Ley 31814 y D.S. 115-2025-PCM (Perú), Ley 1581 y Circular 002/2024 de la SIC (Colombia), LFPDPPP (México), LOPDP (Ecuador) y Ley 81/2019 (Panamá).
+
+**¿Qué plazos hay para responder derechos ARCO?**
+En Chile, 30 días corridos; en Panamá, de 5 a 10 días hábiles. Los flujos se configuran con el plazo de cada jurisdicción.
+
+---
+
+## AI FinOps y WhatsApp API (2D)
+https://www.stratafactory.cl/servicios/ai-finops-whatsapp
+
+Desde el 1 de octubre de 2026, Meta limita las respuestas de servicio gratuitas a 1.000 por mes y número, cobra los mensajes entregados (USD 0,02 en Chile, USD 0,03 en Perú) y tarifica su Meta Business Agent. El Sprint 2D de Strata Factory audita tu gasto en modelos, infraestructura y mensajería, y en 2 a 3 semanas implementa consolidación conversacional, routing de modelos, caché y límites de tokens.
+
+Síntomas:
+- Tu bot envía 6 a 8 burbujas por consulta
+- La factura de Meta de noviembre te sorprendió
+- No sabes cuánto cuesta cada conversación resuelta
+- Tu gasto en tokens crece más rápido que tus ventas
+
+Entregables:
+- Auditoría de gasto: Costo por conversación resuelta, por documento procesado y por canal.
+- Consolidación conversacional: Menos burbujas por consulta, sin perder calidad de respuesta.
+- Routing en cascada + caché: El modelo barato resuelve lo simple; prompt caching y caché semántico evitan repetir cálculo.
+- Batch y límites: Procesos no urgentes en lotes con descuento y topes de tokens por flujo.
+
+Cifras:
+- −61%: de mensajes facturables al pasar de 7 a 2,5 burbujas por conversación (Modelo ilustrativo, tarifas Meta oct 2026)
+- 47–85%: de reducción combinada de costo de inferencia en cargas elegibles (Routing + caché + batch, 2026)
+- 10–20: llamadas a modelo puede disparar un flujo agéntico por tarea (State of FinOps 2026)
+- 98%: de los equipos FinOps ya gestiona gasto de IA (63% en 2025) (FinOps Foundation, 2026)
+
+**¿Cuánto cobra Meta por mensaje en 2026?**
+Depende del país: USD 0,03 en Perú, USD 0,026 en Argentina, USD 0,02 en Chile, USD 0,0085 en México y USD 0,0008 en Colombia, entre otros. Está la tabla completa en nuestra guía de tarifas.
+
+**¿Me conviene el Meta Business Agent?**
+Se tarifica a USD 2,00 por millón de tokens, unos USD 0,04–0,05 por mensaje entregado y sin cupo gratuito. Un agente propio y optimizado sobre la API oficial suele resultar más económico.
+
+**¿En Colombia también conviene?**
+La tarifa es baja allá, así que el gancho suele ser otro: rescatar pilotos sin retorno y cumplir la Circular 002 de la SIC.
+
+---
+
+## Operación agéntica administrada (L3)
+https://www.stratafactory.cl/servicios/operacion-agentica
+
+La operación administrada de Strata Factory mantiene tus agentes de IA funcionando después de la entrega: monitoreo continuo, alertas de presupuesto, recalibración mensual de evaluaciones, parches cuando cambian las APIs de tu ERP o CRM y un reporte ejecutivo mensual del costo por resultado de negocio (ticket resuelto, factura conciliada, pedido procesado).
+
+Síntomas:
+- Tu automatización funcionó tres meses y luego empezó a fallar
+- Cambió una API de tu ERP y nadie se enteró
+- No tienes quién vigile el gasto de modelos y mensajería
+- Quieres IA en producción sin armar un equipo interno
+
+Entregables:
+- Monitoreo continuo: Disponibilidad, calidad de respuesta y deriva del modelo (drift) bajo vigilancia.
+- Alertas de presupuesto: Aviso temprano al superar 110%–120% de la línea base de costo.
+- Evals recalibradas: Cada mes se actualizan los casos de prueba con fallos reales.
+- Reporte de costo por resultado: Un número que entiende tu CFO: cuánto cuesta cada ticket, factura o pedido resuelto.
+
+Cifras:
+- 110%: de la línea base de costo dispara alerta de presupuesto (Umbral configurable)
+- 1: reporte mensual de costo por resultado de negocio (Para gerencia y finanzas)
+- 40%: de los proyectos de IA agéntica podría cancelarse por costos y controles insuficientes (Gartner (proyección))
+- <2%: churn mensual objetivo: la operación es el producto (Referencia del sector)
+
+**¿Qué incluye el alcance?**
+Se define por escrito: qué agentes, qué flujos, niveles de servicio y topes. Los costos de modelos y de mensajería de Meta se trasladan al costo, transparentes.
+
+**¿Puedo operar yo mismo después del Sprint?**
+Sí. El traspaso documentado permite que tu equipo opere. La operación administrada es opcional.
+
+---
+
+## Habilitación y adopción de equipos (L4)
+https://www.stratafactory.cl/servicios/habilitacion-equipos-ia
+
+La habilitación de Strata Factory son talleres prácticos de 12 a 24 horas por área (Finanzas, Comercial B2B, Operaciones y Gerencia) ejecutados sobre los flujos y datos reales de tu empresa, con relator en vivo y evaluación de aprendizaje. En Chile se ejecuta mediante alianza con un OTEC acreditado, pensada para la Franquicia Tributaria SENCE reformada por la Ley 21.850, vigente desde el 1 de enero de 2027.
+
+Síntomas:
+- Compraste IA y tu equipo sigue haciendo todo a mano
+- Tus trabajadores usan herramientas personales con datos de la empresa
+- Quieres capacitar y financiar parte con SENCE u otro programa
+- El tiempo ahorrado se llena con más tareas, no con valor
+
+Entregables:
+- Taller por área: Finanzas, Comercial B2B, Operaciones y Gerencia, cada uno con sus propios casos.
+- Sobre tus datos reales: Se trabaja con tus procesos y documentos, no con ejemplos de manual.
+- Relator y evaluación: Interacción pedagógica real y evaluación verificable de lo aprendido.
+- Política de uso: Reglas claras de qué se puede hacer con IA y con qué datos.
+
+Cifras:
+- 89% vs 65%: ROI reportado por equipos muy preparados frente al resto (Estudios ejecutivos 2026)
+- 20%: de los colaboradores se siente co-creador del cambio con IA (Estudios ejecutivos 2026)
+- 0,7%: de la planilla es el nuevo tope anual de la Franquicia SENCE desde 2027 (Ley 21.850)
+- 12–24 h: por área funcional con relator en vivo (Formato del programa)
+
+**¿Se puede usar la Franquicia SENCE?**
+La Ley 21.850 (vigente desde el 1 de enero de 2027) excluye la autoinstrucción sin relator y favorece programas aplicados con evaluación. Diseñamos el programa para ese criterio y lo ejecutamos con un OTEC acreditado; la elegibilidad final depende de tu empresa y del OTEC.
+
+**¿Sirve fuera de Chile?**
+Sí, el formato aplicado funciona en cualquier país. El cofinanciamiento varía: ProInnóvate en Perú, Fábricas de Productividad en Colombia, PROCOMER en Costa Rica.
+
+---
+
+## Productos Strata (L5)
+https://www.stratafactory.cl/servicios/productos-strata
+
+Los Productos Strata empaquetan los casos que ya validamos en terreno: Strata Postventa y Garantías (inmobiliarias y constructoras), Strata Concilia DTE y Bancos (distribución, comercio y contabilidad) y Strata WA-FinOps con Governance Proxy (transversal). Se contratan por empresa, con usuarios ilimitados y puesta en marcha asistida.
+
+Síntomas:
+- Quieres resultados sin un proyecto a medida
+- Tu proceso es parecido al de otras empresas de tu rubro
+- Prefieres un producto operado a construir desde cero
+- Quieres sumarte a la lista de espera de las próximas betas
+
+Entregables:
+- Strata Postventa y Garantías: Recepción fotográfica por WhatsApp, clasificación por especialidad, asignación a contratistas con plazo y acta digital firmada. Caso validado: −60% en tiempo de resolución.
+- Strata Concilia DTE y Bancos: Cruce de órdenes de compra, guías de despacho, facturas electrónicas y cartolas, con bandeja de excepciones. Pensado para los nuevos datos de transporte en DTE (SII, 1 de mayo de 2027). Beta 2027.
+- Strata WA-FinOps y Governance Proxy: Capa ligera entre WhatsApp Business API, modelos y CRM/ERP: consolida respuestas, enmascara datos personales y genera el registro auditable. Beta 2027.
+
+Cifras:
+- −60%: en el tiempo medio de resolución de garantías (caso propio) (Inmobiliaria en Chile)
+- 100%: de trazabilidad documental y legal de cada observación (Caso propio)
+- ∞: usuarios por empresa en cada producto (Contrato por empresa)
+- 2027: beta de Concilia DTE y WA-FinOps (Únete a la lista de espera)
+
+**¿Qué productos están disponibles hoy?**
+Strata Postventa y Garantías está validado en terreno. Concilia DTE y WA-FinOps estarán en beta durante 2027; puedes pedir acceso anticipado.
+
+**¿Se pueden personalizar?**
+Se configuran sobre tus sistemas y reglas. Si necesitas algo más a medida, se hace como Sprint.
+
+---
+
+## Caso: Inmobiliaria y construcción
+https://www.stratafactory.cl/casos/inmobiliaria
+
+Un asistente de IA en WhatsApp recibe las observaciones del propietario con foto, las clasifica por especialidad, asigna al contratista con un plazo definido y cierra con un acta digital firmada. Todo queda registrado y auditable. En el caso documentado de Strata Factory, el tiempo medio de resolución de reparaciones en garantía bajó 60%.
+
+Evidencia:
+- −60%: en el tiempo medio de resolución de reparaciones en garantía (Caso propio Strata Factory)
+- 100%: de trazabilidad documental y legal (Caso propio Strata Factory)
+- 66%: de los proveedores mineros en Chile sigue en exploración o piloto de IA (Estudio ITD-IA Alta Ley 2026)
+- 8/10: proveedores mineros sin gobernanza de IA, brecha que aparece en licitaciones (Estudio ITD-IA Alta Ley 2026)
+
+**¿Qué sistemas se integran?**
+WhatsApp para el propietario y el sistema o planilla donde hoy gestionas garantías. Se confirma en el diagnóstico.
+
+**¿Cómo se respalda legalmente el cierre?**
+Cada observación queda con fotos, fecha, responsable y firma digital de conformidad en un registro consultable.
+
+---
+
+## Caso: E-commerce y retail
+https://www.stratafactory.cl/casos/ecommerce
+
+Se evitan las ventas sin stock conectando por API tus canales de venta, tu ERP y tus operadores logísticos: cada venta descuenta inventario en todos los canales, un modelo alerta el reabastecimiento y un agente de WhatsApp informa el estado de cada despacho con mensajes consolidados para no inflar la factura de Meta.
+
+Evidencia:
+- +5–15%: de ingresos con motores de recomendación bien implementados (Estimación McKinsey, citada en análisis regional)
+- −61%: de mensajes de servicio de WhatsApp con agente consolidado (Modelo tarifario Meta, oct 2026)
+- 6–8: burbujas por consulta envían los bots verbosos y encarecen la factura (Reportes de noviembre 2026)
+- 24/7: consulta de despachos sin sumar personas al equipo (Agente conectado a operadores con API)
+
+**¿Con qué plataformas se integra?**
+Shopify, MercadoLibre, ERPs y operadores como Chilexpress, Starken o Blue Express, en la medida en que tengan API. Lo validamos en el diagnóstico.
+
+**¿Reemplaza a mi equipo de soporte?**
+No. El agente resuelve las consultas de estado y deriva a una persona los casos que requieren criterio.
+
+---
+
+## Caso: Salud y servicios
+https://www.stratafactory.cl/casos/salud
+
+Un agente de IA en WhatsApp agenda citas, confirma asistencia y ofrece cupos cancelados a la lista de espera, mientras el sistema registra las atenciones efectivas y emite la liquidación mensual de honorarios por profesional, con consentimiento trazable para el tratamiento de datos de salud.
+
+Evidencia:
+- 70%: de las consultas resueltas automáticamente y +15% de satisfacción (Caso de proveedor regional, 2026)
+- 0: planillas de comisiones: liquidación conectada al ERP (Caso propio Strata Factory)
+- ↓: inasistencias con recordatorios interactivos y reprogramación (Caso propio Strata Factory)
+- 100%: de consentimientos con registro trazable (Privacidad por diseño)
+
+**¿Funciona con mi software de agenda?**
+Se conecta a calendarios, CRM o software médico que tengan API o integración. Lo confirmamos en el diagnóstico.
+
+**¿Cómo se calculan las comisiones?**
+Con las reglas que ya usas (por atención, por procedimiento o porcentaje). Quedan configuradas y documentadas.
+
+---
+
+## Caso: Logística y comex
+https://www.stratafactory.cl/casos/logistica
+
+Strata Factory automatiza la extracción de guías, remitos y facturas, valida los nuevos campos de transporte exigidos en el DTE por la Resolución 144 del SII (desde el 1 de mayo de 2027) y ofrece un agente de WhatsApp de trazabilidad conectado al TMS o ERP.
+
+Evidencia:
+- 10×: más rápido el procesamiento con 95% de precisión (>200 docs/día) (Caso de proveedor regional, 2026)
+- −15%: en lead time en un programa colombiano de productividad (ENCUBEx)
+- 1 may: 2027: obligatoriedad de datos de transporte en DTE (Res. 144 SII)
+- USD 3.500: de ahorro neto mensual en ese caso regional (Caso de proveedor regional, 2026)
+
+**¿Qué cambia el 1 de mayo de 2027?**
+La Resolución 144 del SII exige datos de transporte en los documentos tributarios electrónicos. Conviene validar tus flujos antes de esa fecha.
+
+**¿Se integra con mi TMS?**
+Con los que tengan API. Lo validamos en el diagnóstico.
+
+---
+
+## Caso: Distribución B2B
+https://www.stratafactory.cl/casos/distribucion
+
+El agente de pedidos de Strata Factory captura pedidos y audios por WhatsApp API, los valida contra stock y precios del ERP (Defontana, Softland, SAP Business One, Siigo, CONTPAQi) y suma reposición predictiva, para que ninguna venta B2B quede fuera del sistema.
+
+Evidencia:
+- −30%: de sobre-stock y −45% de quiebres (>500 SKU) (Caso de proveedor regional, 2026)
+- USD 4.200: de ahorro neto mensual; ROI de 600% en 3 meses (Caso de proveedor regional, 2026)
+- +15–25%: en tasa de reuniones por seguimiento automatizado (Estimación de agencia B2B)
+- 0: pedidos fuera del ERP: todo queda registrado (Diseño del flujo)
+
+**¿Qué ERPs soportan?**
+Defontana, Softland, SAP Business One, Siigo y CONTPAQi, entre otros, según su apertura de API.
+
+**¿Pueden los vendedores seguir usando WhatsApp?**
+Sí. El cliente sigue escribiendo por WhatsApp; cambia que el pedido entra a un canal gobernado.
+
+---
+
+## Caso: Finanzas y cobranza
+https://www.stratafactory.cl/casos/finanzas
+
+Strata Factory automatiza el cruce entre cartolas bancarias y ERP con una bandeja de excepciones humanas, ejecuta cobranza escalonada multicanal y deja bitácora auditable de las decisiones automatizadas, exigible en scoring y crédito por explicabilidad y revisión humana.
+
+Evidencia:
+- −44%: en costos operativos en fintech que integran IA (66% del sector en Chile) (Reporte sectorial fintech Chile 2026)
+- −75%: de tiempo en papeleo financiero (Benchmarks de fabricantes de ERP)
+- 540+: fintech en Chile presionadas por rentabilidad y Open Finance (Reporte sectorial 2026)
+- 100%: de decisiones automatizadas con bitácora (Diseño del flujo)
+
+**¿Se conecta con mi banco?**
+Por API, webhook o archivos de cartola, según lo que ofrezca tu banco.
+
+**¿La IA decide créditos?**
+No sin revisión humana. Registramos explicabilidad y revisión de cada decisión automatizada.
+
+---
+
+## IA para empresas en Chile
+https://www.stratafactory.cl/chile
+
+Strata Factory es una firma constituida en Santiago, con facturación local y responsabilidad bajo la Ley 21.719. Para empresas chilenas combinamos cumplimiento técnico de IA, reducción del costo de WhatsApp API (USD 0,02 por mensaje), integración con Defontana, Softland, Bsale y SAP B1, talleres para la Franquicia SENCE y consorcios CORFO.
+
+Cifras:
+- 15 oct 2027: vigencia plena de la Ley 21.719 / 21.855: multas hasta 20.000 UTM
+- USD 0,02: por mensaje WhatsApp entregado en Chile ($17,66 CLP)
+- 71,4: puntos en el ILIA 2026: Chile lidera Latinoamérica
+- 60%: de cofinanciamiento CORFO PATI para grupos de 3 o más PyMEs
+
+Cofinanciamiento: CORFO PATI: hasta 60% de cofinanciamiento con tope de $390 millones CLP para grupos de 3 o más PyMEs. CORFO Consolida y Expande: 60% micro/pequeña, 50% mediana, 40% grande. SENCE (Ley 21.850): 80% hasta 25 UTM.
+
+**¿Strata Factory es una empresa chilena?**
+Sí, está constituida en Santiago de Chile, factura localmente y responde bajo la normativa chilena, algo que hoy pesa frente a agencias constituidas en el extranjero.
+
+**¿Qué exige la Ley 21.719 a mi empresa?**
+Entra en plena vigencia el 15 de octubre de 2027, con multas de hasta 20.000 UTM y reglas sobre decisiones automatizadas (art. 8 bis). Conviene inventariar tu uso de IA y automatizar los flujos de derechos con tiempo.
+
+---
+
+## IA para empresas en Perú
+https://www.stratafactory.cl/peru
+
+Perú combina la tarifa de WhatsApp Business API más alta de Latinoamérica (USD 0,03 por mensaje) con la única ley de IA en vigor de la región (Ley 31814 y D.S. 115-2025-PCM, desde enero de 2026). Strata Factory atiende remotamente a empresas peruanas con optimización de costos de WhatsApp, cumplimiento técnico e integración con SAP Business One, Odoo y SUNAT.
+
+Cifras:
+- USD 0,03: por mensaje WhatsApp: la tarifa más alta de la región
+- Ene 2026: vigencia del reglamento de la Ley de IA (D.S. 115-2025-PCM)
+- S/ 40.000: tope de la fase de implementación de ProInnóvate Mipymes Digitales
+- 50–70%: de cofinanciamiento según ventas de la empresa
+
+Cofinanciamiento: ProInnóvate, Concurso Mipymes Digitales: hasta S/ 45.000 totales; fase 2 de implementación hasta S/ 40.000, con cofinanciamiento de 50% a 70% según ventas (empresas entre 13 y 2.300 UIT).
+
+**¿Atienden empresas en Perú?**
+Sí, de forma remota desde Santiago, con facturación de exportación de servicios.
+
+**¿Por qué importa la tarifa de WhatsApp en Perú?**
+Es la más alta de la región: USD 0,03 por mensaje entregado. Un bot que envía 7 burbujas por consulta puede costar más del doble que uno consolidado.
+
+---
+
+## IA para empresas en Colombia
+https://www.stratafactory.cl/colombia
+
+En Colombia el gancho no es ahorrar en WhatsApp (Meta cobra apenas USD 0,0008 por mensaje) sino rescatar pilotos de IA sin retorno y cumplir la Circular 002/2024 de la SIC frente a un 82% de trabajadores que ya usa IA personal. Strata Factory atiende de forma remota con integración a Siigo, Alegra, World Office y facturación DIAN.
+
+Cifras:
+- 82%: de los trabajadores usa herramientas de IA personales en su trabajo
+- 18%: de las empresas tiene una estrategia integral de IA
+- 47%: de los líderes no tiene método confiable para medir ROI
+- 60 h: de asistencia técnica cofinanciada en Fábricas de Productividad
+
+Cofinanciamiento: Fábricas de Productividad y Sostenibilidad (iNNpulsa y Cámaras de Comercio): hasta 60 horas de asistencia técnica especializada cofinanciada, con aporte de la empresa desde cerca de 30%.
+
+**¿Qué exige la Circular 002 de la SIC?**
+Establece lineamientos sobre el tratamiento de datos personales en sistemas de IA bajo la Ley 1581. Conviene inventariar el uso de IA y documentar controles.
+
+**¿Por qué no hablan de ahorro en WhatsApp para Colombia?**
+Porque la tarifa es muy baja (USD 0,0008) y el retorno está en otro lugar: pilotos que funcionen y cumplimiento.
+
+---
+
+## IA para empresas en México
+https://www.stratafactory.cl/mexico
+
+En México el 48,5% de los establecimientos grandes ya usa IA, pero el 57,3% no percibió impacto significativo en ventas por trabajador (Banxico, EMAER 2026). Strata Factory ayuda con rescate de pilotos, clínica de ROI y flujos WhatsApp–ERP con CFDI 4.0 para distribución y manufactura, con atención remota.
+
+Cifras:
+- 48,5%: de los establecimientos con más de 100 trabajadores usa alguna IA
+- 57,3%: no percibió impacto significativo en ventas por trabajador
+- 46%: de los líderes no tiene método confiable para medir ROI
+- USD 0,0085: por mensaje WhatsApp entregado
+
+Cofinanciamiento: En México el foco es retorno medible y operación; el cofinanciamiento depende de convocatorias estatales y federales vigentes que se evalúan caso a caso en el diagnóstico.
+
+**¿Atienden empresas mexicanas?**
+Sí, de forma remota desde Santiago, con facturación de exportación de servicios.
+
+**¿Se integran con CFDI 4.0?**
+Sí. Los flujos se conectan con CONTPAQi, Alegra, SAP Business One y el timbrado del SAT, con revisión humana de excepciones.
+
+---
+
+## Tarifas de WhatsApp Business API 2026: tabla por país
+https://www.stratafactory.cl/guias/tarifas-whatsapp-business-api-2026
+
+Desde el 1 de octubre de 2026, Meta limita las respuestas de servicio gratuitas a 1.000 mensajes por mes y por número, vuelve a cobrar las plantillas de utilidad dentro de la ventana de 24 horas y tarifica cada mensaje entregado: USD 0,03 en Perú, USD 0,026 en Argentina, USD 0,02 en Chile, USD 0,0113 en el resto de LATAM, USD 0,0085 en México, USD 0,0068 en Brasil y USD 0,0008 en Colombia.
+
+### Qué cambió el 1 de octubre de 2026
+- Se eliminaron las respuestas de servicio gratuitas ilimitadas: ahora son 1.000 gratuitas por mes y por número.
+- Se restableció el cobro de plantillas de utilidad dentro de la ventana de 24 horas.
+- Se aplica una tarifa por mensaje entregado que varía por país.
+- El Meta Business Agent se tarifica a USD 2,00 por millón de tokens (unos USD 0,04–0,05 por mensaje entregado), sin cupo gratuito.
+
+### Ejemplo: PyME con 3.000 conversaciones al mes
+Con un bot genérico que envía 7 mensajes por conversación se generan 21.000 mensajes de servicio: 20.000 facturables tras los 1.000 gratuitos, más 2.000 avisos de utilidad, es decir 22.000 mensajes facturables. Con un agente consolidado de 2,5 mensajes por conversación son 7.500 de servicio (6.500 facturables) más 2.000 de utilidad: 8.500 facturables, un recorte de 61,4%. En Chile eso equivale a USD 270 al mes; en Perú, cerca de USD 405 al mes.
+
+
+### Cómo reducir la factura sin perder calidad
+- Consolidar la respuesta en menos burbujas por consulta.
+- Usar routing en cascada: el modelo barato resuelve lo simple.
+- Aplicar prompt caching y caché semántico sobre prefijos estables.
+- Procesar en lote lo que no es urgente (descuento de hasta 50%).
+- Fijar topes de tokens por flujo y alertas de presupuesto al 110%–120% de la línea base.
+
+| País | USD por mensaje entregado | Observación |
+|---|---|---|
+| Perú | 0,0300 | La más alta de LATAM |
+| Argentina | 0,0260 | Segunda más alta |
+| Chile | 0,0200 | ≈ $17,66 CLP |
+| Ecuador, Uruguay, Costa Rica, Panamá y resto de LATAM | 0,0113 | Tarifa «resto de LATAM» |
+| México | 0,0085 |  |
+| Brasil | 0,0068 |  |
+| Colombia | 0,0008 | Ultra baja: el gancho no es ahorro de mensajes |
+
+**¿Cuántos mensajes gratis da WhatsApp Business API?**
+Desde octubre de 2026, 1.000 respuestas de servicio gratuitas por mes y por número.
+
+**¿Cuánto cuesta un mensaje de WhatsApp en Chile?**
+USD 0,02 por mensaje entregado, aproximadamente $17,66 CLP.
+
+**¿Cuál es el país más caro?**
+Perú, con USD 0,03 por mensaje entregado.
+
+Fuentes: Meta, tarifas de WhatsApp Business Platform, vigentes desde el 1 de octubre de 2026; Modelo ilustrativo de Strata Factory sobre el rate card oficial (3.000 conversaciones y 2.000 avisos de utilidad al mes)
+
+---
+
+## Ley 21.719 e IA: qué debe hacer tu empresa antes de octubre 2027
+https://www.stratafactory.cl/guias/ley-21719-inteligencia-artificial-empresas
+
+La Ley 21.719 de protección de datos personales de Chile (con vigencia fijada por la Ley 21.855) entra en plena vigencia el 15 de octubre de 2027, con multas de hasta 20.000 UTM y reglas sobre decisiones automatizadas (artículo 8 bis). Para empresas que usan IA, el trabajo es técnico: inventariar agentes, controlar Shadow AI, anonimizar datos personales, automatizar derechos ARCO (30 días corridos) y registrar decisiones con revisión humana. Esta guía no es asesoría legal.
+
+### Fechas que importan
+- 19 de noviembre de 2026: promulgación de la Ley 21.855, publicada el 23 de noviembre, que fija la entrada en vigencia definitiva de la Ley 21.719.
+- 15 de octubre de 2027: entrada en plena vigencia.
+- Entre junio y octubre de 2027 se espera el mayor pico de gasto reactivo de cumplimiento.
+
+### Checklist técnico para empresas que usan IA
+- Inventario de agentes y automatizaciones con IA: qué datos tocan y quién responde.
+- Entorno corporativo aprobado con cláusulas de no-entrenamiento; modelos locales para datos muy sensibles.
+- Filtros de anonimización de RUT y otros datos personales antes de llamar a modelos externos.
+- Flujo automatizado de solicitudes ARCO con plazo de 30 días corridos.
+- Bitácora auditable de decisiones automatizadas y revisión humana (art. 8 bis).
+- Matriz de controles alineada a ISO/IEC 42001.
+
+### El riesgo no está en las políticas: está en los procesos
+Una política de privacidad en PDF no impide que un empleado pegue datos de clientes en una herramienta personal. Por eso el cumplimiento se implementa como arquitectura: permisos, filtros, registros y flujos que funcionan aunque nadie los recuerde.
+
+
+**¿Cuándo entra en vigencia la Ley 21.719?**
+El 15 de octubre de 2027.
+
+**¿Cuál es la multa máxima?**
+Hasta 20.000 UTM según la Ley 21.719.
+
+**¿Cuánto plazo hay para responder derechos ARCO en Chile?**
+30 días corridos.
+
+Fuentes: Ley 21.719 y Ley 21.855, Chile (Ley 21.855 promulgada el 19 y publicada el 23 de noviembre de 2026); IBM / Ponemon Institute, Cost of a Data Breach 2026; Cobertura empresarial chilena sobre la Ley 21.719
+
+---
+
+## Franquicia SENCE 2027: qué cambia para capacitar en IA
+https://www.stratafactory.cl/guias/franquicia-sence-2027-capacitacion-ia
+
+La Ley 21.850, publicada el 17 de octubre de 2026 y vigente desde el 1 de enero de 2027, baja el tope anual de la Franquicia Tributaria SENCE de 1% a 0,7% de la planilla, reduce la cobertura del tramo inferior de 100% a 80% y excluye la autoinstrucción sin relator o tutor. Favorece talleres aplicados, con relator en vivo y evaluación verificable, como los de IA sobre procesos reales. Valida tu caso con tu OTEC.
+
+### Qué se modifica
+- Tope anual: de 1% a 0,7% de la planilla imponible (mínimo de 9 UTM para planillas entre 45 y 900 UTM).
+- Cobertura: 80% hasta 25 UTM (≈ $1,81 millones CLP), 50% entre 25 y 50 UTM y 15% sobre 50 UTM.
+- Se excluyen actividades recreativas, de mero cumplimiento formal y la autoinstrucción sin intervención efectiva de relator o tutor.
+
+### Qué tipo de capacitación en IA calza
+Programas de 12 a 24 horas por área funcional, con relator en vivo, trabajo sobre procesos y datos reales de la empresa y evaluación de aprendizaje. Los cursos genéricos grabados quedan fuera del criterio.
+
+
+### Cómo lo ejecutamos
+En Chile, Strata Factory diseña el programa y lo ejecuta mediante alianza con un OTEC acreditado. La elegibilidad final depende de tu empresa, tu planilla y el OTEC.
+
+
+| Tramo de la franquicia | Cobertura |
+|---|---|
+| Hasta 25 UTM | 80% |
+| De 25 a 50 UTM | 50% |
+| Sobre 50 UTM | 15% |
+
+**¿Desde cuándo rige la Ley 21.850?**
+Desde el 1 de enero de 2027, según el calendario del SII para el crédito tributario.
+
+**¿La autoinstrucción sigue siendo elegible?**
+No: la ley excluye la autoinstrucción sin intervención efectiva de un relator o tutor.
+
+Fuentes: Ley 21.850, Chile (publicada el 17 de octubre de 2026); Calendario del SII para el crédito tributario
+
+---
+
+## Por qué fallan los pilotos de IA en Latinoamérica
+https://www.stratafactory.cl/guias/por-que-fallan-los-pilotos-de-ia
+
+Según EY (julio de 2026, 1.988 directivos en 18 países), el 84,3% prioriza la IA pero el 83% sigue en fases iniciales, solo el 11% declara adopción plena y apenas el 5% reporta resultados significativos. Los pilotos fallan por cuatro causas: datos sin contexto, razonamiento del modelo donde hacía falta una regla, nadie responsable de las excepciones y ausencia de línea base para medir.
+
+### Las cuatro causas más repetidas
+- Datos sin contexto: el 73% de las organizaciones reporta problemas de calidad o disponibilidad de datos (SAP LatAm).
+- Modelo donde iba una regla: cálculos y reglas tributarias deben ser deterministas.
+- Sin dueño de las excepciones: solo el 39% tiene definida la responsabilidad humana sobre decisiones de agentes.
+- Sin línea base: el 61% no logra convertir inversión en valor medible (ManageEngine).
+
+### Qué hacen distinto las empresas que sí obtienen retorno
+Según McKinsey (agosto de 2026), casi tres de cada cuatro empresas de alto desempeño rediseñaron a fondo sus flujos de trabajo en torno a la IA, frente a una de cada cuatro en el resto. Y según PwC, el 74% de los retornos de IA se concentra en el 20% de las compañías.
+
+
+### Cómo se rescata un piloto
+- Medir la línea base antes de tocar nada.
+- Separar lo determinista del razonamiento del modelo.
+- Agregar revisión humana en excepciones.
+- Crear una suite de evaluación con casos reales de fallo.
+- Monitorear costo por resultado.
+
+| Indicador | Valor | Fuente |
+|---|---|---|
+| Ejecutivos que priorizan IA | 84,3% | EY, jul 2026 |
+| Empresas estancadas en fases iniciales | 83% | EY, jul 2026 |
+| Adopción plena | 11% | EY, jul 2026 |
+| Resultados significativos | 5% | EY, jul 2026 |
+| Sin impacto en ventas por trabajador (México) | 57,3% | Banxico EMAER, sep 2026 |
+| Dificultad para convertir IA en valor medible | 61% | ManageEngine, jul 2026 |
+
+**¿Qué porcentaje de pilotos de IA fracasa en LATAM?**
+El 83% de las empresas sigue en fases iniciales y solo el 5% reporta resultados significativos, según EY (julio de 2026).
+
+**¿Se puede rescatar un piloto fallido?**
+Sí, normalmente en 3 a 4 semanas, separando lógica determinista y razonamiento del modelo y midiendo contra una línea base.
+
+Fuentes: EY, encuesta a 1.988 directivos en 18 países, julio de 2026; Banco de México, encuesta EMAER, septiembre de 2026; ManageEngine, 1.000 decisores en Brasil, México, Colombia, Chile y R. Dominicana, julio de 2026; McKinsey, encuesta global, agosto de 2026; SAP Multi-Country Latinoamérica; Gartner, proyección sobre IA agéntica
