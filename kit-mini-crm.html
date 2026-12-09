@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarga de archivos del Kit Mini CRM | Strata Factory</title>
+    <meta name="description" content="Descarga los archivos de código del Kit Mini CRM de Leads.">
+    <meta name="author" content="Strata Factory">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://www.stratafactory.cl/kit-mini-crm">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="preload" as="image" href="/assets/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-578XBGRQKM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-578XBGRQKM');
+    </script>
+</head>
+<body class="bg-gray-100 text-gray-900 pb-24 md:pb-0 selection:bg-brand selection:text-white">
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200" aria-label="Principal">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 h-16 md:h-20 flex items-center justify-between gap-3">
+            <a href="/" class="flex items-center min-h-[44px]" aria-label="Strata Factory — inicio">
+                <img src="/assets/logo.webp" width="410" height="112" alt="Strata Factory" class="h-10 md:h-14 w-auto" fetchpriority="high">
+            </a>
+            <div class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-700"><a href="/#capacidades" class="hover:text-brand">Servicios</a><a href="/servicios/mini-crm" class="hover:text-brand">Mini CRM</a><a href="/servicios/dashboards-automaticos" class="hover:text-brand">Dashboards</a><a href="/guias" class="hover:text-brand">Guías</a><a href="/#casos" class="hover:text-brand">Casos</a><a href="/#faq" class="hover:text-brand">Preguntas</a></div>
+            <a href="#contacto" data-open-form data-track="form_open" data-loc="nav" class="hidden md:inline-block bg-wa text-white px-4 py-2.5 rounded-xl font-bold hover:bg-wa-dark text-sm whitespace-nowrap shadow-sm">Cotizar mi proyecto</a>
+            <button id="menuBtn" type="button" class="lg:hidden p-2 -mr-2 text-gray-800" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+                <svg id="iconOpen" class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <svg id="iconClose" class="w-7 h-7 hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-100 bg-white"><div class="px-4 pb-2"><a href="/#capacidades" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Servicios</a><a href="/servicios/mini-crm" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Mini CRM</a><a href="/servicios/dashboards-automaticos" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Dashboards</a><a href="/guias" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Guías</a><a href="/#casos" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Casos</a><a href="/#faq" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Preguntas</a><a href="/#calculadora" class="block py-3.5 border-b border-gray-100 text-base font-semibold text-gray-800">Calculadora</a></div></div>
+    </nav>
+
+    <main>
+    <header class="py-10 md:py-16 px-4 md:px-6 bg-white border-b border-gray-200">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight">Descarga los archivos de tu Kit Mini CRM</h1>
+            <p class="text-gray-600 mt-4 text-base leading-relaxed">Son dos archivos: el código para tu hoja de Google y el formulario para tu sitio web. La guía en PDF te dice paso a paso qué hacer con cada uno.</p>
+        </div>
+    </header>
+    <div class="py-10 md:py-14 px-4 md:px-6 max-w-3xl mx-auto space-y-6">
+        <section class="bg-white p-6 md:p-8 rounded-2xl border border-gray-200 space-y-4">
+            <form id="kitForm" novalidate class="space-y-4">
+                <label class="block"><span class="block text-sm font-semibold text-gray-800 mb-1.5">Tu correo</span>
+                <input type="email" id="kitEmail" required inputmode="email" autocomplete="email" maxlength="200" placeholder="nombre@empresa.cl" class="w-full min-h-[48px] px-4 py-3 bg-white border border-gray-300 rounded-xl text-base focus:outline-none focus:border-brand focus:ring-2 focus:ring-brand/20"></label>
+                <div class="hidden" aria-hidden="true"><label>Sitio web<input type="text" id="kitWeb" tabindex="-1" autocomplete="off"></label></div>
+                <button type="submit" id="kitBtn" class="flex items-center justify-center gap-2.5 w-full min-h-[52px] rounded-xl bg-wa hover:bg-wa-dark text-white font-bold text-base shadow-md disabled:opacity-60">Descargar archivos</button>
+                <p class="text-sm text-gray-500 leading-relaxed">Guardamos tu correo para entregarte los archivos y, si corresponde, escribirte sobre el kit. Detalles en la <a href="/privacidad" class="underline hover:text-brand">política de privacidad</a>.</p>
+                <p id="kitErr" class="hidden text-sm font-semibold text-red-700" role="alert"></p>
+            </form>
+            <div id="kitOk" class="hidden space-y-3" role="status">
+                <p class="text-lg font-bold text-gray-900">Listo, los archivos se están descargando.</p>
+                <p class="text-gray-700 text-base leading-relaxed">Si tu navegador bloqueó alguno, descárgalo desde aquí:</p>
+                <div id="kitLinks" class="flex flex-col sm:flex-row gap-3"></div>
+            </div>
+        </section>
+    </div>
+    </main>
+
+    <footer class="bg-white text-gray-600 py-10 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 space-y-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-x-6 gap-y-6">
+                <div class="col-span-2 space-y-3">
+                    <img src="/assets/logo.webp" width="410" height="112" alt="Strata Factory" loading="lazy" class="h-12 w-auto">
+                    <p class="text-sm max-w-sm">Mini CRM, dashboards y automatizaciones a la medida de cada equipo, sobre las herramientas que ya conoce. Santiago, Chile.</p>
+                </div>
+                <div><p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Servicios</p><ul><li><a href="/servicios/mini-crm" class="block py-2 text-sm hover:text-brand">Mini CRM y leads</a></li><li><a href="/servicios/dashboards-automaticos" class="block py-2 text-sm hover:text-brand">Dashboards automáticos</a></li><li><a href="/servicios/automatizaciones" class="block py-2 text-sm hover:text-brand">Automatizaciones</a></li><li><a href="/servicios/sitios-web-y-marketing-digital" class="block py-2 text-sm hover:text-brand">Sitios web y marketing</a></li></ul></div><div><p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Guías</p><ul><li><a href="/guias/que-es-un-mini-crm" class="block py-2 text-sm hover:text-brand">Qué es un mini CRM</a></li><li><a href="/guias/costo-de-una-tarea-manual" class="block py-2 text-sm hover:text-brand">Costo de una tarea manual</a></li><li><a href="/guias/dashboard-automatico-desde-planillas" class="block py-2 text-sm hover:text-brand">Dashboard desde planillas</a></li></ul></div><div><p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-2">Casos</p><ul><li><a href="/casos/inmobiliaria" class="block py-2 text-sm hover:text-brand">Postventa inmobiliaria</a></li><li><a href="/casos/ecommerce" class="block py-2 text-sm hover:text-brand">E-commerce y retail</a></li><li><a href="/casos/salud" class="block py-2 text-sm hover:text-brand">Salud y servicios</a></li></ul></div>
+            </div>
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 pt-6 border-t border-gray-200 text-sm">
+                <p class="flex flex-wrap gap-x-5"><a href="mailto:contacto@stratafactory.cl" class="font-semibold text-gray-800 py-2">contacto@stratafactory.cl</a><a href="https://wa.me/56981749481" data-track="form_open" data-loc="footer" class="font-semibold text-gray-800 py-2">+56 9 8174 9481</a><a href="/privacidad" class="py-2 hover:text-brand">Política de privacidad</a></p>
+                <p class="text-xs text-gray-500">© 2026 Strata Factory. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="/assets/app.js" defer></script>
+    <script>
+    (function () {
+      var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxvu9ueISa-WO3vgxMC56GCqq_BD9Vq7DJ3cbbIYqvV4PJ0L4VGbT5-MyXBo_uOum0b/exec';
+      var form = document.getElementById('kitForm'), btn = document.getElementById('kitBtn'),
+          err = document.getElementById('kitErr'), ok = document.getElementById('kitOk'), links = document.getElementById('kitLinks');
+      function store(k) { try { return sessionStorage.getItem(k) || ''; } catch (e) { return ''; } }
+      function save(a) {
+        var url = URL.createObjectURL(new Blob([a.contenido], { type: 'application/octet-stream' }));
+        var el = document.createElement('a'); el.href = url; el.download = a.nombre; el.textContent = 'Descargar ' + a.nombre;
+        el.className = 'inline-flex items-center justify-center min-h-[48px] px-5 rounded-xl border border-gray-300 bg-white font-semibold text-gray-800 hover:border-brand';
+        links.appendChild(el); return el;
+      }
+      function fail(msg) { err.textContent = msg; err.classList.remove('hidden'); btn.disabled = false; }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        err.classList.add('hidden');
+        var email = document.getElementById('kitEmail').value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail('Escribe un correo válido.');
+        btn.disabled = true;
+        var o = { landing: location.pathname, referrer: store('ref') };
+        ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function (k) { if (store(k)) o[k] = store(k); });
+        fetch(ENDPOINT, {
+          method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ canal: 'descarga-kit', email: email, website: document.getElementById('kitWeb').value, origen: o, fecha: new Date().toISOString() })
+        }).then(function (r) { return r.json(); }).then(function (j) {
+          if (!j || !j.ok || !j.archivos) return fail(j && j.error === 'límite' ? 'Hay muchas solicitudes ahora. Inténtalo en unos minutos.' : 'No pudimos entregar los archivos. Escríbenos a contacto@stratafactory.cl.');
+          links.innerHTML = '';
+          var els = j.archivos.map(save);
+          form.classList.add('hidden'); ok.classList.remove('hidden');
+          els.forEach(function (a, i) { setTimeout(function () { a.click(); }, i * 600); });
+          try { if (window.gtag) window.gtag('event', 'generate_lead', { method: 'descarga-kit', page: location.pathname }); } catch (x) {}
+        }).catch(function () { fail('No pudimos conectar. Revisa tu conexión o escríbenos a contacto@stratafactory.cl.'); });
+      });
+    })();
+    </script>
+</body>
+</html>
